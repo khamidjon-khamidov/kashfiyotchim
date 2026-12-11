@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Taqdimotchi hamrohi — Kashfiyotchim Klubi 2027</title>
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="icon" type="image/svg+xml" href="assets/icons/logo.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,500&family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #0c1833;
+        --card: #13244a;
+        --border: rgba(255, 255, 255, 0.12);
+        --text: #fff8ee;
+        --muted: rgba(255, 248, 238, 0.68);
+        --gold: #f6b62f;
+        --orange: #f47c20;
+        --cue-bg: rgba(246, 182, 47, 0.14);
+        --cue-border: rgba(246, 182, 47, 0.35);
+        --bridge-bg: rgba(36, 101, 191, 0.2);
+        --fs: 1.15rem;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+        min-height: 100dvh;
+        display: flex;
+        flex-direction: column;
+        -webkit-font-smoothing: antialiased;
+      }
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        background: rgba(12, 24, 51, 0.9);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        border-bottom: 1px solid var(--border);
+        padding: 0.7rem 1rem;
+      }
+      .top-row {
+        max-width: 820px;
+        margin: 0 auto;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.65rem;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 0.55rem;
+        font-weight: 700;
+        font-size: 0.92rem;
+      }
+      .controls {
+        display: flex;
+        align-items: center;
+        gap: 0.4rem;
+        flex-wrap: wrap;
+      }
+      button, a.pill {
+        font: inherit;
+        color: var(--text);
+        background: rgba(255, 255, 255, 0.08);
+        border: 1px solid var(--border);
+        border-radius: 999px;
+        padding: 0.4rem 0.75rem;
+        font-size: 0.82rem;
+        font-weight: 600;
+        cursor: pointer;
+        text-decoration: none;
+        touch-action: manipulation;
+      }
+      button:active { transform: scale(0.96); }
+      .timer-pill {
+        font-variant-numeric: tabular-nums;
+        background: rgba(246, 182, 47, 0.16);
+        border-color: rgba(246, 182, 47, 0.4);
+        color: #ffd778;
+      }
+      main {
+        flex: 1;
+        width: 100%;
+        max-width: 820px;
+        margin: 0 auto;
+        padding: 1.1rem 1rem 6rem;
+      }
+      .slide-strip {
+        display: flex;
+        gap: 0.35rem;
+        overflow-x: auto;
+        padding-bottom: 0.5rem;
+        margin-bottom: 0.9rem;
+        scrollbar-width: none;
+      }
+      .slide-strip::-webkit-scrollbar { display: none; }
+      .strip-btn {
+        flex-shrink: 0;
+        padding: 0.36rem 0.7rem;
+        font-size: 0.78rem;
+        opacity: 0.72;
+      }
+      .strip-btn.is-active {
+        opacity: 1;
+        background: linear-gradient(135deg, var(--gold), var(--orange));
+        border-color: transparent;
+        color: #fff;
+      }
+      .note-card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 1.35rem;
+        padding: clamp(1.2rem, 3.5vw, 2rem);
+      }
+      .meta-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        margin-bottom: 0.75rem;
+      }
+      .meta-chip {
+        font-size: 0.76rem;
+        font-weight: 700;
+        padding: 0.25rem 0.65rem;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.08);
+        color: var(--muted);
+      }
+      .meta-chip--gold {
+        background: var(--cue-bg);
+        color: #ffd778;
+      }
+      h1 {
+        margin: 0 0 1.1rem;
+        font-family: 'Fraunces', Georgia, serif;
+        font-size: clamp(1.4rem, 3vw, 1.95rem);
+        line-height: 1.18;
+      }
+      .speech-body {
+        font-size: var(--fs);
+        line-height: 1.72;
+        display: grid;
+        gap: 0.95rem;
+      }
+      .speech-body p { margin: 0; }
+      .speech-body strong { color: #ffe094; }
+      .cue {
+        display: block;
+        padding: 0.55rem 0.85rem;
+        border-radius: 0.75rem;
+        background: var(--cue-bg);
+        border: 1px solid var(--cue-border);
+        color: #ffd982;
+        font-size: 0.88rem;
+        font-weight: 600;
+        line-height: 1.4;
+      }
+      .bridge {
+        margin-top: 1.25rem;
+        padding: 0.85rem 1rem;
+        border-radius: 0.95rem;
+        background: var(--bridge-bg);
+        border: 1px solid rgba(114, 169, 245, 0.32);
+        font-size: 0.94rem;
+        line-height: 1.5;
+      }
+      .bridge small {
+        display: block;
+        font-size: 0.72rem;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: #9dc6ff;
+        font-weight: 700;
+        margin-bottom: 0.25rem;
+      }
+      .bottom-nav {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        padding: 0.7rem 1rem calc(0.8rem + env(safe-area-inset-bottom, 0px));
+        background: rgba(12, 24, 51, 0.94);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        border-top: 1px solid var(--border);
+      }
+      .bottom-inner {
+        max-width: 820px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 1fr auto 1fr;
+        gap: 0.65rem;
+        align-items: center;
+      }
+      .nav-big {
+        padding: 0.72rem 1rem;
+        font-size: 0.92rem;
+      }
+      .nav-big--next {
+        background: linear-gradient(135deg, var(--gold), var(--orange));
+        border-color: transparent;
+        color: #fff;
+      }
+      .nav-big:disabled { opacity: 0.35; cursor: default; }
+      .counter { font-variant-numeric: tabular-nums; font-weight: 700; font-size: 0.92rem; color: var(--muted); }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="top-row">
+        <div class="brand">
+          <img src="assets/icons/logo.svg" alt="" width="24" height="24" />
+          <span>Taqdimotchi hamrohi · 2027</span>
+        </div>
+        <div class="controls">
+          <button type="button" class="timer-pill" id="timerBtn" title="Taymerni boshlash / to‘xtatish">⏱ 00:00</button>
+          <button type="button" id="timerReset" title="Taymerni nollash">↺</button>
+          <button type="button" id="fontDec" aria-label="Shriftni kichraytirish">A−</button>
+          <button type="button" id="fontInc" aria-label="Shriftni kattalashtirish">A+</button>
+          <a class="pill" href="./index.html" target="_blank" rel="noopener">Slaydlarni ochish ↗</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="slide-strip" id="slideStrip"></div>
+      <article class="note-card">
+        <div class="meta-row">
+          <span class="meta-chip meta-chip--gold" id="noteTime"></span>
+          <span class="meta-chip" id="noteTone"></span>
+        </div>
+        <h1 id="noteTitle"></h1>
+        <div class="speech-body" id="noteBody"></div>
+        <div class="bridge" id="noteBridgeWrap">
+          <small>Keyingi slaydga o‘tish jumlasi</small>
+          <div id="noteBridge"></div>
+        </div>
+      </article>
+    </main>
+
+    <nav class="bottom-nav">
+      <div class="bottom-inner">
+        <button type="button" class="nav-big" id="prevNote">← Oldingi</button>
+        <span class="counter" id="noteCounter">01 / 15</span>
+        <button type="button" class="nav-big nav-big--next" id="nextNote">Keyingi →</button>
+      </div>
+    </nav>
+
+    <script>
+      const NOTES = [
+        {
+          short: 'Muqaddima',
+          title: '01 · 2027 — farzandingiz bilan eng yaqin yilingiz',
+          time: '⏱ 1:00',
+          tone: 'Ohang: Iliq, tabassum bilan, sokin ishonch',
+          blocks: [
+            { type: 'p', html: 'Assalomu alaykum, aziz onajonlar! Bugun vaqtingizni ajratib kelganingiz uchun har biringizga chin dildan rahmat.' },
+            { type: 'cue', text: 'Zalni ko‘z bilan quchoqlang · 2 soniya sokin pauza' },
+            { type: 'p', html: 'Bugun biz oddiy bir kurs yoki oddiy bir guruh haqida gaplashmaymiz. Bugun biz siz bilan <strong>2027-yilning 365 kuni</strong> haqida — farzandingiz ulg‘ayganda tabassum bilan eslaydigan eng iliq yil haqida gaplashamiz.' },
+            { type: 'p', html: '«Kashfiyotchim» klubi — 1,5 yoshdan 6 yoshgacha bo‘lgan bolajonlar va ularning onalari uchun kuniga atigi 10–15 daqiqada katta o‘zgarishlar qiladigan tizim. 2027-yil uchun qabulimiz <strong>13-dekabrdan 10-yanvargacha</strong> ochiq.' }
+          ],
+          bridge: 'Keling, avval bir daqiqa to‘xtab, har bir onaning yuragidan o‘tadigan eng samimiy tuyg‘uni eslaylik...'
+        },
+        {
+          short: 'Tanish holat',
+          title: '02 · «Bugun ham kun o‘tib ketdi...»',
+          time: '⏱ 1:30',
+          tone: 'Ohang: Yumshoq, hamdard — nol tanbeh',
+          blocks: [
+            { type: 'cue', text: 'Tovushni biroz pasaytiring · 2 soniya pauza' },
+            { type: 'p', html: 'Kechqurun soat 10. Hamma uxlab qoldi. Siz farzandingizning ustiga ko‘rpasini yopib, uning beg‘ubor yuziga qarab turibsiz... va ichingizdan sokin bir ovoz o‘tadi: <strong>«Bugun ham kun shunchaki o‘tib ketdi...»</strong>' },
+            { type: 'cue', text: 'Zalga qarang — bosh irg‘ayotgan onalarga mehr bilan jilmaying' },
+            { type: 'p', html: 'Ertalabdan uy ishlari, ovqat, charchoq... Charchagan paytingizda bolajon «Multfilm ko‘raman» deb telefon so‘raydi — ba’zan ilojsiz qo‘liga berib qo‘yasiz. Keyin internetdan g‘oya izlaysiz, yarim soat o‘tadi — oxirida esa boshlashga kuch ham qolmaydi. O‘zingizga vaqt ajratish esa yillar davomida ortga suriladi.' },
+            { type: 'p', html: 'Aziz onajonlar, bugun bir haqiqatni yuragingizga yozib oling: <strong>Muammo sizda emas.</strong> Siz yomon ona emassiz. Muammo bitta — qo‘lingizda yengil, tayyor va sizni tushunadigan mehrli tizim yo‘qligida.' }
+          ],
+          bridge: 'Xo‘sh, nega aynan hozir — 1,5 dan 6 yoshgacha bo‘lgan davrni boy bermaslik shunchalik muhim? Keling, jahon ilmi ko‘zi bilan qaraylik.'
+        },
+        {
+          short: 'Bolalik ilmi',
+          title: '03 · 1,5 dan 6 yoshgacha — qaytib kelmaydigan fasl',
+          time: '⏱ 2:00',
+          tone: 'Ohang: Nufuzli, hayrat uyg‘otuvchi, aniq',
+          blocks: [
+            { type: 'cue', text: 'Ekrandagi 4 ta raqamga birma-bir ishora qiling' },
+            { type: 'p', html: '<strong>90% (Garvard universiteti):</strong> Ilk yillarda bola miyasida har soniyada <strong>1 milliondan ortiq</strong> yangi neyron aloqasi hosil bo‘ladi va 5 yoshga kelib miyaning qariyb 90 foiz poydevori qurib bo‘linadi.' },
+            { type: 'p', html: '<strong>1,4 million+ so‘z (Ogayo shtati universiteti):</strong> Har kuni qisqa kitob va hikoya o‘qib berilgan bola maktabgacha <strong>290 mingdan 1,4 milliontagacha ko‘proq so‘z</strong> eshitib ulg‘ayadi!' },
+            { type: 'p', html: '<strong>91 soat:</strong> Kuniga bor-yo‘g‘i 15 daqiqa × 365 kun = yiliga <strong>91 soatdan ortiq</strong> telefonsiz, chalg‘imasdan berilgan sof ona-bola yaqinligi.' },
+            { type: 'p', html: '<strong>95% (Jamoa kuchi):</strong> Yolg‘iz boshlaganlarning atigi 24 foizi natijani saqlab qoladi. Tayyor reja va hamfikr jamoa bilan esa <strong>95 foiz</strong> ona yo‘lini oxirigacha davom ettiradi!' }
+          ],
+          bridge: 'Endi shu 91 soat bir yil ichida uyingizni qanday o‘zgartirishini tasavvur qilib ko‘raylik...'
+        },
+        {
+          short: '2027 manzarasi',
+          title: '04 · 2027-yilning oddiy bir tongini tasavvur qiling',
+          time: '⏱ 1:15',
+          tone: 'Ohang: Orzu uyg‘otuvchi, yorqin',
+          blocks: [
+            { type: 'p', html: 'Bir soniya 2027-yilning oddiy bir tongini tasavvur qiling. Avval ertalabdan «Telefon bering» degan tortishuv bo‘lardi. Endi farzandingiz yugurib kelib: <strong>«Aya, bugun nima yasaymiz? Qaysi kitobni o‘qiymiz?»</strong> deb so‘raydi.' },
+            { type: 'p', html: 'Avval tushunarsiz injiqlik va baqirib yig‘lash bo‘lardi. Endi u o‘z hislarini so‘z bilan aytadi: <strong>«Oyi, qo‘rqdim»</strong>, <strong>«Oyi, qarang!»</strong>' },
+            { type: 'p', html: 'Kechqurun esa aybdorlik o‘rnini uning issiq quchog‘i va <strong>«Siz eng zo‘r onasiz!»</strong> degan so‘zi egallaydi. Bu ertak emas — bu onajonlarimiz har kuni yozayotgan haqiqat.' }
+          ],
+          bridge: 'Bu o‘zgarishlar qanday qadriyatlar va kimning mehnati ustiga qurilgan?'
+        },
+        {
+          short: 'Klub falsafasi',
+          title: '05 · Bu yerda musobaqa yo‘q — faqat mehr bor',
+          time: '⏱ 1:15',
+          tone: 'Ohang: Samimiy, ishonchli',
+          blocks: [
+            { type: 'p', html: '«Kashfiyotchim» klubiga <strong>Go‘zalxon Xamidova (@GuzalMoonblog)</strong> ona qalbi, Montessori va hissiy bog‘lanish ilmi bilan asos solganlar.' },
+            { type: 'p', html: 'Bizning 3 ta o‘zgarmas qoidamiz: <strong>1) Musobaqa va solishtirish yo‘q</strong> — bir kun qolib ketsa ham jazo yo‘q. <strong>2) Qimmat jihozlar shart emas</strong> — uydagi bor narsa kifoya. <strong>3) Doimiy insoniy e’tibor</strong> — kuratorlarimiz har bir ishingizni ko‘rib, samimiy dalda beradi.' },
+            { type: 'p', html: 'Shiorimiz bitta: <strong>«Har bir bola baxtli bolalikka loyiq. Mehr uydan boshlanadi.»</strong>' }
+          ],
+          bridge: 'Xo‘sh, bir yil davomida klub ichida sizni aniq nimalar kutadi?'
+        },
+        {
+          short: 'Klub tarkibi',
+          title: '06 · Ona va bola birga o‘sadigan yagona tizim',
+          time: '⏱ 1:30',
+          tone: 'Ohang: Tiniq, tizimli',
+          blocks: [
+            { type: 'p', html: 'Bu shunchaki mashg‘ulotlar emas — <strong>ham bola, ham ona</strong> birga o‘sadigan 6 ustunli tizim:' },
+            { type: 'p', html: 'Har kungi tayyor mashg‘ulotlar va tarqatmalar · Haftalik bolalar kitobchalari va har kuni 3 ta hikoya · Onalar uchun audio-kitoblar va «Zehn poydevori» darslari (uy ishlari orasida tinglashga qulay!) · Kitobxonlik va o‘ziga vaqt ajratish chellenjlari · Shaxsiy Telegram ilova va nomli sertifikatlar · Va nihoyat, haqiqiy sovg‘alarga almashtiriladigan bonuslar!' }
+          ],
+          bridge: 'Endi 2027-yilning to‘liq 12 oylik xaritasi bilan tanishaylik!'
+        },
+        {
+          short: '12 oylik dastur',
+          title: '07 · 4 fasl, 12 oy — har oy yangi dunyo',
+          time: '⏱ 1:45',
+          tone: 'Ohang: Ilhomli, tartibli',
+          blocks: [
+            { type: 'cue', text: 'Ekranda 1-fasl → 2-fasl → 3-fasl → 4-fasl (yoki «Barcha 12 oy») tugmalarini bosib ko‘rsating!' },
+            { type: 'p', html: '<strong>1-fasl (Qish):</strong> Hissiyotlar, Odob va mehr, Sog‘lom odatlar — avval ichki xotirjamlik va poydevor.' },
+            { type: 'p', html: '<strong>2-fasl (Bahor):</strong> Tabiat va hayvonlar, Nutq va muloqot, Kitobxonlik — dunyoni kashf etish va so‘z boyligi.' },
+            { type: 'p', html: '<strong>3-fasl (Yoz):</strong> Kichik muhandislar, Ijodkorlik va bolalar eng sevgan <strong>«Men o‘zim qila olaman»</strong> mustaqillik oyi!' },
+            { type: 'p', html: '<strong>4-fasl (Kuz):</strong> Mahramiyat va shaxsiy chegaralar, Vaqtni qadrlash va katta Yillik sarhisob bayrami!' }
+          ],
+          bridge: 'Bularning barchasini yengil va zavqli qilish uchun biz maxsus shaxsiy ilova ham yaratdik...'
+        },
+        {
+          short: 'Ilova',
+          title: '08 · @KashfiyotchimBot — kichik qadamlar saqlanadigan makon',
+          time: '⏱ 1:30',
+          tone: 'Ohang: Zamonaviy, faxr bilan',
+          blocks: [
+            { type: 'cue', text: 'Ekrandagi telefon ichida «Kashfiyot», «Sertifikat», «Guruh» bo‘limlarini bosib ko‘rsating!' },
+            { type: 'p', html: 'Hech qanday alohida dastur o‘rnatish shart emas — Telegram ichidagi <strong>@KashfiyotchimBot</strong> ilovasi har kuni sizni kutib oladi.' },
+            { type: 'p', html: '<strong>«Mening yo‘lim»</strong>da qatnashgan kunlaringiz saqlanadi (bir kun qolib ketsa ham nolga tushmaydi!) va har kuni <strong>3 ta hikoya</strong> ochiladi. <strong>«Sertifikat»</strong>da 10 qadamli yengil yo‘lingiz, <strong>«Guruh»</strong>da esa ball solishtirmasdan bir-birini qo‘llaydigan 5 nafar onalik do‘stona guruhingiz bo‘ladi.' }
+          ],
+          bridge: 'Aynan mana shu onalar davrasi ko‘plab ayollar hayotida eng katta burilish bo‘ldi...'
+        },
+        {
+          short: 'Samimiy guruh',
+          title: '09 · Siz bu yo‘lda yolg‘iz emassiz',
+          time: '⏱ 1:00',
+          tone: 'Ohang: Iliq, samimiy',
+          blocks: [
+            { type: 'cue', text: 'Onaning qo‘lda yozgan konspekt daftari rasmiga ishora qiling' },
+            { type: 'p', html: 'Mana bu haqiqiy a’zomizning daftari — uy ishlari orasida audio-kitoblarni eshitib, rangli qalamlar bilan xulosalar yozib borgan.' },
+            { type: 'p', html: 'Onalarimiz tez-tez yozishadi: <strong>«Bolam uchun kelgandim, lekin eng avvalo o‘zim o‘zgardim. 5 yil ortga surgan o‘zimga qarash va kitob o‘qishga vaqtim bor ekan-ku!»</strong> Baxtli ona — baxtli bolaning eng katta kafolatidir.' }
+          ],
+          bridge: 'Endi mening so‘zlarimni emas — haqiqiy a’zolarimiz va bolajonlarimizni jonli videolarda ko‘raylik!'
+        },
+        {
+          short: 'Jonli videolar',
+          title: '10 · So‘zdan ko‘ra ko‘z ko‘rgani kuchliroq',
+          time: '⏱ 2:30',
+          tone: 'Ohang: Hayajonli, jonli',
+          blocks: [
+            { type: 'cue', text: '1-videoni (1 yillik a’zo) bosib 20–30 soniya qo‘ying; xohlasangiz 2-videoni (Honisa — Shirina va Ulug‘bek) ham ko‘rsating!' },
+            { type: 'p', html: 'Bu biron reklama emas — a’zolarimizning o‘z uylaridan rozilik bilan ulashgan haqiqiy videolari.' },
+            { type: 'p', html: 'Bir yil oldin yillik paketni olgan onamiz shunday deydi: <strong>«Har safar bolam bilan nima shug‘ullansam deb o‘ylab o‘tirmaysiz. Tayyor mavzular, kitoblar bor — farzandim bilan birga men ham rivojlandim.»</strong> Honisa opamiz esa ikki farzandlari gadjetdan uzoq, kitobga yaqin o‘sayotganidan faxrlanadilar.' }
+          ],
+          bridge: 'Onaning har kungi mehnati ko‘pincha uyda ko‘rinmas bo‘lib qoladi. Keling, biz uni qanday qadrlashimizni ko‘ring!'
+        },
+        {
+          short: 'Sertifikatlar',
+          title: '11 · Mehringizning chiroyli ramzi',
+          time: '⏱ 1:30',
+          tone: 'Ohang: Bayramona, interaktiv!',
+          blocks: [
+            { type: 'cue', text: 'Zaldan bir onaning ismini so‘rang va input maydoniga JONLI YOZING! 5 ta dizaynni (Yillik, Klassik, Tong, Kosmos, Quyosh) almashtirib ko‘rsating!' },
+            { type: 'p', html: 'Qarang! Hozir zaldagi bir onamizning ismini yozamiz... Mana sizning to‘liq ismingiz va Go‘zalxon Xamidova imzosi tushirilgan 2027-yil sertifikatingiz!' },
+            { type: 'p', html: 'Har bir sertifikat 10 ta yengil qadamdan iborat — yuklab olasiz, oilangiz bilan faxr bilan bo‘lishasiz. 12 oylik yo‘lingiz esa mana shu <strong>Yillik maxsus sertifikat</strong>da abadiy esdalikka aylanadi.' }
+          ],
+          bridge: 'Endi esa turli yosh va kun tartibidagi onalarimiz natijalariga qarang...'
+        },
+        {
+          short: 'Onalar ovozi',
+          title: '12 · O‘zgarish — onalar tilidan, hayotdan',
+          time: '⏱ 1:15',
+          tone: 'Ohang: Ishonchli, iliq',
+          blocks: [
+            { type: 'p', html: '«Men ishlayman», «Bolam hali 1,5 yosh», «Ikkita bolam bor» deb ikkilanyapsizmi? Mana «Kashfiyotchim Natijalari» kanalidan haqiqiy javoblar:' },
+            { type: 'p', html: 'Ikki farzand onasi: <strong>«Telefon emas, qog‘oz-qalam talashyapti.»</strong> · 1 yosh 8 oylik bolajon onasi: <strong>«Tantrumlar ancha kamaydi, boshini urmayapti.»</strong> · Davlat ishidagi ona: <strong>«Tartibga tushdik, o‘g‘limning ishonchi ortdi.»</strong>' },
+            { type: 'cue', text: 'O‘ng tarafdagi o‘yin uychasi sovg‘asi rasmiga ishora qiling' },
+            { type: 'p', html: 'Mana bu esa bonuslar evaziga oilaga yetib borgan haqiqiy o‘yin uychasi sovg‘asi!' }
+          ],
+          bridge: 'Endi eng muhim savol: oylik qo‘shilgan ma’qulmi yoki 2027-yilning to‘liq yillik klubimi?'
+        },
+        {
+          short: 'Yillik afzalligi',
+          title: '13 · Nega aynan 2027-yilning to‘liq dasturi?',
+          time: '⏱ 1:15',
+          tone: 'Ohang: Ravshan, do‘stona maslahat',
+          blocks: [
+            { type: 'p', html: 'Har oy «Keyingi oy yana qatnashsammi?» deb qayta qaror qilish energiyangizni oladi va odat endi shakllanayotganda tanaffus bo‘lib qoladi.' },
+            { type: 'p', html: '<strong>2027 Yillik klub</strong> esa bir marta qabul qilingan xotirjam qarordir: <strong>12 oy uzluksiz tizim</strong>, 4 fasllik yaxlit o‘sish, sezilarli tejamkor shartlar va Yillik maxsus sertifikat yo‘li.' },
+            { type: 'p', html: 'Bir a’zomiz aytganidek: <strong>«Qo‘limda aniq yo‘l xaritasi bor — boradigan yo‘lim belgilangandek his qilyapman.»</strong>' }
+          ],
+          bridge: 'Xo‘sh, 2027-yil jamoasiga qachon va qanday qo‘shilish mumkin?'
+        },
+        {
+          short: 'Qabul oynasi',
+          title: '14 · Qabul oynasi: 13-dekabr — 10-yanvar',
+          time: '⏱ 1:00',
+          tone: 'Ohang: Aniq, energiyali, harakatga chorlovchi',
+          blocks: [
+            { type: 'cue', text: 'Ekrandagi jonli sanagichga ishora qiling' },
+            { type: 'p', html: '2027-yilgi klubimizga qabul oynasi <strong>13-dekabrdan 10-yanvargacha</strong> ochiq. 10-yanvardan keyin qabul yopiladi va biz 1-mavzuni birgalikda boshlaymiz.' },
+            { type: 'p', html: 'Qo‘shilish atigi 3 qadam: <strong>1)</strong> «Qo‘shilish» tugmasini bosing — Telegram’da <strong>@guzalmoonummuMustafo</strong> ochiladi. <strong>2)</strong> 2027 paketini tanlang. <strong>3)</strong> Guruh va ilovaga qo‘shilib, yangi yilni birinchi kundan tayyor reja bilan boshlang!' }
+          ],
+          bridge: 'Va oxirida sizga bir onadan — boshqa onaga eng muhim gapimni aytmoqchiman...'
+        },
+        {
+          short: 'Yakuniy so‘z',
+          title: '15 · 365 kun — farzandingiz qalbida qoladigan xotira',
+          time: '⏱ 1:15',
+          tone: 'Ohang: Chuqur, sekin, yurakdan',
+          blocks: [
+            { type: 'cue', text: '3 soniya sukunat · Har bir jumlaga nafas bering' },
+            { type: 'p', html: 'Aziz onajonlar... bugun farzandingiz kichkina qo‘llari bilan sizning qo‘lingizdan tutib turibdi. Bu qo‘lchalar tez orada kattaradi — va 1,5–6 yosh hech qachon qaytib kelmaydi.' },
+            { type: 'p', html: 'Bir kun kelib u ulg‘ayganda, qimmat o‘yinchoqlarni emas — <strong>siz bilan birga kulgan 15 daqiqalaringizni</strong>, birga yasagan qog‘oz uychangizni va uyqu oldidan o‘qib bergan hikoyalaringizni eslab «Rahmat, oyijon» deydi.' },
+            { type: 'p', html: '<strong>2027-yilni o‘sha eng iliq xotiralar yiliga aylantiring.</strong> Hozirning o‘zida <strong>@guzalmoonummuMustafo</strong> ga yozing — barchangizni «Kashfiyotchim 2027» safida mehr bilan kutib qolamiz. Katta rahmat!' }
+          ],
+          bridge: ''
+        }
+      ];
+
+      let idx = 0;
+      let fontScale = 1.15;
+      let timerRunning = false;
+      let elapsedSec = 0;
+      let timerId = null;
+
+      const strip = document.getElementById('slideStrip');
+      const noteTime = document.getElementById('noteTime');
+      const noteTone = document.getElementById('noteTone');
+      const noteTitle = document.getElementById('noteTitle');
+      const noteBody = document.getElementById('noteBody');
+      const noteBridgeWrap = document.getElementById('noteBridgeWrap');
+      const noteBridge = document.getElementById('noteBridge');
+      const noteCounter = document.getElementById('noteCounter');
+      const prevBtn = document.getElementById('prevNote');
+      const nextBtn = document.getElementById('nextNote');
+      const timerBtn = document.getElementById('timerBtn');
+
+      function pad2(n) { return String(n).padStart(2, '0'); }
+
+      function renderStrip() {
+        strip.innerHTML = NOTES.map(
+          (n, i) => `<button type="button" class="strip-btn ${i === idx ? 'is-active' : ''}" data-i="${i}">${pad2(i + 1)} · ${n.short}</button>`
+        ).join('');
+        strip.querySelector('.is-active')?.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+      }
+
+      function render() {
+        const n = NOTES[idx];
+        noteTime.textContent = n.time;
+        noteTone.textContent = n.tone;
+        noteTitle.textContent = n.title;
+        noteBody.innerHTML = n.blocks
+          .map((b) => (b.type === 'cue' ? `<span class="cue">🎬 ${b.text}</span>` : `<p>${b.html}</p>`))
+          .join('');
+        if (n.bridge) {
+          noteBridgeWrap.hidden = false;
+          noteBridge.textContent = n.bridge;
+        } else {
+          noteBridgeWrap.hidden = true;
+        }
+        noteCounter.textContent = `${pad2(idx + 1)} / ${NOTES.length}`;
+        prevBtn.disabled = idx === 0;
+        nextBtn.disabled = idx === NOTES.length - 1;
+        renderStrip();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      strip.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-i]');
+        if (!btn) return;
+        idx = Number(btn.dataset.i);
+        render();
+      });
+      prevBtn.addEventListener('click', () => { if (idx > 0) { idx--; render(); } });
+      nextBtn.addEventListener('click', () => { if (idx < NOTES.length - 1) { idx++; render(); } });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowRight' || e.key === ' ') { e.preventDefault(); if (idx < NOTES.length - 1) { idx++; render(); } }
+        if (e.key === 'ArrowLeft') { e.preventDefault(); if (idx > 0) { idx--; render(); } }
+      });
+
+      document.getElementById('fontInc').addEventListener('click', () => {
+        fontScale = Math.min(1.65, +(fontScale + 0.1).toFixed(2));
+        document.documentElement.style.setProperty('--fs', fontScale + 'rem');
+      });
+      document.getElementById('fontDec').addEventListener('click', () => {
+        fontScale = Math.max(0.9, +(fontScale - 0.1).toFixed(2));
+        document.documentElement.style.setProperty('--fs', fontScale + 'rem');
+      });
+
+      function paintTimer() {
+        const m = Math.floor(elapsedSec / 60);
+        const s = elapsedSec % 60;
+        timerBtn.textContent = `${timerRunning ? '⏸' : '⏱'} ${pad2(m)}:${pad2(s)}`;
+      }
+      timerBtn.addEventListener('click', () => {
+        timerRunning = !timerRunning;
+        if (timerRunning) {
+          timerId = setInterval(() => { elapsedSec++; paintTimer(); }, 1000);
+        } else {
+          clearInterval(timerId);
+        }
+        paintTimer();
+      });
+      document.getElementById('timerReset').addEventListener('click', () => {
+        timerRunning = false;
+        clearInterval(timerId);
+        elapsedSec = 0;
+        paintTimer();
+      });
+
+      render();
+    </script>
+  </body>
+</html>
