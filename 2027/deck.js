@@ -145,7 +145,7 @@
       announcer.textContent = `Slayd ${currentIdx + 1} / ${totalSlides}: ${slides[currentIdx].dataset.title || ''}`;
     }
 
-    if (currentIdx === 2 && !countersAnimated) {
+    if (currentIdx === 3 && !countersAnimated) {
       animateScienceCounters();
     }
   }
@@ -631,7 +631,7 @@
   /* ========================================================================
      12. Live Dynamic Countdown to 10-yanvar 2027 (Tashkent UTC+5)
      ======================================================================== */
-  const WINDOW_START = new Date('2026-12-13T00:00:00+05:00').getTime();
+  const WINDOW_START = new Date('2026-12-12T00:00:00+05:00').getTime();
   const WINDOW_END = new Date('2027-01-10T23:59:59+05:00').getTime();
 
   const cdDays = document.getElementById('cdDays');

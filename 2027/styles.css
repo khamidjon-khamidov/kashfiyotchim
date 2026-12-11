@@ -942,6 +942,61 @@ html[data-mode='scroll'] .slide:not(.slide--dark) {
   color: var(--kk-navy-76);
 }
 
+.mentor-creds {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.45rem;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: var(--kk-navy-76);
+}
+
+.mentor-creds li {
+  position: relative;
+  padding-left: 1.15rem;
+}
+
+.mentor-creds li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: var(--kk-orange);
+  font-weight: 700;
+}
+
+.mentor-creds strong {
+  color: var(--kk-navy);
+}
+
+.pullquote-label {
+  display: block;
+  font-family: 'Inter', sans-serif;
+  font-style: normal;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--kk-orange);
+  margin-bottom: 0.2rem;
+}
+
+.mission-card {
+  padding: 1rem 1.2rem;
+}
+
+.mission-card p {
+  margin: 0.35rem 0 0;
+  font-size: 0.89rem;
+  line-height: 1.52;
+  color: var(--kk-navy-76);
+}
+
+.mission-card strong {
+  color: var(--kk-navy);
+}
+
 .principles-col {
   display: flex;
   flex-direction: column;
