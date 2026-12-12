@@ -78,8 +78,13 @@
   function syncThemeAndChrome(idx) {
     const activeSlide = slides[idx];
     const theme = activeSlide?.dataset.theme || 'light';
+    const act = activeSlide?.dataset.act || 'offer';
     root.dataset.theme = theme;
-    if (deckDock) deckDock.dataset.theme = theme;
+    root.dataset.act = act;
+    if (deckDock) {
+      deckDock.dataset.theme = theme;
+      deckDock.dataset.act = act;
+    }
 
     const metaTheme = document.querySelector('meta[name="theme-color"]');
     if (metaTheme) metaTheme.setAttribute('content', theme === 'dark' ? '#0e2147' : '#fbf1e6');
@@ -107,6 +112,8 @@
 
     if (targetIdx !== currentIdx) {
       pauseAllVideos();
+      const posterModal = document.getElementById('posterModal');
+      if (posterModal && !posterModal.hidden) posterModal.hidden = true;
     }
 
     currentIdx = targetIdx;
@@ -145,7 +152,8 @@
       announcer.textContent = `Slayd ${currentIdx + 1} / ${totalSlides}: ${slides[currentIdx].dataset.title || ''}`;
     }
 
-    if (currentIdx === 3 && !countersAnimated) {
+    // Science counters live on Slide 05 (index 4)
+    if (currentIdx === 4 && !countersAnimated) {
       animateScienceCounters();
     }
   }
@@ -281,7 +289,7 @@
   });
 
   /* ========================================================================
-     5. Keyboard Shortcuts (Respects Input Focus!)
+     5. Keyboard Shortcuts (Respects Input Focus & All Modals)
      ======================================================================== */
   document.addEventListener('keydown', (e) => {
     const tag = document.activeElement?.tagName;
@@ -291,7 +299,12 @@
     }
 
     const videoModal = document.getElementById('videoModal');
+    const posterModal = document.getElementById('posterModal');
     if (e.key === 'Escape') {
+      if (posterModal && !posterModal.hidden) {
+        posterModal.hidden = true;
+        return;
+      }
       if (videoModal && !videoModal.hidden) {
         pauseAllVideos();
         return;
@@ -307,7 +320,13 @@
       return;
     }
 
-    if ((videoModal && !videoModal.hidden) || (gridModal && !gridModal.hidden)) return;
+    if (
+      (videoModal && !videoModal.hidden) ||
+      (gridModal && !gridModal.hidden) ||
+      (posterModal && !posterModal.hidden)
+    ) {
+      return;
+    }
 
     if (e.key === 'g' || e.key === 'G') {
       e.preventDefault();
@@ -354,7 +373,7 @@
     'touchstart',
     (e) => {
       if (root.dataset.mode !== 'deck' || e.touches.length !== 1) return;
-      if (e.target.closest('input, video, .quarter-tabs, .cert-swatches')) return;
+      if (e.target.closest('input, video, .quarter-tabs, .cert-swatches, .poster-viewport')) return;
       touchStartX = e.touches[0].clientX;
       touchStartY = e.touches[0].clientY;
       touchStartTime = performance.now();
@@ -414,7 +433,7 @@
   );
 
   /* ========================================================================
-     7. Animated Science Counters (Slide 03)
+     7. Animated Science Counters (Slide 05)
      ======================================================================== */
   function animateScienceCounters() {
     countersAnimated = true;
@@ -441,29 +460,40 @@
   }
 
   /* ========================================================================
-     8. Slide 07 — Interactive 12-Month 2027 Roadmap
+     8. Slide 07 — Interactive «Asalari» Unit Study Lenses
+     ======================================================================== */
+  const lensShowcase = document.getElementById('unitLensShowcase');
+  lensShowcase?.addEventListener('click', (e) => {
+    const card = e.target.closest('.lens-card');
+    if (!card) return;
+    lensShowcase.querySelectorAll('.lens-card').forEach((c) => c.classList.toggle('is-active', c === card));
+  });
+
+  /* ========================================================================
+     9. Slide 09 — Official 2027 12-Month Unit Study Roadmap + Poster Lightbox
      ======================================================================== */
   const ROADMAP_MONTHS = [
-    { q: 'q1', num: '01 · Yanvar', title: 'Hissiyotlar olami', skill: 'Hissiy intellekt', bg: '#e2edfb', fg: '#1d4f97', desc: 'Hislarni tanish, so‘z bilan ifodalash va injiqliklarni mehr bilan tushunish.' },
-    { q: 'q1', num: '02 · Fevral', title: 'Odob va mehr', skill: 'Munosabatlar', bg: '#e2edfb', fg: '#1d4f97', desc: 'Oilada hurmat, hamdardlik, minnatdorlik va iliq munosabat madaniyati.' },
-    { q: 'q1', num: '03 · Mart', title: 'Sog‘lom odatlar', skill: 'Kun tartibi', bg: '#e2edfb', fg: '#1d4f97', desc: 'Tish yuvish, uyqu tartibi, foydali tanovul va harakatli o‘yinlar odati.' },
-    { q: 'q2', num: '04 · Aprel', title: 'Tabiat va hayvonlar', skill: 'Kuzatuvchanlik', bg: '#e3f3ea', fg: '#1c6d43', desc: '«Daraxtlar qanday o‘sadi?», fasllar, jonivorlar va atrof-muhitga muhabbat.' },
-    { q: 'q2', num: '05 · May', title: 'Nutq va muloqot', skill: 'Ravon nutq', bg: '#e3f3ea', fg: '#1c6d43', desc: 'So‘z boyligi, ravon hikoya tuzish, savol-javoblar va jonli suhbatlar.' },
-    { q: 'q2', num: '06 · Iyun', title: 'Kitobxonlik oyi', skill: 'Mutolaa', bg: '#e3f3ea', fg: '#1c6d43', desc: '«Kitoblar olamiga sayohat», har kungi birgalikdagi mutolaa va diqqatni charxlash.' },
-    { q: 'q3', num: '07 · Iyul', title: 'Kichik muhandislar', skill: 'Mantiq', bg: '#fef4dd', fg: '#9e6200', desc: 'Uydagi buyumlardan qurish, kichik tajribalar, mantiq va fazoviy tafakkur.' },
-    { q: 'q3', num: '08 · Avgust', title: 'Ijodkorlik fasli', skill: 'Mayda motorika', bg: '#fef4dd', fg: '#9e6200', desc: 'Plastilin, bo‘yoqlar, applikatsiya — barmoqlar mahorati va erkin tasavvur.' },
-    { q: 'q3', num: '09 · Sentyabr', title: '«Men o‘zim qila olaman»', skill: 'Mustaqillik', bg: '#fef4dd', fg: '#9e6200', desc: 'Mustaqil kiyinish, o‘yinchoqlarni yig‘ish, o‘ziga ishonch va kichik mas’uliyat.' },
-    { q: 'q4', num: '10 · Oktyabr', title: 'Mahramiyat va chegaralar', skill: 'Xavfsizlik', bg: '#fdeade', fg: '#b44a07', desc: 'Shaxsiy chegaralar, «yo‘q» deya olish va yoshga mos nozik himoya tarbiyasi.' },
-    { q: 'q4', num: '11 · Noyabr', title: 'Vaqtni qadrlash', skill: 'Intizom', bg: '#fdeade', fg: '#b44a07', desc: 'Kun tartibi, kutish sabri, «hozir va keyin» tushunchasi va tartibli kun.' },
-    { q: 'q4', num: '12 · Dekabr', title: 'Yillik sarhisob', skill: 'Bayram', bg: '#fdeade', fg: '#b44a07', desc: 'Bir yillik kashfiyotlar bayrami, farzandning o‘sishini nishonlash va xotiralar.' }
+    // Exact 12 months from official 2027 poster (stored chronologically for "Barcha 12 oy" & year dots)
+    { q: 'qish', short: 'Yan', num: 'Yanvar', title: 'Oy', skill: 'Kuzatish · Astronomiya', bg: '#e2edfb', fg: '#1d4f97', desc: 'Tungi osmon, oy shakllari, yulduzlar va koinotga ilk bolalarcha hayrat.' },
+    { q: 'qish', short: 'Fev', num: 'Fevral', title: 'Ramazon (yengil dastur)', skill: 'Ma’naviyat · Qadriyat', bg: '#e2edfb', fg: '#1d4f97', desc: 'Mehr, sabr, saxovat va oilaviy iliqlik — Ramazonga mos sokin, bosimsiz ritmda.' },
+    { q: 'bahor', short: 'Mar', num: 'Mart', title: 'Suv', skill: 'Fizika · Ekologiya', bg: '#e3f3ea', fg: '#1c6d43', desc: 'Tomchidan daryogacha — suv aylanishi, suzish-cho‘kish tajribalari va tejamkorlik.' },
+    { q: 'bahor', short: 'Apr', num: 'Aprel', title: 'Urug‘', skill: 'Biologiya · G‘amxo‘rlik', bg: '#e3f3ea', fg: '#1c6d43', desc: 'Kichik donadan hayot unishi — o‘z qo‘li bilan ekish, parvarishlash va sabr maktabi.' },
+    { q: 'bahor', short: 'May', num: 'May', title: 'Asalari', skill: 'Geometriya · Tabiat', bg: '#e3f3ea', fg: '#1c6d43', desc: 'Oltiburchak mo‘jizasi, gullarni changlatish va hamjihat mehnat siri.' },
+    { q: 'yoz', short: 'Iyn', num: 'Iyun', title: 'Qushlar', skill: 'Tabiat · Ijod', bg: '#fef4dd', fg: '#9e6200', desc: 'Parvoz qanotlari, uya qurish va atrofimizdagi qanotli do‘stlarni kuzatish.' },
+    { q: 'yoz', short: 'Iyl', num: 'Iyul', title: 'Quyosh', skill: 'Ilm-fan · Tajriba', bg: '#fef4dd', fg: '#9e6200', desc: 'Yorug‘lik, soya teatrlari, issiqlik va tabiatdagi hayot energiyasi.' },
+    { q: 'yoz', short: 'Avg', num: 'Avgust', title: 'Ko‘priklar', skill: 'Muhandislik · Mantiq', bg: '#fef4dd', fg: '#9e6200', desc: 'Muvozanat, tayanch va uydagi buyumlardan mustahkam ko‘prik qurish ixtirolari.' },
+    { q: 'kuz', short: 'Sen', num: 'Sentabr', title: 'Non', skill: 'Amaliy hayot · Shukr', bg: '#fdeade', fg: '#b44a07', desc: 'Bug‘doydan issiq dasturxongacha — mehnat qadri, xamir va oilaviy pazandalik.' },
+    { q: 'kuz', short: 'Okt', num: 'Oktabr', title: 'Daraxt', skill: 'Ekologiya · San’at', bg: '#fdeade', fg: '#b44a07', desc: 'Ildizdan barggacha — fasllar almashinuvi, barglar san’ati va tabiat bilan do‘stlik.' },
+    { q: 'kuz', short: 'Noy', num: 'Noyabr', title: 'Uy', skill: 'Me’morchilik · Oila', bg: '#fdeade', fg: '#b44a07', desc: 'Dunyo uylari, me’morchilik asoslari va o‘z uyingizning iliq makoni.' },
+    { q: 'qish', short: 'Dek', num: 'Dekabr', title: 'Muz', skill: 'Tajriba · Sensorika', bg: '#e2edfb', fg: '#1d4f97', desc: 'Suvning qishki mo‘jizasi, erish-muzlatish tajribalari va qor sirlari.' }
   ];
 
   const QUARTER_DESC = {
-    q1: '<strong>1-fasl · Qish (Yanvar — Mart):</strong> Ichki dunyo, hissiy xotirjamlik va sog‘lom poydevor',
-    q2: '<strong>2-fasl · Bahor (Aprel — Iyun):</strong> Dunyoni kashf etish, ravon nutq va kitobxonlik',
-    q3: '<strong>3-fasl · Yoz (Iyul — Sentyabr):</strong> Kichik muhandislik, ijodkorlik va «Men o‘zim!» mustaqilligi',
-    q4: '<strong>4-fasl · Kuz (Oktyabr — Dekabr):</strong> Shaxsiy chegaralar, vaqt qadri va yillik katta sarhisob',
-    all: '<strong>To‘liq 2027-yil (12 oy):</strong> Bolajonni ichki xotirjamlikdan mustaqillikkacha yetaklaydigan yaxlit yo‘l'
+    qish: '<strong>❄️ Qish · Osmon va tabiat sirlari:</strong> Yanvar (Oy) · Fevral (Ramazon — yengil dastur) · Dekabr (Muz)',
+    bahor: '<strong>🌱 Bahor · Hayotning uyg‘onishi:</strong> Mart (Suv) · Aprel (Urug‘) · May (Asalari)',
+    yoz: '<strong>☀️ Yoz · Harakat, energiya va ixtirolar:</strong> Iyun (Qushlar) · Iyul (Quyosh) · Avgust (Ko‘priklar)',
+    kuz: '<strong>🍂 Kuz · Tabiat va inson hayoti:</strong> Sentabr (Non) · Oktabr (Daraxt) · Noyabr (Uy)',
+    all: '<strong>To‘liq 2027-yil (12 oy):</strong> Fasllar bilan hamnafas 12 ta Unit Study mavzusi'
   };
 
   const roadmapGrid = document.getElementById('roadmapGrid');
@@ -494,11 +524,10 @@
       .join('');
 
     if (yearDots) {
-      const shortNames = ['Yan', 'Fev', 'Mar', 'Apr', 'May', 'Iyn', 'Iyl', 'Avg', 'Sen', 'Okt', 'Noy', 'Dek'];
       yearDots.innerHTML = ROADMAP_MONTHS.map(
-        (m, i) => `
+        (m) => `
         <button type="button" class="year-dot-btn ${isAll || m.q === quarter ? 'is-in-quarter' : ''}" data-select-q="${m.q}">
-          ${shortNames[i]}
+          ${m.short}
         </button>`
       ).join('');
     }
@@ -518,10 +547,37 @@
     const dot = e.target.closest('[data-select-q]');
     if (dot) selectQuarter(dot.dataset.selectQ);
   });
-  selectQuarter('q1');
+  selectQuarter('qish');
+
+  // Official 2027 Plan Poster Lightbox
+  const posterModal = document.getElementById('posterModal');
+  const openPosterBtn = document.getElementById('openPosterBtn');
+  const posterImg = document.getElementById('posterImg');
+  const posterZoomIn = document.getElementById('posterZoomIn');
+  const posterZoomOut = document.getElementById('posterZoomOut');
+  const posterZoomReset = document.getElementById('posterZoomReset');
+
+  let posterZoom = 1;
+  function setPosterZoom(next) {
+    posterZoom = Math.max(1, Math.min(2.4, Math.round(next * 100) / 100));
+    if (!posterImg) return;
+    posterImg.style.setProperty('--poster-zoom', String(posterZoom));
+    posterImg.classList.toggle('is-zoomed', posterZoom > 1.01);
+    if (posterZoomReset) posterZoomReset.textContent = `${Math.round(posterZoom * 100)}%`;
+  }
+
+  openPosterBtn?.addEventListener('click', () => {
+    if (!posterModal) return;
+    setPosterZoom(1);
+    posterModal.hidden = false;
+  });
+  posterImg?.addEventListener('click', () => setPosterZoom(posterZoom > 1.05 ? 1 : 1.75));
+  posterZoomIn?.addEventListener('click', () => setPosterZoom(posterZoom + 0.35));
+  posterZoomOut?.addEventListener('click', () => setPosterZoom(posterZoom - 0.35));
+  posterZoomReset?.addEventListener('click', () => setPosterZoom(1));
 
   /* ========================================================================
-     9. Slide 08 — Interactive @KashfiyotchimBot Phone Showcase
+     10. Slide 11 — Interactive @KashfiyotchimBot Phone Showcase
      ======================================================================== */
   const phoneTabButtons = Array.from(document.querySelectorAll('[data-phone-tab]'));
   const phoneViews = Array.from(document.querySelectorAll('[data-phone-view]'));
@@ -544,27 +600,7 @@
   });
 
   /* ========================================================================
-     10. Slide 10 — Cinema Video Theater Modal
-     ======================================================================== */
-  const videoModal = document.getElementById('videoModal');
-  const cinemaVideo = document.getElementById('cinemaVideo');
-  const cinemaTitle = document.getElementById('cinemaTitle');
-  const cinemaQuote = document.getElementById('cinemaQuote');
-
-  document.querySelectorAll('[data-video-src]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      if (!videoModal || !cinemaVideo) return;
-      cinemaVideo.src = btn.dataset.videoSrc || '';
-      cinemaVideo.poster = btn.dataset.videoPoster || '';
-      if (cinemaTitle) cinemaTitle.textContent = btn.dataset.videoTitle || '';
-      if (cinemaQuote) cinemaQuote.textContent = btn.dataset.videoQuote || '';
-      videoModal.hidden = false;
-      cinemaVideo.play().catch(() => {});
-    });
-  });
-
-  /* ========================================================================
-     11. Slide 11 — Interactive 5-Template Certificate Studio + Live Name
+     11. Slide 12 — Interactive 5-Template Certificate Studio + Live Name
      ======================================================================== */
   const liveCert = document.getElementById('liveCert');
   const certPaperWrap = document.getElementById('certPaperWrap');
@@ -583,23 +619,23 @@
     },
     KLASSIK: {
       title: 'Yanvar kashfiyotchisi',
-      reason: 'Yanvar oyi davomida mashg‘ulotlarda mehr va faollik bilan qatnashgani uchun',
+      reason: '«Oy» Unit Study oyida farzandi bilan mehr va faollik bilan qatnashgani uchun',
       date: '31-yanvar 2027'
     },
     TONG: {
       title: 'Bahor kashfiyotchisi',
-      reason: 'Aprel oyi davomida farzandi bilan ijodiy kashfiyotlar qilgani uchun',
-      date: '30-aprel 2027'
+      reason: '«Asalari» oyida farzandi bilan ijodiy kashfiyotlar qilgani uchun',
+      date: '31-may 2027'
     },
     KOSMOS: {
       title: 'Kichik muhandis onasi',
-      reason: 'Iyul oyi mashg‘ulotlarida izchil va ilhom bilan qatnashgani uchun',
-      date: '31-iyul 2027'
+      reason: '«Ko‘priklar» oyida izchil va ilhom bilan qatnashgani uchun',
+      date: '31-avgust 2027'
     },
     QUYOSH: {
-      title: 'Sentyabr kashfiyotchisi',
-      reason: '«Men o‘zim qila olaman» oyida farzandi bilan birga o‘sgani uchun',
-      date: '30-sentyabr 2027'
+      title: 'Kuz kashfiyotchisi',
+      reason: '«Non» oyida farzandi bilan birga o‘sgani va amaliy tajribalar qilgani uchun',
+      date: '30-sentabr 2027'
     }
   };
 
@@ -629,7 +665,27 @@
   });
 
   /* ========================================================================
-     12. Live Dynamic Countdown to 10-yanvar 2027 (Tashkent UTC+5)
+     12. Slide 13 — Cinema Video Theater Modal
+     ======================================================================== */
+  const videoModal = document.getElementById('videoModal');
+  const cinemaVideo = document.getElementById('cinemaVideo');
+  const cinemaTitle = document.getElementById('cinemaTitle');
+  const cinemaQuote = document.getElementById('cinemaQuote');
+
+  document.querySelectorAll('[data-video-src]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      if (!videoModal || !cinemaVideo) return;
+      cinemaVideo.src = btn.dataset.videoSrc || '';
+      cinemaVideo.poster = btn.dataset.videoPoster || '';
+      if (cinemaTitle) cinemaTitle.textContent = btn.dataset.videoTitle || '';
+      if (cinemaQuote) cinemaQuote.textContent = btn.dataset.videoQuote || '';
+      videoModal.hidden = false;
+      cinemaVideo.play().catch(() => {});
+    });
+  });
+
+  /* ========================================================================
+     13. Live Dynamic Countdown to 10-yanvar 2027 (Tashkent UTC+5)
      ======================================================================== */
   const WINDOW_START = new Date('2026-12-12T00:00:00+05:00').getTime();
   const WINDOW_END = new Date('2027-01-10T23:59:59+05:00').getTime();
@@ -646,7 +702,6 @@
     const now = Date.now();
     const diff = WINDOW_END - now;
 
-    // Update enrollment bar progress
     if (windowProgressFill) {
       const pct = Math.max(8, Math.min(100, ((now - WINDOW_START) / (WINDOW_END - WINDOW_START)) * 100));
       windowProgressFill.style.width = `${pct}%`;
@@ -681,7 +736,7 @@
   setInterval(updateCountdown, 1000);
 
   /* ========================================================================
-     13. Initial Route Resolution (#slide-XX & ?mode=scroll)
+     14. Initial Route Resolution (#slide-XX & ?mode=scroll)
      ======================================================================== */
   function readHashSlide() {
     const m = window.location.hash.match(/slide-(\d+)/i);
