@@ -7,7 +7,7 @@
 
 > **Muhim eslatma taqdimotchiga:**
 > - **1–5-slaydlarda klub haqida sotingan ohangda gapirmang** — toza foyda, iliqlik va hamdardlik bering.
-> - **«Zehn poydevori»** klub tarkibiga kirmaydi — uni faqat 2-slaydda Go‘zalxon Xamidovaning mualliflik loyihalari qatorida tilga oling.
+> - **«Zehn poydevori»** klub tarkibiga kirmaydi — uni faqat 2-slaydda shaxsiy loyihalarim qatorida tilga olaman.
 > - **Hech qachon aybdorlik uyg‘otmang:** har bir og‘riq ortidan «Muammo sizda emas, tayyor tizim yo‘qligida» degan yengillik bering.
 
 ---
@@ -27,24 +27,24 @@
 >
 > «Boshlash oson, davom ettirish-chi?» Bugungi suhbatimiz aynan shu savoldan boshlanadi. Avvalo har birimizni qiynaydigan eng hayotiy savolga ilm va tajriba asosida javob topamiz: nega yaxshi niyat bilan boshlagan odatlarimiz bir haftada so‘nib qoladi va ularni bosimsiz qanday davom ettirish mumkin? Ikkinchi qismda esa mana shu yechim asosida yaratilgan **«Kashfiyotchim 2027»** yillik dasturi bilan tanishamiz.
 >
-> **Keyingi slaydga o‘tish:** *«Boshlashdan oldin yangi qo‘shilgan onajonlarimiz bilan ustozimiz va falsafamiz haqida ikki og‘iz tanishib olaylik.»*
+> **Keyingi slaydga o‘tish:** *«Boshlashdan oldin yangi qo‘shilgan onajonlarimiz bilan qisqacha tanishib olaylik — o‘zim va pedagogik falsafam haqida ikki og‘iz aytib beraman.»*
 
 ---
 
 ### SLAYD 02 · Ustoz va falsafa — Go‘zalxon Xamidova (GuzalMoon)
 - **Vaqt:** 2 daqiqa · **Ohang:** Kamtarona, samimiy, ishonchli
 
-> **[Sokin, kamtarona va mehrli ohangda]**
+> **[Sokin, kamtarona va samimiy ohangda]**
 >
-> Bugungi uchrashuvimiz va «Kashfiyotchim» klubining muallifi — **Go‘zalxon Xamidova**, ko‘pchilik ijtimoiy tarmoqlardan **GuzalMoon** nomi bilan taniydi.
+> Yangi qo‘shilgan onajonlarimiz bilan qisqacha tanishib olaylik. Mening ismim **Go‘zalxon Xamidova** — ko‘pchilik ijtimoiy tarmoqlardan **GuzalMoon** nomi bilan taniydi.
 >
-> U kishi ta’lim sohasida **Estoniyadagi Tallinn universiteti magistri**, **Xalqaro AMI Montessori sertifikatiga ega pedagog**, Asaxiy Books’da chop etilgan **«Kichik kashfiyotchi»** kitobi, **«Kashfiyotchim»** klubi hamda alohida **«Zehn poydevori»** va **«Nutqi Ravonim»** ta’lim dasturlari muallifi.
+> Ta’lim sohasida **Estoniyadagi Tallinn universitetida magistraturani** tamomlaganman, **Xalqaro AMI Montessori sertifikatiga ega pedagogman**. Asaxiy Books’da chop etilgan **«Kichik kashfiyotchi»** kitobi, **«Kashfiyotchim»** klubi hamda alohida **«Zehn poydevori»** va **«Nutqi Ravonim»** ta’lim dasturlari muallifiman.
 >
 > **[Pauza, ovozni yanada yumshatib]**
 >
-> Lekin bu barcha diplom va unvonlardan avval u ham siz kabi **ikki farzandning onasi**. U ham charchagan oqshomlarni, rejalar buzilgan kunlarni va «bolamga qanday qilib o‘zimni qiynamasdan eng yaxshisini bera olaman?» degan o‘ylarni o‘z hayotida his qilgan.
+> Lekin bu barcha diplom va unvonlardan avval **men ham siz kabi ikki farzandning onasiman**. Men ham charchagan oqshomlarni, rejalar buzilgan kunlarni va «bolamga qanday qilib o‘zimni qiynamasdan eng yaxshisini bera olaman?» degan o‘ylarni o‘z hayotimda his qilganman.
 >
-> Ana shu ilm va onalik tajribasidan bitta sodda, ammo juda kuchli pedagogik shior tug‘ilgan: **«Oz-oz, muntazamlik va mehr bilan»**. Bola rivoji uchun mukammallik kerak emas — kichik, ammo muntazam va mehrga to‘la qadamlar yetarli.
+> Yillar davomida olgan bilimlarim va onalik tajribam meni bitta sodda, ammo juda kuchli pedagogik shiorga olib keldi: **«Oz-oz, muntazamlik va mehr bilan»**. Bola rivoji uchun mukammallik kerak emas — kichik, ammo muntazam va mehrga to‘la qadamlar yetarli.
 >
 > **Keyingi slaydga o‘tish:** *«Endi keling, bepul darsimizning yuragiga kiraylik — har birimizga juda tanish bo‘lgan bir haftalik hikoyadan boshlaymiz.»*
 
@@ -222,7 +222,7 @@
 >
 > Masalan, bugun chatda faol qatnashgan **[Onaning ismi]** opa, ruxsatingiz bilan ismingizni 2027-yilgi **Yillik maxsus sertifikat**ga yozib ko‘ramiz… Qarang, qanday go‘zal yarashdi!
 >
-> Endi bir lahzaga ko‘z oldingizga keltiring: 2027-yil 31-dekabr. Choynak bug‘lanib turibdi. Qo‘lingizda esa yil bo‘yi to‘ldirgan **«Oilaviy xotiralar kitobi»** va Go‘zalxon Xamidova imzoli mana shu **Yillik maxsus sertifikat**. Bir yil baribir tez o‘tadi, azizlar — savol bitta: 2027-yil tugaganda qo‘limizda qanday iz qoladi?
+> Endi bir lahzaga ko‘z oldingizga keltiring: 2027-yil 31-dekabr. Choynak bug‘lanib turibdi. Qo‘lingizda esa yil bo‘yi to‘ldirgan **«Oilaviy xotiralar kitobi»** va mening shaxsiy imzom tushirilgan mana shu **Yillik maxsus sertifikat**. Bir yil baribir tez o‘tadi, azizlar — savol bitta: 2027-yil tugaganda qo‘limizda qanday iz qoladi?
 >
 > **Keyingi slaydga o‘tish:** *«Bu shunchaki chiroyli reja emas — keling, hozirning o‘zida klubda shug‘ullanayotgan onajonlar va bolajonlarning jonli videolarini ko‘ramiz.»*
 
@@ -292,4 +292,4 @@
 >
 > **Boshlash oson. 2027-yilda esa birga davom etamiz.**
 >
-> Qabul **12-dekabrdan 10-yanvargacha** ochiq. Har biringizni, farzandlaringizni va go‘zal oilangizni **«Kashfiyotchim 2027»** safida **«Oz-oz, muntazamlik va mehr bilan»** kutib qolamiz. Bugungi vaqtingiz va ochiq qalbingiz uchun katta rahmat!
+> Qabul **12-dekabrdan 10-yanvargacha** ochiq. Har biringizni, farzandlaringizni va go‘zal oilangizni **«Kashfiyotchim 2027»** safida **«Oz-oz, muntazamlik va mehr bilan»** kutib qolaman. Bugungi vaqtingiz va ochiq qalbingiz uchun katta rahmat!
