@@ -2,7 +2,7 @@
 
 - **Format:** Avval qimmatli bepul dars (*«Boshlash oson, davom ettirish-chi?»*) + so‘ngra tabiiy o‘tish bilan **«Kashfiyotchim 2027»** yillik Unit Study klubi taqdimoti.
 - **Umumiy davomiylik:** ~32–36 daqiqa (jonli savol-javob va chat faolligi bilan ~40–45 daqiqa).
-- **Qabul oynasi:** **12-dekabr — 10-yanvar** · **Yosh oralig‘i:** **1,5 yoshdan 10 yoshgacha** (*Bola · Ona · Oila*).
+- **Qabul oynasi:** **12-dekabr — 10-yanvar** · **Yosh oralig‘i:** **1,5 yoshdan 6 yoshgacha** (*Bola · Ona · Oila*).
 - **Telefon teleprompteri:** [`notes.html`](./notes.html) — `https://goaltree.app/kashfiyotchim/2027/notes.html`
 
 > **Muhim eslatma taqdimotchiga:**
@@ -116,7 +116,7 @@
 >
 > **Maqsadimiz:** qiziquvchan, mustaqil fikrlaydigan, mehribon va mas’uliyatli shaxs tarbiyasiga hissa qo‘shish. Bir yil ichida bolajon **8 ta asosiy yo‘nalishda** uyg‘un o‘sadi: kitobxonlik va til, matematika va mantiq, ilm-fan va tajriba, ijodkorlik, hissiy ko‘nikmalar, axloqiy qadriyatlar, amaliy hayot va jismoniy faollik.
 >
-> Va eng go‘zali — bu dastur uch tomonni birdaniga o‘ylaydi: **1,5 yoshdan 10 yoshgacha bo‘lgan bola**, shaxsiy va pedagogik o‘sayotgan **ona** hamda birgalikdagi an’analar bilan birlashadigan **oila**.
+> Va eng go‘zali — bu dastur uch tomonni birdaniga o‘ylaydi: **1,5 yoshdan 6 yoshgacha bo‘lgan bola**, shaxsiy va pedagogik o‘sayotgan **ona** hamda birgalikdagi an’analar bilan birlashadigan **oila**.
 >
 > **Keyingi slaydga o‘tish:** *«Xo‘sh, 2027-yilning yuragi bo‘lgan "Unit Study" o‘zi nima va u uyda qanday ishlaydi? Eng sevimli mavzularimizdan biri misolida ko‘ramiz.»*
 
@@ -143,19 +143,19 @@
 
 ---
 
-### SLAYD 08 · Multisensor va Multilevel (1,5 – 10 yosh bir stolda)
+### SLAYD 08 · Multisensor va Multilevel (1,5 – 6 yosh bir stolda)
 - **Vaqt:** 2,5 daqiqa · **Ohang:** Quvonchli, yengillik beruvchi, amaliy
 
 > **[1-slaydda chatda 2–3 bolali onalar yozgan yoshlarga murojaat qiling!]**
 >
-> Ko‘p onajonlar so‘rashadi: *«Bitta bolam 2 yoshda, bittasi 5 yoshda, kattasi 8 yoshda — uchalasiga uch xil reja tuzishga qanday ulguraman?»* Javobi — **Multisensor va Multilevel**.
+> Ko‘p onajonlar so‘rashadi: *«Bitta bolam 2 yoshda, bittasi 3,5 yoshda, kattasi 5,5 yoshda — uchalasiga uch xil reja tuzishga qanday ulguraman?»* Javobi — **Multisensor va Multilevel**.
 >
 > Avvalo **Multisensor**: telefon ekrani tekis — u faqat ko‘z va quloqni passiv band qiladi. Jonli mashg‘ulotda esa bola **ko‘radi, ushlaydi, eshitadi, hidlaydi, tatib ko‘radi va harakat qiladi** — eng zo‘r laboratoriya esa uyingizdagi oddiy oshxona! Qimmat o‘yinchoq ham, printer ham shart emas.
 >
-> Endi **Multilevel (1,5 – 10 yosh)** qanday ishlashiga qarang — bitta «Asalari» mavzusi, bitta dasturxon:
-> - **1,5–3 yoshli kichkintoy** sariq-qora ranglarni ajratadi, «vizz» deb kuladi, qoshiqcha bilan asal tatib ko‘radi;
-> - **3–6 yoshli bolajon** oltiburchak uyalar yopishtiradi, chang tashish o‘yinini o‘ynaydi, hikoya tuzadi;
-> - **6–10 yoshli kattangiz** esa oltiburchak mustahkamligini tajribada sinaydi, kundalik yozadi va kichik ukasiga ustozlik qiladi!
+> Endi **Multilevel (1,5 – 6 yosh)** qanday ishlashiga qarang — bitta «Asalari» mavzusi, bitta dasturxon:
+> - **1,5–2,5 yoshli kichkintoy** sariq-qora ranglarni ajratadi, «vizz» deb kuladi, qoshiqcha bilan asal tatib ko‘radi;
+> - **2,5–4 yoshli bolajon** oltiburchak uyalar yopishtiradi, ranglarni juftlaydi, mayda motorika bilan o‘ynaydi;
+> - **4–6 yoshli kattangiz** esa kataklarni sanaydi, changlatish haqida hikoya tuzadi va kichik ukasiga yordam beradi!
 >
 > Siz faqat **bir marta** tayyorlanasiz — aka-uka va opa-singillar esa urishish o‘rniga bir stolda totuvlikda o‘sadi.
 >
@@ -252,7 +252,7 @@
 >
 > **Yillik «Kashfiyotchim 2027» klubi** esa bir marta xotirjam qaror qilib, butun yil boshingizni bo‘shatish demakdir:
 > - **12 oylik to‘liq Unit Study** (4 fasl, 12 mavzu + Ramazonda yengil dastur);
-> - **Multilevel (1,5 – 10 yosh)** — barcha farzandlaringiz bitta paketda;
+> - **Multilevel (1,5 – 6 yosh)** — turli yoshdagi bolajonlaringiz bitta paketda;
 > - **«Dadam bilan»** kitobxonlik chellenji va 12 bobli **«Oilaviy xotiralar kitobi»**;
 > - **Onalar rivoji:** butun yil audio-kitoblar, podkastlar va onalar chellenjlari *(uy ishlari orasida tinglashga qulay)*;
 > - Har oy sertifikatlar, bonus sovg‘alar va yakunda **Yillik maxsus sertifikat**.
