@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Taqdimotchi hamrohi (16 slayd) — Kashfiyotchim Klubi 2027</title>
+    <title>Taqdimotchi hamrohi (18 slayd) — Go‘zalxon Xamidova · Kashfiyotchim 2027</title>
     <meta name="robots" content="noindex, nofollow" />
     <link rel="icon" type="image/svg+xml" href="assets/icons/logo.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -218,7 +218,7 @@
       <div class="top-row">
         <div class="brand">
           <img src="assets/icons/logo.svg" alt="" width="24" height="24" />
-          <span>Taqdimotchi hamrohi · 2027 (16 slayd)</span>
+          <span>Go‘zalxon nutqi · 18 slayd</span>
         </div>
         <div class="controls">
           <button type="button" class="timer-pill" id="timerBtn" title="Taymerni boshlash / to‘xtatish">⏱ 00:00</button>
@@ -249,7 +249,7 @@
     <nav class="bottom-nav" aria-label="Slayd nutqi navigatsiyasi">
       <div class="bottom-inner">
         <button type="button" class="nav-big" id="prevNote">← Oldingi</button>
-        <span class="counter" id="noteCounter">01 / 16</span>
+        <span class="counter" id="noteCounter">01 / 18</span>
         <button type="button" class="nav-big nav-big--next" id="nextNote">Keyingi →</button>
       </div>
     </nav>
@@ -257,206 +257,223 @@
     <script>
       const NOTES = [
         {
-          short: '01 · Dars muqovasi',
+          short: '01 · Muqova',
           title: '01 · «Boshlash oson, davom ettirish-chi?»',
-          time: '⏱ 2 daqiqa · Bepul dars',
-          tone: 'Ohang: Iliq, xotirjam, sotuvsiz',
+          time: '⏱ 2 daqiqa · Mahorat darsi',
+          tone: 'Ohang: Iliq, xotirjam, sof dars',
           body: [
-            { cue: '🎬 Sahnada tabassum bilan, shoshmasdan. Bu qismda klub sotilmaydi — sof foyda bering.' },
-            'Assalomu alaykum, aziz onajonlar, xush kelibsiz! Bugun kechqurun ming xil yumushdan bir soatgina vaqt ajratib, farzandingiz va o‘zingiz uchun shu yerga kelganingizning o‘zi — juda katta mehr belgisi.',
-            { cue: '💬 CHAT ISHORASI #1: «Chatga farzandlaringiz necha yoshda ekanini yozing!» (Har xil yoshli 2–3 bolali onalarni eslab qoling — 8-slaydda tilga olasiz!)' },
-            '<strong>«Boshlash oson, davom ettirish-chi?»</strong> Avvalo har birimizni qiynaydigan eng hayotiy savolga ilm va tajriba asosida javob topamiz: nega yaxshi niyat bilan boshlagan odatlarimiz bir haftada so‘nib qoladi? Ikkinchi qismda esa mana shu yechim asosida yaratilgan <strong>«Kashfiyotchim 2027»</strong> yillik dasturi bilan tanishamiz.'
+            { cue: '🎬 1–7-slaydlarda klub haqida sotingan ohangda gapirmang — toza ilm va iliqlik bering.' },
+            'Assalomu alaykum, aziz onajonlar! Bugun vaqt ajratib, farzandingiz kelajagi uchun shu yerga kelganingizdan juda xursandman.',
+            { cue: '💬 CHAT ISHORASI #1: «Kim dushanbadan har kuni shug‘ullanaman deb so‘z berib, 3–4 kunda qolib ketgan? Chatga + va farzandlaringiz yoshini yozing!» (Har xil yoshli 2–3 bolali onalarni eslab qoling — 10-slaydda tilga olasiz!)' },
+            'Bugun men sizga yana bir uzun o‘yinlar ro‘yxatini bermayman. Biz nega odatlarimiz uzilib qolishi, 1,5–6 yoshda bola miyasida nimalar sodir bo‘layotgani va kuniga 15 daqiqa bilan barqaror odat qurish formulasini ko‘rib chiqamiz.'
           ],
-          bridge: '«Boshlashdan oldin yangi qo‘shilgan onajonlarimiz bilan qisqacha tanishib olaylik — o‘zim va pedagogik falsafam haqida ikki og‘iz aytib beraman.»'
+          bridge: '«Meni yaqindan tanimaydiganlar uchun qisqacha o‘zim va tajribam haqida aytib o‘tay.»'
         },
         {
           short: '02 · Men haqimda',
-          title: '02 · Go‘zalxon Xamidova (GuzalMoon)',
-          time: '⏱ 2 daqiqa · Tanishuv',
+          title: '02 · Go‘zalxon Xamidova — Polsha, Estoniya va onalik',
+          time: '⏱ 2,5 daqiqa · Tanishuv',
           tone: 'Ohang: Kamtarona, samimiy',
           body: [
-            { cue: '🎬 Kamtarona, sokin ohangda. Eslatma: «Zehn poydevori» faqat shaxsiy loyihalarim qatorida, klub tarkibiga KIRMAYDI!' },
-            'Yangi qo‘shilgan onajonlarimiz bilan qisqacha tanishib olaylik. Mening ismim <strong>Go‘zalxon Xamidova</strong> — ko‘pchilik ijtimoiy tarmoqlardan <strong>GuzalMoon</strong> nomi bilan taniydi. Estoniyadagi Tallinn universitetida magistraturani tamomlaganman, xalqaro AMI Montessori sertifikatiga ega pedagogman. «Kichik kashfiyotchi» kitobi (Asaxiy Books), «Kashfiyotchim» klubi hamda alohida «Zehn poydevori» va «Nutqi Ravonim» ta’lim dasturlari muallifiman.',
-            'Lekin barcha diplom va unvonlardan avval <strong>men ham siz kabi ikki farzandning onasiman</strong>. Men ham charchagan oqshomlar va rejalar buzilgan kunlardan o‘tib, bitta sodda, ammo juda kuchli shiorga kelganman:',
-            '<strong>«Oz-oz, muntazamlik va mehr bilan.»</strong> Bola rivoji uchun mukammallik emas — kichik, muntazam va mehrli qadamlar yetarli.'
+            { cue: '🎬 Eslatma: «Zehn poydevori» faqat shaxsiy mualliflik loyihalarim qatorida — klub tarkibiga KIRMAYDI!' },
+            'Mening ismim <strong>Go‘zalxon Xamidova</strong> (GuzalMoon). Men shunchaki kitob o‘qib gapiradigan nazariyotchi emasman: <strong>Tallinn universiteti</strong> (Estoniya) magistriman, xalqaro <strong>AMI Montessori</strong> pedagogi sifatida <strong>Polsha va Estoniyada</strong> bolalar bilan har kuni yuzma-yuz ishlaganman. «Kichik kashfiyotchi» kitobi, «Zehn poydevori», «Nutqi Ravonim» va «Kashfiyotchim» klubi muallifiman — lekin eng katta maktabim <strong>ikki farzand onasi</strong> bo‘lishim.',
+            'Polsha, Estoniya va onalik menga 3 haqiqatni o‘rgatdi: <strong>1)</strong> Mukammal ona emas, yonida bor ona kerak; <strong>2)</strong> Qimmat o‘yinchoq emas, uydagi to‘g‘ri muhit rivojlantiradi; <strong>3)</strong> Muntazamlik iroda bilan emas, yengil tizim bilan yashaydi: <strong>«Oz-oz, muntazamlik va mehr bilan»</strong>.'
           ],
-          bridge: '«Endi bepul darsimizning yuragiga kiramiz — har birimizga tanish 7 kunlik zanjirdan boshlaymiz.»'
+          bridge: '«Endi keling, har birimiz boshdan kechirgan o‘sha tanish 7 kunlik halqaga qaraylik.»'
         },
         {
-          short: '03 · 7 kunlik sikl',
-          title: '03 · Bepul dars (1/3) — «Dushanbadan boshlayman!»',
-          time: '⏱ 2,5 daqiqa · Hamdardlik',
+          short: '03 · 7 kunlik halqa',
+          title: '03 · Dars 1/5 — «Dushanbadan boshlayman!»',
+          time: '⏱ 2 daqiqa · Hamdardlik',
           tone: 'Ohang: Iliq, aybdorliksiz',
           body: [
-            { cue: '💬 CHAT ISHORASI #2: «Kimda chiroyli odat dushanba boshlanib, juma to‘xtab qolgan? Chatga + qo‘ying!»' },
-            '1-kun — ilhom, qog‘oz-qalam, ko‘zda uchqun. 3-kun — hayot o‘z so‘zini aytadi: mehmon, ish, charchoq. 5-kun — ichki og‘irlik: «Ana, yana tashlab qo‘ydim… Mendan chiqmas ekan.» 7-kun — jimlik.',
-            { cue: '⏸ 2 soniya pauza, ovozni yumshatib' },
-            'Aziz onajonlar, bugun yuragingizga muhrlab qo‘ying: <strong>siz yomon ona emassiz va irodangiz ham kuchsiz emas.</strong> Muammo sizda emas — tizimsiz, yolg‘iz urinishda.'
+            'Dushanba tongi: <strong>ko‘zingizda uchqun</strong>, yangi daftar, 20 ta saqlangan o‘yin — «Endi har kuni shug‘ullanamiz!» Seshanba-chorshanbada uy ishlari, mehmon, injiqlik aralashadi.',
+            'Payshanba-jumada bir kun qolib ketadi — «ertaga o‘rnini to‘ldiraman» deysiz, lekin charchoq ustun kelib <strong>hafsalangiz pir bo‘ladi</strong>. Shanba-yakshanbada daftar chetga suriladi, ko‘ngilda esa afsus.',
+            'Shu yerda yozib qo‘ying: <strong>bu sizning aybingiz emas.</strong> Siz yomon ona ham, irodasiz ham emassiz — shunchaki inson miyasi aynan shunday tuzilgan.'
           ],
-          bridge: '«Xo‘sh, psixologiya va odat ilmi bunga nima deydi? Nega aynan shunday bo‘ladi?»'
+          bridge: '«Keling, miyamiz ichida aslida nima sodir bo‘layotganini neyroilm tili bilan ochib beraman.»'
         },
         {
-          short: '04 · 4 sabab',
-          title: '04 · Bepul dars (2/3) — Nega odat uziladi?',
-          time: '⏱ 3 daqiqa · Ilmiy tahlil',
-          tone: 'Ohang: Aniq, ravshan',
+          short: '04 · Neyroilm',
+          title: '04 · Dars 2/5 — Miya nega qarshilik qiladi?',
+          time: '⏱ 3,5 daqiqa · Hayrat lahzasi',
+          tone: 'Ohang: Qiziqarli, ko‘zni ochuvchi',
           body: [
-            '<strong>1. Qaror charchog‘i:</strong> Ona kuniga yuzlab qaror qabul qiladi. Kechqurun yana «bugun nima qilamiz?» deb internet titishga quvvat qolmaydi. Tayyor reja bu yukni oladi.',
-            '<strong>2. Haddan ortiq katta qadam:</strong> Birdaniga 1 soatlik mukammal dars 2 kunda holni quritadi. Miya 10–15 daqiqalik yengil qadamni sevadi.',
-            '<strong>3. Ko‘rinmas natija va «nol» tuzog‘i:</strong> Bir kun qolib ketsa «hammasi buzildi» degan hissiyot ruhni tushiradi. Tirik iz ko‘rinishi va tanaffus jazo bo‘lmasligi kerak.',
-            '<strong>4. Yolg‘izlik — 24% ga qarshi 95%:</strong> Bir o‘zi boshlaganlarda barqarorlik atigi 24%; hamfikr, taqqoslashsiz guruh va reja bilan esa <strong>95% gacha</strong>!'
+            '<strong>1. Prefrontal korteks vs Bazal gangliy (MIT, Ann Graybiel):</strong> Yangi ishni eng ko‘p energiya yeydigan prefrontal korteks bajaradi — mashina haydashni endi o‘rgangandek tez charchaysiz. Bazal gangliyga («avtopilot») o‘tgach esa tish yuvishdek oson bo‘ladi.',
+            '<strong>2. 35 000 qaror / kun — Qaror charchog‘i (Roy Baumeister):</strong> Kechki soat 17:00 ga borib onaning iroda batareyasi tugaydi. «Bugun nima o‘ynaymiz?» degan yana bitta qarorga kuch qolmaydi — miya eng oson yo‘lni tanlaydi: <strong>telefon</strong>.',
+            '<strong>3. «Baribir buzildi» effekti vs 66 kun (UCL, Lally 2010):</strong> Bir kun qolsa miya «baribir buzildi» deb tashlab qo‘yishga undaydi. Holbuki <strong>UCL tadqiqoti</strong> odat o‘rtacha <strong>66 kunda</strong> ildiz otishi va <strong>1 kun qoldirish uni zarracha buzmasligini</strong> isbotlagan!'
           ],
-          bridge: '«Demak, yechim ham aynan shu 4 kalitda. Keling, ularni bolalik ilmi bilan birlashtiramiz.»'
+          bridge: '«Demak, miya bilan kurashish emas, u bilan kelishib ishlash kerak. Mana 4 ta ilmiy kalit.»'
         },
         {
-          short: '05 · Formula + Ilm',
-          title: '05 · Bepul dars (3/3) — 4 kalit va Bolalik ilmi',
-          time: '⏱ 3 daqiqa · Baxmal o‘tish',
-          tone: 'Ohang: Hayratli va ilhomli',
+          short: '05 · 4 kalit',
+          title: '05 · Dars 3/5 — 4 tuzoq → 4 ilmiy kalit',
+          time: '⏱ 3 daqiqa · Yechim',
+          tone: 'Ohang: Ravshan, amaliy',
           body: [
-            { cue: '💬 CHAT ISHORASI #3: «Shu 4 kalitdan uyingizda eng ko‘p qaysi biri yetishmaydi: 1, 2, 3 yoki 4? Raqamini yozing!»' },
-            'Nega buni keyingi yilga qoldirmaslik kerak? <strong>Harvard:</strong> 5 yoshgacha miyaning 90% i shakllanadi (har soniyada 1 mln+ sinaps). <strong>Ohio State:</strong> kunlik mutolaa = maktabgacha 1,4 mln+ ko‘proq so‘z. <strong>15 daqiqa × 365 kun = yiliga 91+ soat</strong> sof mehr!',
-            { cue: '🌉 BAXMAL O‘TISH — sokin pauza bilan' },
-            'Bu 4 kalitni bugunoq uyda mustaqil qo‘llashingiz mumkin — bu dars sizga sovg‘a. Lekin agar 2027-yilda aynan shu 4 kalit tayyor holda qo‘lingizda bo‘lishini istasangiz — keling, <strong>«Kashfiyotchim 2027»</strong> bilan tanishamiz!'
+            '<strong>1. B = MAP (BJ Fogg, Stanford):</strong> Motivatsiya ob-havodek o‘zgaradi. Sir — <strong>boshlashni juda oson qilishda</strong> (15 daqiqa!).',
+            '<strong>2. Tayyor aniq reja (Gollwitzer & Sheeran, 94 tadqiqot):</strong> Qachon, qayerda va nima aniq bo‘lsa, bajarish ehtimoli <strong>2–3 barobar</strong> oshadi.',
+            '<strong>3. Dofamin ko‘prigi:</strong> Ko‘rinadigan kichik iz (taqqoslashsiz va jazosiz) miyaga mukofot signali berib, ertasi kuni qaytishga kuch beradi.',
+            '<strong>4. Hamfikr guruh (Wing & Jeffery):</strong> Yolg‘iz boshlaganlarda natija atigi <strong>24%</strong>; hamfikr <strong>guruhda</strong> esa <strong>95%!</strong>',
+            { cue: '💬 CHAT ISHORASI #2: «Shu 4 kalitdan uyingizda eng ko‘p qaysi biri yetishmayapti: 1, 2, 3 yoki 4? Raqamini yozing!»' }
+          ],
+          bridge: '«Endi nega buni ertaga qoldirib bo‘lmasligini bola miyasi ilmidan ko‘ramiz.»'
+        },
+        {
+          short: '06 · Oltin deraza',
+          title: '06 · Dars 4/5 — 1,5–6 yosh: «Oltin deraza»',
+          time: '⏱ 3 daqiqa · Chuqur ta’sir',
+          tone: 'Ohang: Salobatli, yurakdan',
+          body: [
+            { cue: '⏸ To‘q kosmik slayd — raqamlar sanab chiqishini 2 soniya kuting.' },
+            '<strong>Harvard:</strong> 6 yoshgacha bola miyasining <strong>90%</strong> i shakllanadi, har soniyada <strong>1 million+</strong> yangi sinaps tuziladi. Keyin <strong>Sinaptik kesish</strong> boshlanadi: ishlatilmagan yo‘llar o‘chadi — <strong>«ishlat yoki yo‘qot»</strong>!',
+            '<strong>Ohio State (Logan, 2019):</strong> Maktabgacha <strong>1,4 mln+ so‘z farqi</strong>! <strong>JAMA Pediatrics (2023):</strong> ko‘p ekran nutq va tafakkurni sekinlashtiradi.',
+            '<strong>15 daqiqa × 365 kun = yiliga 91+ soat</strong> sof <em>Serve & Return</em> va mayda motorika — kelajakdagi <strong>matematika va o‘qish</strong> poydevori (Grissmer, 2010). Pulni ertaga ham topamiz, lekin 1,5–6 yoshdagi bu yilni qaytib sotib olib bo‘lmaydi!'
+          ],
+          bridge: '«Mana, bugunoq uyingizda qo‘llash mumkin bo‘lgan 4 oddiy qadam.»'
+        },
+        {
+          short: '07 · Formula',
+          title: '07 · Dars 5/5 — Bugunoq amalda + Ko‘prik',
+          time: '⏱ 2,5 daqiqa · Baxmal o‘tish',
+          tone: 'Ohang: Samimiy, yengil',
+          body: [
+            '1) <strong>Vaqt langari</strong> (bor odatga ulang); 2) <strong>15 daqiqa yetarli</strong>; 3) <strong>Kechqurun 2 daqiqada tayyorlang</strong>; 4) <strong>1 kun qolsa ham aybdorliksiz davom eting</strong>.',
+            { cue: '🌉 BAXMAL O‘TISH — qisqa pauza bilan' },
+            'Endi o‘zingizga halol savol bering: buni 365 kun davomida 1,5–6 yoshli farzandingiz uchun <em>o‘zingiz izlab, rejalashtirib, yolg‘iz</em> olib borish osonmi — yoki Polsha va Estoniyadagi Montessori tajribam, Unit Study va hamfikr guruh jamlangan tayyor tizimda birga yurishmi? Keling, <strong>«Kashfiyotchim 2027»</strong>ni ko‘rsatib beraman!'
           ],
           bridge: '«Mana, 2027-yilgi yangi dasturimizning umumiy manzarasi.»'
         },
         {
-          short: '06 · Big Picture',
-          title: '06 · Kashfiyotchim 2027 · Umumiy manzara',
+          short: '08 · Big Picture',
+          title: '08 · Kashfiyotchim 2027 · Umumiy manzara',
           time: '⏱ 2 daqiqa · Katta rasm',
           tone: 'Ohang: Tiniq, ishonchli',
           body: [
             '«Kashfiyotchim 2027» — baho qo‘yadigan qattiqqo‘l maktab emas, uyingizga xotirjam ritm olib kiradigan <strong>Unit Study asosidagi yillik oilaviy ta’lim dasturi</strong>.',
-            'Bir yil ichida bolajon <strong>8 ta yo‘nalishda</strong> uyg‘un o‘sadi: kitobxonlik, matematika, ilm-fan, ijod, hissiy ko‘nikmalar, axloqiy qadriyatlar, amaliy hayot va jismoniy faollik.',
-            'Dastur uch tomonni birdaniga o‘ylaydi: <strong>1,5 yoshdan 6 yoshgacha bola</strong>, o‘sayotgan <strong>ona</strong> va birgalikdagi an’analar bilan birlashadigan <strong>oila</strong>.'
+            'Bir yil ichida bolajon <strong>8 ta yo‘nalishda</strong> uyg‘un o‘sadi. Dastur uch tomonni birdaniga o‘ylaydi: <strong>1,5 yoshdan 6 yoshgacha bola</strong>, o‘sayotgan <strong>ona</strong> va birgalikdagi an’analar bilan birlashadigan <strong>oila</strong>.'
           ],
-          bridge: '«2027-yilning yuragi bo‘lgan Unit Study qanday ishlaydi? Eng sevimli "Asalari" mavzusi misolida ko‘ramiz.»'
+          bridge: '«2027-yilning yuragi bo‘lgan Unit Study qanday ishlashini jonli "Asalari" misolida ko‘ramiz!»'
         },
         {
-          short: '07 · Unit Study',
-          title: '07 · Unit Study nima? · «Asalari» (May)',
-          time: '⏱ 2,5 daqiqa · Jonli misol',
-          tone: 'Ohang: Jonli, tasviriy',
+          short: '09 · Asalari Lab',
+          title: '09 · Unit Study · Interaktiv «Asalari» Lab',
+          time: '⏱ 3 daqiqa · Jonli shou',
+          tone: 'Ohang: Jonli, hayrat bilan',
           body: [
-            { cue: '🖱 INTERAKTIV: Ekrandagi 6 ta qirradan bir-ikkitasini bosib ko‘rsating!' },
-            'Bola dunyoni alohida darsliklarga bo‘lib ko‘rmaydi. <strong>Unit Study</strong> — bitta jonli mavzu orqali 6 ta fanni tabiiy o‘rganishdir. Masalan, May oyi — <strong>«Asalari»</strong>:',
-            '<strong>Ilm-fanda</strong> gullarni changlatish; <strong>Matematikada</strong> nega uya aynan oltiburchak ekani va sanash; <strong>Tilda</strong> kitobcha va hikoya; <strong>Ijodda</strong> uya va ari yasash; <strong>Amaliy hayotda</strong> qoshiqcha bilan asalli choy; <strong>Qadriyatlarda</strong> mehnatsevarlik va hamjihatlik!',
+            { cue: '🖱 INTERAKTIV SHOU: 6 ta kartaning HAR BIRINI birma-bir bosing — markazda jonli animatsiya va uy tajribasi almashadi!' },
+            '<strong>01 Ilm-fan:</strong> Asalari guldan gulga uchib chang tashiyapti — uyda sariq kukun bilan changlatish tajribasi! <strong>02 Matematika:</strong> Oltiburchak uyalar 1 dan 6 gacha sanalyapti!',
+            '<strong>03 Til:</strong> Kitobcha ochilib *Asal, Gul, «Vizz!»* so‘zlari chiqadi. <strong>04 Ijod:</strong> Barmoq izlari va pufakli plyonka bilan uya bo‘yash! <strong>05 Amaliy hayot:</strong> Qoshiqchada iliq choyga asal solish! <strong>06 Qadriyatlar:</strong> Hamjihatlik suhbati!',
             'Nonushtada bolangiz dadasiga: «Dada, nega asalarilar uyasini oltiburchak quradi, bilasizmi?» desa — mana shu yurakka singgan tirik bilim!'
           ],
           bridge: '«Endi bir nechta farzandi bor onajonlarni eng quvontiradigan yondashuv — Multisensor va Multilevel.»'
         },
         {
-          short: '08 · Multi-S & L',
-          title: '08 · Multisensor va Multilevel (1,5 – 6 yosh)',
-          time: '⏱ 2,5 daqiqa · Yengillik',
+          short: '10 · Multi-S & L',
+          title: '10 · Multisensor va Multilevel (1,5 – 6 yosh)',
+          time: '⏱ 2 daqiqa · Yengillik',
           tone: 'Ohang: Quvonchli, amaliy',
           body: [
-            { cue: '💬 1-slaydda har xil yoshli 2–3 bolasi borligini yozgan onalarga ismlari bilan murojaat qiling!' },
-            '<strong>Multisensor:</strong> Tekis ekran faqat ko‘z va quloqni passiv band qiladi. Jonli o‘yinda 5+ sezgi ishlaydi — eng kuchli laboratoriya esa oshxonangiz (qimmat o‘yinchoq va printersiz!).',
-            '<strong>Multilevel (1,5 – 6 yosh):</strong> Bitta «Asalari» mavzusi, bitta stol! <strong>1,5–2,5 yosh</strong> rang ajratib «vizz» deydi va asal tatib ko‘radi; <strong>2,5–4 yosh</strong> oltiburchak yopishtirib juftlaydi; <strong>4–6 yosh</strong> kataklarni sanab hikoya tuzadi va kichik ukasiga yordam beradi!',
-            'Siz <strong>bir marta</strong> tayyorlanasiz — hamma bolangiz bir dasturxonda totuvlikda o‘sadi.'
+            { cue: '💬 1-slaydda 2–3 bolali onalar yozgan yoshlarga murojaat qiling!' },
+            '<strong>Multisensor:</strong> Tekis ekran passiv; jonli o‘yinda 5+ sezgi ishlaydi — eng kuchli laboratoriya esa oshxonangiz!',
+            '<strong>Multilevel (1,5 – 6 yosh):</strong> Bitta «Asalari» mavzusi, bitta stol! <strong>1,5–2,5 yosh</strong> rang ajratib «vizz» deydi; <strong>2,5–4 yosh</strong> oltiburchak yopishtirib juftlaydi; <strong>4–6 yosh</strong> kataklarni sanab hikoya tuzadi va kichik ukasiga yordam beradi!'
           ],
           bridge: '«Endi 2027-yilning barcha 12 oylik rasmiy mavzular xaritasini ochamiz!»'
         },
         {
-          short: '09 · 12 oylik reja',
-          title: '09 · 2027-yilning 12 oylik Unit Study mavzulari',
+          short: '11 · 12 oy rejasi',
+          title: '11 · 2027-yilning 12 oylik Unit Study mavzulari',
           time: '⏱ 2,5 daqiqa · Xarita',
           tone: 'Ohang: Ritmli, ilhomli',
           body: [
-            { cue: '🖱 INTERAKTIV: Qish → Bahor → Yoz → Kuz tugmalarini bosing va «To‘liq 2027 afishasini ko‘rish 🔍» tugmasini ochib afishani ko‘rsating!' },
-            '<strong>❄️ Qish:</strong> Yanvar — <strong>Oy</strong>, Fevral — <strong>Ramazon (yengil dastur)</strong> — Ramazonda onaning ibodati va xotirjamligi ustun! — va Dekabr — <strong>Muz</strong>.',
-            '<strong>🌱 Bahor:</strong> Mart — <strong>Suv</strong>, Aprel — <strong>Urug‘</strong>, May — <strong>Asalari</strong>.',
-            '<strong>☀️ Yoz:</strong> Iyun — <strong>Qushlar</strong>, Iyul — <strong>Quyosh</strong>, Avgust — <strong>Ko‘priklar</strong> (kichik muhandislar!). <strong>🍂 Kuz:</strong> Sentabr — <strong>Non</strong>, Oktabr — <strong>Daraxt</strong>, Noyabr — <strong>Uy</strong>.'
+            { cue: '🖱 INTERAKTIV: Qish → Bahor → Yoz → Kuz tugmalarini bosing + «To‘liq 2027 afishasini ko‘rish 🔍» tugmasini ochib ko‘rsating!' },
+            '<strong>❄️ Qish:</strong> Yanvar — <strong>Oy</strong>, Fevral — <strong>Ramazon (yengil dastur)</strong>, Dekabr — <strong>Muz</strong>. <strong>🌱 Bahor:</strong> Mart — <strong>Suv</strong>, Aprel — <strong>Urug‘</strong>, May — <strong>Asalari</strong>.',
+            '<strong>☀️ Yoz:</strong> Iyun — <strong>Qushlar</strong>, Iyul — <strong>Quyosh</strong>, Avgust — <strong>Ko‘priklar</strong>. <strong>🍂 Kuz:</strong> Sentabr — <strong>Non</strong>, Oktabr — <strong>Daraxt</strong>, Noyabr — <strong>Uy</strong>.'
           ],
-          bridge: '«Endi 2027-yil dasturida yuragimga eng yaqin ikki oilaviy an’anani ko‘rsataman.»'
+          bridge: '«Endi 2027-yilda yuragimga eng yaqin ikki oilaviy an’anani ko‘rsataman.»'
         },
         {
-          short: '10 · Oilaviy an’ana',
-          title: '10 · «Dadam bilan» va «Oilaviy xotiralar kitobi»',
-          time: '⏱ 3 daqiqa · Yurakdan',
+          short: '12 · Oilaviy an’ana',
+          title: '12 · «Dadam bilan» va «Oilaviy xotiralar kitobi»',
+          time: '⏱ 2,5 daqiqa · Yurakdan',
           tone: 'Ohang: Samimiy, sekinroq',
           body: [
-            'Birinchisi — <strong>«Dadam bilan» oilaviy kitobxonlik chellenji</strong>. Haftasiga atigi 1–2 oqshom, 10 daqiqa dada bilan kitob ochish. Dadaning vazmin ovozida eshitilgan ertak bolada kitobga umrlik mehr uyg‘otadi.',
-            { cue: '💬 CHAT ISHORASI #4: «Kechqurun dada kitob o‘qiyapti, siz choy ichib jilmayib turibsiz… Shu manzarani xohlaganlar chatga ❤️ yuboring!»' },
-            'Ikkinchisi — <strong>«Oilaviy xotiralar kitobi»</strong>. Faqat mukammal suratlar emas — quvonchli lahzalar, kichik qiyinchiliklar va yurakdagi kechinmalar ham yoziladi. Yil oxirida qo‘lingizda farzandlaringiz ulg‘ayganda varaqlaydigan eng qadrli meros qoladi!'
+            '<strong>«Dadam bilan» oilaviy kitobxonlik:</strong> Haftasiga 1–2 oqshom, 10 daqiqa dada bilan kitob ochish.',
+            { cue: '💬 CHAT ISHORASI #3: «Kechqurun dada ertak o‘qiyapti, siz choy ichib jilmayib turibsiz… Shu manzarani xohlaganlar chatga ❤️ yuboring!»' },
+            '<strong>«Oilaviy xotiralar kitobi»:</strong> Quvonchli lahzalar, kichik qiyinchiliklar va yurakdagi kechinmalar muhrlanadi — yil oxirida sotib olib bo‘lmaydigan eng qadrli oilaviy meros!'
           ],
           bridge: '«Bularning hammasini har kuni qanday qilib oson kuzatib boramiz? Ilovamiz ichiga kiramiz.»'
         },
         {
-          short: '11 · Ilova',
-          title: '11 · @KashfiyotchimBot Shaxsiy ilova',
-          time: '⏱ 2,5 daqiqa · Jonli demo',
+          short: '13 · Ilova',
+          title: '13 · @KashfiyotchimBot Shaxsiy ilova',
+          time: '⏱ 2 daqiqa · Jonli demo',
           tone: 'Ohang: Zamonaviy, yengil',
           body: [
-            { cue: '🖱 INTERAKTIV: Chapdagi 01 → 02 → 03 bo‘limlarni bosing — telefonda Kashfiyot / Sertifikat / Guruh almashadi!' },
-            'Alohida dastur yuklash shart emas — hammasi Telegram’dagi <strong>@KashfiyotchimBot</strong> ichida.',
-            '<strong>1. «Mening yo‘lim»:</strong> Qatnashgan kunlar <strong>hech qachon nolga tushmaydi!</strong> Har kuni 3 ta tayyor tarbiyaviy hikoya.',
-            '<strong>2. Sertifikatlar yo‘li (10 qadam):</strong> Iliq daldalar bilan. <strong>3. 5 onalik «Guruh»:</strong> Boshqalarning ballari ko‘rinmaydi, musobaqa yo‘q — faqat mehrli hamrohlik!'
+            { cue: '🖱 INTERAKTIV: 01 → 02 → 03 bo‘limlarni bosib telefonda Kashfiyot / Sertifikat / Guruhni ko‘rsating!' },
+            'Hammasi Telegram’dagi <strong>@KashfiyotchimBot</strong> ichida: <strong>«Mening yo‘lim»</strong> hech qachon nolga tushmaydi + har kuni 3 ta hikoya; 10 qadamli <strong>Sertifikatlar yo‘li</strong>; va ballar solishtirilmaydigan do‘stona 5 onalik <strong>«Guruh»</strong>!'
           ],
           bridge: '«Keling, hozir mana shu sertifikatga bir onajonimizning ismini jonli yozib ko‘ramiz!»'
         },
         {
-          short: '12 · Sertifikat',
-          title: '12 · Sertifikatlar yo‘li (Jonli studiya)',
-          time: '⏱ 2,5 daqiqa · Emotsional cho‘qqi',
+          short: '14 · Sertifikat',
+          title: '14 · Sertifikatlar yo‘li (Jonli studiya)',
+          time: '⏱ 2 daqiqa · Emotsional cho‘qqi',
           tone: 'Ohang: Bayramona, faxrli',
           body: [
             { cue: '✨ ENG KUCHLI JONLI LAHZA: Chatdan faol bir onaning ismini olib maydonga JONLI yozing va Yillik / Klassik / Tong / Kosmos / Quyosh dizaynlarini ko‘rsating!' },
-            'Onalik mehnati ko‘pincha ko‘rinmas bo‘lib qoladi. Biz har bir qadamingizni to‘liq ismingiz va mening shaxsiy imzom tushirilgan esdalikka aylantirdik.',
-            '2027-yil 31-dekabrni tasavvur qiling: qo‘lingizda <strong>«Oilaviy xotiralar kitobi»</strong> va mana shu <strong>Yillik maxsus sertifikat</strong>. Bir yil tez o‘tadi — 2027 tugaganda qo‘limizda qanday iz qoladi?'
+            'Onalik mehnati ko‘pincha ko‘rinmas bo‘lib qoladi. Biz har bir qadamingizni to‘liq ismingiz va mening shaxsiy imzom tushirilgan esdalikka aylantirdik. 2027-yil 31-dekabrda qo‘lingizda «Oilaviy xotiralar kitobi» va mana shu <strong>Yillik maxsus sertifikat</strong> tursin!'
           ],
-          bridge: '«Bu shunchaki reja emas — keling, hozirning o‘zida klubdagi oilalarning jonli videolarini ko‘ramiz.»'
+          bridge: '«Keling, hozirning o‘zida klubdagi oilalarning jonli videolari va e’tiroflarini ko‘ramiz.»'
         },
         {
-          short: '13 · Videolar',
-          title: '13 · Haqiqiy video natijalar (Kinozal)',
-          time: '⏱ 3–4 daqiqa · Jonli isbot',
-          tone: 'Ohang: Samimiy, faxrli',
+          short: '15 · Videolar',
+          title: '15 · Haqiqiy videolar va onalar ovozi',
+          time: '⏱ 3 daqiqa · Jonli isbot',
+          tone: 'Ohang: Faxrli, samimiy',
           body: [
             { cue: '▶️ INTERAKTIV: 1 yillik a’zo va Honisa (2 farzand) videolaridan 25–40 soniya qo‘yib bering!' },
-            '<strong>1-video:</strong> 1 yillik obunachi — oddiy qisqich va shariklar bilan bolajonning chuqur diqqati. <em>«Har safar nima qilsam ekan deb o‘ylab o‘tirmaysiz.»</em>',
-            '<strong>2-video:</strong> Honisa va ikki farzandi Shirina hamda Ulug‘bek — gadjetdan uzoq, kitobga yaqin ijodiy jarayon.',
-            '<strong>3-video:</strong> Oddiy uy stoli, qog‘oz-qalam — qimmat jihozlarsiz kashfiyot zavqi.'
+            '1 yillik obunachimiz oddiy qisqich va shariklar bilan; Honisa ikki farzandi bilan gadjetdan uzoq ijod qilyapti. Pastda esa telefon o‘rniga qog‘oz-qalam talashayotgan bolajonlar, davlat ishidagi ona va bonuslar evaziga olingan haqiqiy o‘yin uychasi sovg‘asi!'
           ],
-          bridge: '«Endi onajonlarning qisqa fikrlari va eng ko‘p so‘raladigan savol: Oylikmi yoki Yillik 2027?»'
+          bridge: '«Endi eng ko‘p kutilgan savol: shuncha tayyor tizim qancha turadi va 48 soatlik maxsus taklif qanday?»'
         },
         {
-          short: '14 · Yillik afzallik',
-          title: '14 · Onalar ovozi va Yillik klub afzalligi',
-          time: '⏱ 2,5 daqiqa · Mantiqiy tanlov',
-          tone: 'Ohang: Xotirjam, ishonchli',
+          short: '16 · Narxlar 48s',
+          title: '16 · 48 soatlik maxsus taklif va narxlar',
+          time: '⏱ 3,5 daqiqa · Sotuv cho‘qqisi',
+          tone: 'Ohang: Ochiq, qat’iy, samimiy',
           body: [
             { cue: '⚠️ ESLATMA: «Zehn poydevori» klub tarkibiga kirmaydi — tilga olmang!' },
-            'Tepada real natijalar va bonuslar evaziga olingan haqiqiy o‘yin uychasi sovg‘asini ko‘ryapsiz.',
-            'Nega <strong>Yillik 2027</strong>? Chunki oylikda har oyning boshida yana <strong>qaror charchog‘i</strong> qaytadi. Yillikda esa bir marta qaror qilasiz: <strong>12 oylik Unit Study</strong> (Ramazonda yengil dastur), <strong>Multilevel 1,5–6 yosh</strong>, <strong>«Dadam bilan»</strong>, <strong>«Oilaviy xotiralar kitobi»</strong>, yil bo‘yi <strong>audio-kitoblar va podkastlar</strong>, sertifikatlar va bonus sovg‘alar.'
+            'Bitta bolani markazga bersangiz oyiga 800 ming – 1,2 mln (yiliga 10–14 mln + yo‘l). Tasodifiy o‘yinchoqlarga ham oyiga 250 ming ketadi. Mening orzuim — Montessori va Unit Study har bir ona uchun hamyonbop bo‘lishi!',
+            '<strong>3 oylik Fasl paketi:</strong> <del>449 000</del> → <strong>48 soat ichida 399 000 so‘m</strong> (−50 000 so‘m).',
+            '<strong>1 yillik Kashfiyotchim 2027 (ENG FOYDALI):</strong> <del>1 500 000</del> → <strong>48 soat ichida 1 199 000 so‘m!</strong> (−301 000 so‘m tejamkorlik!). Oyiga <strong>~99 900 so‘m</strong>, <strong>kuniga atigi ~3 300 so‘m — bir finjon choydan ham arzon!</strong>',
+            'Shu 3 300 so‘m evaziga <strong>1,5–6 yoshli BARCHA farzandlaringiz</strong> uchun 12 oylik Unit Study, «Dadam bilan», «Oilaviy xotiralar kitobi», ilova, onalar podkastlari/audiokitoblari, sertifikatlar, bonus sovg‘alar va 95% natija beradigan guruhga ega bo‘lasiz!'
           ],
-          bridge: '«Xo‘sh, 2027-yil safiga qachon va qanday qo‘shilish mumkin?»'
+          bridge: '«Qabul oynasi va 48 soatlik maxsus narxda qo‘shilish tartibini ko‘rsataman.»'
         },
         {
-          short: '15 · Qabul oynasi',
-          title: '15 · Qabul oynasi: 12-dekabr — 10-yanvar',
+          short: '17 · Qabul oynasi',
+          title: '17 · Qabul oynasi: 12-dekabr — 10-yanvar',
           time: '⏱ 2 daqiqa · Aniq harakat',
-          tone: 'Ohang: Halol, ravshan',
+          tone: 'Ohang: Shaffof, ravshan',
           body: [
-            'Nega qabul faqat <strong>12-dekabr — 10-yanvar</strong> kunlari ochiq? Chunki 12 oylik Unit Study dasturi, 5 onalik guruhlar va 12 bobli xotiralar kitobi yanvardan hamma bilan bir ritmda boshlanadi. 10-yanvardan so‘ng bor e’tiborimiz faqat ichkaridagi oilalarga qaratiladi.',
-            'Qo‘shilish — atigi 3 qadam: <strong>1)</strong> Tugmani bosib <strong>@guzalmoonummuMustafo</strong> ga yozing; <strong>2)</strong> 2027 shartlari va formatni tanlang; <strong>3)</strong> Klub guruhi, ilova va yanvarning «Oy» dasturini boshlang!'
+            'Umumiy qabul <strong>12-dekabr — 10-yanvar</strong> kunlari ochiq (10-yanvar 23:59 da yopiladi). Lekin eng foydali narx — aynan <strong>48 soat ichida (12–14 dekabr):</strong> 1 yillik <strong>1 199 000 so‘m</strong> va 3 oylik <strong>399 000 so‘m</strong>. Keyin standart narxga (1 500 000 / 449 000 so‘m) qaytadi.',
+            'Qo‘shilish — 3 qadam: ekrandagi tugmani bosib <strong>@guzalmoonummuMustafo</strong> ga yozing, tarifni tanlang va darhol yopiq guruh, ilova hamda materiallarga kirish oling!'
           ],
-          bridge: '«Va nihoyat, bugungi darsimizni boshlagan birinchi savolga qaytib yakunlaymiz.»'
+          bridge: '«Va nihoyat, darsimizni boshlagan birinchi savolga qaytib yakunlaymiz.»'
         },
         {
-          short: '16 · Yakuniy so‘z',
-          title: '16 · «Boshlash oson. 2027-yilda esa birga davom etamiz.»',
+          short: '18 · Yakuniy so‘z',
+          title: '18 · «Endi yolg‘iz boshlamaysiz. Birga davom etamiz.»',
           time: '⏱ 2 daqiqa · Qalbdan yakun',
           tone: 'Ohang: Tinch, chuqur, ilhomli',
           body: [
             { cue: '🎬 Shoshmang. Har bir jumladan keyin nafas oling — 1-slaydga to‘liq doira yopilyapti.' },
-            'Bugungi uchrashuvimizni bitta savol bilan boshlagan edik: <em>«Boshlash oson, davom ettirish-chi?»</em>',
-            'Endi javobini bilamiz: davom ettirish uchun mukammal ona bo‘lish shart emas — faqat tayyor kichik qadam, kuniga <strong>15 daqiqa chin ko‘ngildan vaqt</strong> va sizni tushunadigan iliq guruh kerak.',
-            '<strong>Boshlash oson. 2027-yilda esa birga davom etamiz.</strong> Qabul <strong>12-dekabr — 10-yanvar</strong> kunlari ochiq. «Oz-oz, muntazamlik va mehr bilan» — har biringizni «Kashfiyotchim 2027» safida mehr bilan kutib qolaman. Katta rahmat!'
+            'Darsimiz boshida savol qo‘ygan edik: <em>«Boshlash oson, davom ettirish-chi?»</em> Endi javobini bilasiz: kuniga atigi <strong>15 daqiqa</strong>, tayyor tizim va iliq guruh kifoya.',
+            '2027-yil dekabrida qo‘lingizda «Oilaviy xotiralar kitobi», qalbingizda esa <strong>«Men shu oltin yilni farzandim uchun chiroyli o‘tkazdim»</strong> degan sokin xotirjamlik bo‘lsin.',
+            '<strong>Oz-oz, muntazamlik va mehr bilan.</strong> Men sizni va kichik kashfiyotchingizni 2027-yilda klubimizda chin dildan kutib qolaman! Katta rahmat — endi savollaringizga javob beraman.'
           ],
-          bridge: '🎉 Taqdimot yakunlandi — ekranda Telegram tugmasini qoldirib, savollarga samimiy javob bering.'
+          bridge: '🎉 Taqdimot yakunlandi — ekranda 48 soatlik narx va Telegram tugmasini qoldirib, savollarga javob bering.'
         }
       ];
 

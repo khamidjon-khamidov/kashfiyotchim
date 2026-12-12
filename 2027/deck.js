@@ -152,8 +152,8 @@
       announcer.textContent = `Slayd ${currentIdx + 1} / ${totalSlides}: ${slides[currentIdx].dataset.title || ''}`;
     }
 
-    // Science counters live on Slide 05 (index 4)
-    if (currentIdx === 4 && !countersAnimated) {
+    // Science counters live on Slide 06 (index 5)
+    if (currentIdx === 5 && !countersAnimated) {
       animateScienceCounters();
     }
   }
@@ -460,13 +460,98 @@
   }
 
   /* ========================================================================
-     8. Slide 07 — Interactive «Asalari» Unit Study Lenses
+     8. Slide 09 — Interactive Animated «Asalari» Unit Study Lab
      ======================================================================== */
+  const ASALARI_LENSES = {
+    science: {
+      index: 1,
+      title: 'Ilm-fan · Changlatish',
+      activity: '«Tajriba: sariq kukun va paxta tayoqcha bilan guldan gulga chang ko‘chirish»'
+    },
+    math: {
+      index: 2,
+      title: 'Matematika · Oltiburchak siri',
+      activity: '«6 burchakni sanash, qog‘oz kataklardan uya terish va juftlash»'
+    },
+    lang: {
+      index: 3,
+      title: 'Til va kitobxonlik',
+      activity: '«“Kichik asalarining sayohati” kitobchasi va rasmlar bo‘yicha hikoya»'
+    },
+    art: {
+      index: 4,
+      title: 'Ijod va san’at',
+      activity: '«Barmoq izlari va pufakli plyonka bilan asalari uyasi bo‘yash»'
+    },
+    life: {
+      index: 5,
+      title: 'Amaliy hayot',
+      activity: '«Qoshiqcha bilan asal solib, asalli iliq choy va nonushta tayyorlash»'
+    },
+    values: {
+      index: 6,
+      title: 'Axloqiy qadriyatlar',
+      activity: '«Oilaviy suhbat: asalarilar kabi uyda bir-birimizga qanday yordam beramiz?»'
+    }
+  };
+
   const lensShowcase = document.getElementById('unitLensShowcase');
+  const labStage = document.getElementById('unitLabStage');
+  const labCounter = document.getElementById('labStageCounter');
+  const labActivityBox = document.getElementById('labActivityBox');
+  const labActivityTitle = document.getElementById('labActivityTitle');
+  const labActivityText = document.getElementById('labActivityText');
+  let labSwapTimer = null;
+
+  function activateAsalariLens(lensKey) {
+    const data = ASALARI_LENSES[lensKey];
+    if (!data || !lensShowcase || !labStage) return;
+    if (labStage.dataset.activeLens === lensKey) return;
+
+    labStage.dataset.activeLens = lensKey;
+
+    lensShowcase.querySelectorAll('.lens-card').forEach((card) => {
+      const isMatch = card.dataset.lens === lensKey;
+      card.classList.toggle('is-active', isMatch);
+      card.setAttribute('aria-selected', String(isMatch));
+    });
+
+    labStage.querySelectorAll('.lab-scene').forEach((svg) => {
+      svg.classList.toggle('is-active', svg.dataset.scene === lensKey);
+    });
+
+    labStage.querySelectorAll('.lab-dot').forEach((dot) => {
+      dot.classList.toggle('is-active', dot.dataset.lensDot === lensKey);
+    });
+
+    if (labCounter) labCounter.textContent = `${data.index} / 6`;
+
+    if (labActivityBox && labActivityTitle && labActivityText) {
+      clearTimeout(labSwapTimer);
+      if (reducedMotion.matches) {
+        labActivityTitle.textContent = data.title;
+        labActivityText.textContent = data.activity;
+      } else {
+        labActivityBox.classList.add('is-swapping');
+        labSwapTimer = setTimeout(() => {
+          labActivityTitle.textContent = data.title;
+          labActivityText.textContent = data.activity;
+          labActivityBox.classList.remove('is-swapping');
+        }, 115);
+      }
+    }
+  }
+
   lensShowcase?.addEventListener('click', (e) => {
     const card = e.target.closest('.lens-card');
-    if (!card) return;
-    lensShowcase.querySelectorAll('.lens-card').forEach((c) => c.classList.toggle('is-active', c === card));
+    if (card?.dataset.lens) {
+      activateAsalariLens(card.dataset.lens);
+      return;
+    }
+    const dot = e.target.closest('.lab-dot');
+    if (dot?.dataset.lensDot) {
+      activateAsalariLens(dot.dataset.lensDot);
+    }
   });
 
   /* ========================================================================
