@@ -6,7 +6,7 @@
     <title>Kashfiyotchim Klubi 2027 — 1,5–6 yoshli bolalar va onalar uchun Montessori klubi</title>
     <meta
       name="description"
-      content="Kuniga 15 daqiqa — 1,5–6 yoshli farzandlaringiz uchun uydagi oddiy buyumlar bilan 12 oylik tayyor Unit Study dasturi, «Dadam bilan» kitobxonlik chellenji, @KashfiyotchimBot va onalar klubi. Qabul: 12-dekabr — 10-yanvar."
+      content="Kuniga 15 daqiqa — 1,5–6 yoshli bolalar uchun 12 oylik tayyor Unit Study dasturi, «Dadam bilan» kitobxonlik chellenji va @KashfiyotchimBot. Qabul: 12-dekabr — 10-yanvar."
     />
     <meta name="theme-color" content="#FBF1E6" />
     <meta property="og:title" content="Kashfiyotchim Klubi 2027 — Oz-oz, muntazamlik va mehr bilan" />
@@ -14,7 +14,7 @@
       property="og:description"
       content="1,5–6 yoshli bolalar onalari uchun 12 oylik tayyor Montessori Unit Study klubi. Qabul: 12-dekabr — 10-yanvar."
     />
-    <meta property="og:image" content="https://kashfiyotchim.uz/assets/photos/activity-table.jpg" />
+    <meta property="og:image" content="https://kashfiyotchim.uz/assets/photos/still-cooking.jpg" />
     <meta property="og:url" content="https://kashfiyotchim.uz/" />
     <meta property="og:type" content="website" />
     <link rel="icon" type="image/svg+xml" href="assets/icons/logo.svg" />
@@ -34,46 +34,34 @@
       href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=2" />
+    <link rel="stylesheet" href="styles.css?v=3" />
   </head>
   <body>
     <a class="skip-link" href="#main">Asosiy kontentga o‘tish</a>
 
-    <!-- ======================== TOP URGENCY / ENROLLMENT STRIP ======================== -->
-    <div class="top-strip promo-only" role="region" aria-label="48 soatlik maxsus chegirma">
+    <!-- ======================== 1-LINE ANNOUNCEMENT STRIP (DESKTOP) ======================== -->
+    <div class="top-strip promo-only" role="region" aria-label="48 soatlik chegirma">
       <div class="container top-strip__inner">
-        <span class="top-strip__badge">48 SOATLIK NARX</span>
-        <p class="top-strip__text">
-          2027-yil qabuli ochildi! Dastlabki 2 kunda yillik a’zolik
-          <strong data-price-slot="yearly.price">1 199 000 so‘m</strong>
-          <span class="top-strip__save">(301 000 so‘m tejaysiz)</span>
-        </p>
-        <div class="top-strip__timer" aria-label="Maxsus narx tugashigacha qolgan vaqt">
-          <span class="top-strip__dot" aria-hidden="true"></span>
-          <span>Tugashiga:</span>
-          <strong data-countdown data-countdown-text="clock">00:00:00:00</strong>
-        </div>
-        <a class="top-strip__link" href="#narxlar">Narxlar →</a>
+        <span class="live-dot" aria-hidden="true"></span>
+        <span>48 soatlik maxsus narx: yillik a’zolik <strong data-price-slot="yearly.price">1 199 000 so‘m</strong> (−301 000 so‘m)</span>
+        <span class="top-strip__sep" aria-hidden="true">·</span>
+        <strong class="top-strip__clock" data-countdown data-countdown-text="clock">00:00:00:00</strong>
+        <a class="top-strip__link" href="#narxlar">Tariflar →</a>
       </div>
     </div>
 
-    <div class="top-strip top-strip--regular regular-only" role="region" aria-label="Qabul ma’lumoti">
+    <div class="top-strip regular-only" role="region" aria-label="Qabul ma’lumoti">
       <div class="container top-strip__inner">
-        <span class="top-strip__badge top-strip__badge--soft">QABUL OCHIQ</span>
-        <p class="top-strip__text">
-          «Kashfiyotchim 2027» ga qabul: <strong>12-dekabr — 10-yanvar</strong> · 1,5–6 yoshli bolalar va onalar uchun
-        </p>
-        <a class="top-strip__link" href="#narxlar">Tariflarni ko‘rish →</a>
+        <span class="live-dot live-dot--sage" aria-hidden="true"></span>
+        <span>Kashfiyotchim 2027 qabuli ochiq: <strong>12-dekabr — 10-yanvar</strong> · 1,5–6 yoshli bolalar va onalar uchun</span>
+        <a class="top-strip__link" href="#narxlar">Tariflar →</a>
       </div>
     </div>
 
-    <div class="top-strip top-strip--closed closed-only" role="region" aria-label="Navbat ma’lumoti">
+    <div class="top-strip closed-only" role="region" aria-label="Navbat ma’lumoti">
       <div class="container top-strip__inner">
-        <span class="top-strip__badge top-strip__badge--soft">NAVBAT OCHIQ</span>
-        <p class="top-strip__text">
-          Joriy qabul yakunlandi — keyingi mavsum ochilganda birinchi bo‘lib xabar oling
-        </p>
-        <a class="top-strip__link" href="#narxlar">Yozilib qo‘yish →</a>
+        <span>Joriy qabul yakunlandi — keyingi mavsum ochilganda birinchi bo‘lib xabar oling</span>
+        <a class="top-strip__link" href="#narxlar">Navbatga yozilish →</a>
       </div>
     </div>
 
@@ -82,24 +70,19 @@
       <div class="container">
         <div class="nav-bar">
           <a class="brand" href="#hero" aria-label="Kashfiyotchim — bosh sahifa">
-            <img src="assets/icons/logo.svg" alt="" width="36" height="36" />
+            <img src="assets/icons/logo.svg" alt="" width="32" height="32" />
             <span>Kashfiyotchim</span>
           </a>
 
-          <nav class="nav-links" aria-label="Sahifa bo‘limlari">
-            <a href="#qisqacha" data-nav-link>15 soniyada</a>
-            <a href="#unit-study" data-nav-link>Unit Study</a>
-            <a href="#reja-2027" data-nav-link>2027 reja</a>
-            <a href="#ilova" data-nav-link>Ilova</a>
+          <nav class="nav-links" aria-label="Bo‘limlar">
+            <a href="#klub" data-nav-link>Klub</a>
+            <a href="#dastur" data-nav-link>2027 reja</a>
             <a href="#natijalar" data-nav-link>Natijalar</a>
             <a href="#narxlar" data-nav-link>Narxlar</a>
           </nav>
 
           <div class="nav-actions">
-            <a class="nav-deck-pill" href="2027/" title="2027-yil to‘liq taqdimotini ochish">
-              <span class="nav-deck-pill__star" aria-hidden="true">✦</span>
-              <span>2027 Taqdimot</span>
-            </a>
+            <a class="nav-deck-link" href="2027/">2027 Taqdimot ↗</a>
             <a class="btn btn--primary btn--sm" href="#narxlar">Qo‘shilish</a>
             <button
               type="button"
@@ -117,1745 +100,656 @@
         </div>
       </div>
 
-      <!-- Mobile Dropdown Drawer -->
       <div class="mobile-drawer" id="mobileDrawer" hidden>
         <div class="mobile-drawer__card">
-          <a class="mobile-drawer__deck" href="2027/">
-            <span>✦ 2027-yil to‘liq taqdimoti</span>
-            <span aria-hidden="true">→</span>
-          </a>
-          <a href="#qisqacha" data-drawer-link>⚡ 15 soniyada klub haqida</a>
-          <a href="#unit-study" data-drawer-link>🐝 «Asalari» Unit Study misoli</a>
-          <a href="#reja-2027" data-drawer-link>📅 2027-yil 12 oylik reja</a>
-          <a href="#ilova" data-drawer-link>🏆 Bot va jonli sertifikat</a>
-          <a href="#natijalar" data-drawer-link>🎥 Real video va onalar fikri</a>
-          <a href="#narxlar" data-drawer-link>💳 Tariflar va narxlar</a>
-          <a href="#savollar" data-drawer-link>❓ Ko‘p beriladigan savollar</a>
-          <a class="btn btn--primary btn--full" href="#narxlar" data-drawer-link>Tarifni tanlash →</a>
+          <a href="#klub" data-drawer-link>Bir qarashda klub</a>
+          <a href="#dastur" data-drawer-link>2027-yil 12 oylik reja</a>
+          <a href="#natijalar" data-drawer-link>Video va onalar fikri</a>
+          <a href="#narxlar" data-drawer-link>Tariflar va narxlar</a>
+          <a href="#savollar" data-drawer-link>Asoschi va savollar</a>
+          <a class="mobile-drawer__deck" href="2027/">To‘liq 2027 taqdimoti (18 slayd) ↗</a>
         </div>
       </div>
     </header>
 
     <main id="main">
-      <!-- ======================== 01 · HERO (3-SECOND CLARITY) ======================== -->
+      <!-- ======================== 01 · EDITORIAL HERO ======================== -->
       <section class="hero" id="hero">
-        <div class="hero__bg" aria-hidden="true">
-          <div class="hero__glow hero__glow--sun"></div>
-          <div class="hero__glow hero__glow--peach"></div>
-          <svg class="hero__orbit" viewBox="0 0 640 640" fill="none">
-            <circle cx="320" cy="320" r="215" stroke="currentColor" stroke-dasharray="5 9" />
-            <circle cx="320" cy="320" r="295" stroke="currentColor" stroke-dasharray="3 10" />
-          </svg>
-        </div>
-
         <div class="container">
           <div class="hero__grid">
             <div class="hero__copy">
-              <div class="hero__pills">
-                <span class="eyebrow-pill">
-                  <span class="eyebrow-pill__dot" aria-hidden="true"></span>
-                  1,5–6 yoshli bolalar onalari uchun
+              <div class="hero__meta">
+                <span class="hero-kicker">
+                  <span class="kicker-dot" aria-hidden="true"></span>
+                  1,5–6 yosh · Montessori onalar klubi
                 </span>
-                <span class="promo-pill promo-only">
-                  <span class="promo-pill__pulse" aria-hidden="true"></span>
+                <span class="hero-timer promo-only">
                   48 soat: <strong data-countdown data-countdown-text="clock">00:00:00:00</strong>
                 </span>
-                <span class="regular-pill regular-only">Qabul: 12-dekabr — 10-yanvar</span>
-                <span class="regular-pill closed-only">Keyingi qabulga navbat ochiq</span>
+                <span class="hero-timer hero-timer--soft regular-only">Qabul: 12-dekabr — 10-yanvar</span>
+                <span class="hero-timer hero-timer--soft closed-only">Keyingi qabulga navbat</span>
               </div>
 
               <h1 class="hero__title">
-                Kuniga <span class="text-highlight">15 daqiqa</span> — farzandingiz bilan tayyor, mehrli o‘yinlar.
+                Kuniga <span class="u-mark">15 daqiqa</span> — ekran o‘rniga jonli o‘yinlar.
               </h1>
 
               <p class="hero__lead">
-                «Kashfiyotchim 2027» — uydagi oddiy buyumlar bilan o‘ynaladigan 12 oylik Montessori Unit Study dasturi,
-                kitobxonlik chellenji va bir-birini qo‘llovchi onalar klubi.
+                «Kashfiyotchim 2027» — 1,5–6 yoshli bolalar uchun 12 oylik tayyor Unit Study dasturi, oilaviy kitobxonlik
+                chellenji va Telegram ichidagi xotirjam onalar klubi.
               </p>
 
-              <ul class="hero__chips" aria-label="Asosiy afzalliklar">
+              <div class="hero__actions" id="heroCta">
+                <a class="btn btn--primary btn--lg" href="#narxlar">
+                  <span class="promo-only">Chegirma bilan · <strong data-price-slot="yearly.amount">1 199 000</strong> so‘m →</span>
+                  <span class="regular-only">Tariflarni ko‘rish →</span>
+                  <span class="closed-only">Navbatga yozilish →</span>
+                </a>
+                <a class="btn btn--ghost btn--lg" href="2027/">2027 taqdimoti ↗</a>
+              </div>
+
+              <p class="hero__subnote promo-only">
+                Dastlabki 2 kunda <strong data-price-slot="yearly.save">−301 000 so‘m</strong> tejaysiz ·
+                <span data-price-slot="yearly.perDay">Kuniga atigi ~3 300 so‘m</span>
+              </p>
+              <p class="hero__subnote regular-only">
+                Qabul 12-dekabr — 10-yanvar · <span data-price-slot="yearly.perDay">Kuniga ~4 100 so‘m</span>
+              </p>
+
+              <ul class="hero__specs" aria-label="Asosiy afzalliklar">
                 <li>
-                  <span class="chip-check" aria-hidden="true">✓</span>
-                  <span>1,5–6 yosh · 3 yosh bosqichi bir stolda</span>
+                  <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 10.5 3.5 3.5 7.5-8" /></svg>
+                  <span>1,5–6 yosh · 3 bosqich bir stolda</span>
                 </li>
                 <li>
-                  <span class="chip-check" aria-hidden="true">✓</span>
-                  <span>Uydagi oddiy buyumlar · Printersiz ham bo‘ladi</span>
+                  <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 10.5 3.5 3.5 7.5-8" /></svg>
+                  <span>Uydagi oddiy buyumlar bilan</span>
                 </li>
                 <li>
-                  <span class="chip-check" aria-hidden="true">✓</span>
-                  <span>Telegram ichida · @KashfiyotchimBot ilovasi</span>
+                  <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 10.5 3.5 3.5 7.5-8" /></svg>
+                  <span>AMI Montessori asosida</span>
                 </li>
               </ul>
-
-              <div class="hero__cta-wrap" id="heroCta">
-                <div class="hero__cta-row">
-                  <a class="btn btn--primary btn--lg" href="#narxlar">
-                    <span class="promo-only">Chegirma bilan · <strong data-price-slot="yearly.amount">1 199 000</strong> so‘m</span>
-                    <span class="regular-only">Narxlarni ko‘rish va qo‘shilish</span>
-                    <span class="closed-only">Keyingi qabulga yozilish</span>
-                    <span class="btn__arrow" aria-hidden="true">→</span>
-                  </a>
-                  <a class="btn btn--ghost btn--lg" href="2027/">
-                    <span>2027 taqdimotini ko‘rish</span>
-                  </a>
-                </div>
-                <p class="hero__cta-note promo-only">
-                  Dastlabki 2 kunda <strong data-price-slot="yearly.save">−301 000 so‘m</strong> tejaysiz ·
-                  <span data-price-slot="yearly.perDay">Kuniga atigi ~3 300 so‘m</span> · Keyin narx avtomatik 1 500 000 so‘mga qaytadi
-                </p>
-                <p class="hero__cta-note regular-only">
-                  3 oylik va 1 yillik tariflar · <span data-price-slot="yearly.perDay">Kuniga ~4 100 so‘m</span> · Qabul 10-yanvargacha
-                </p>
-                <p class="hero__cta-note closed-only">
-                  Keyingi qabul ochilganda birinchi bo‘lib xabar va maxsus shartlarni olasiz
-                </p>
-              </div>
             </div>
 
-            <!-- Hero Visual Bento (Ambient Clip + 2 Real Club Photos) -->
+            <!-- Single Clean Editorial Hero Media -->
             <div class="hero__media">
-              <div class="hero-bento">
-                <div class="hero-bento__main">
-                  <img
-                    src="assets/photos/still-cooking.jpg"
-                    alt="Kashfiyotchim klubi a’zolari — opa va uka oshxonada onasiga yordam bermoqda"
-                    width="1100"
-                    height="826"
-                    fetchpriority="high"
-                  />
-                  <div class="hero-bento__scrim" aria-hidden="true"></div>
-                  <div class="hero-bento__badge-top">
-                    <span class="live-dot" aria-hidden="true"></span>
-                    <span>Klubdan jonli muhit</span>
-                  </div>
+              <div class="hero-frame">
+                <img
+                  src="assets/photos/still-cooking.jpg"
+                  alt="Opa va uka oshxonada onasiga yordam bermoqda — Kashfiyotchim klubi"
+                  width="1100"
+                  height="826"
+                  fetchpriority="high"
+                />
+                <div class="hero-frame__scrim" aria-hidden="true"></div>
+                <div class="hero-frame__bar">
                   <button
                     type="button"
-                    class="hero-bento__play"
+                    class="play-pill"
                     data-open-video="yearly-pompom"
-                    aria-label="1 yillik obunachi videosini ovoz bilan tomosha qilish"
+                    aria-label="1 yillik a’zo videosini tomosha qilish"
                   >
-                    <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16" aria-hidden="true">
-                      <path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l11.12-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14Z" />
-                    </svg>
-                    <span>Real videoni ko‘rish</span>
+                    <span class="play-pill__circle" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="currentColor" width="13" height="13">
+                        <path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l11.12-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14Z" />
+                      </svg>
+                    </span>
+                    <span class="play-pill__text">Klubdan jonli video</span>
+                    <span class="play-pill__dur">1:13</span>
                   </button>
-                </div>
-
-                <div class="hero-bento__row">
-                  <button
-                    type="button"
-                    class="hero-bento__thumb"
-                    data-lightbox-src="assets/photos/activity-table.jpg"
-                    data-lightbox-caption="Haftalik tayyor tarqatmalar va kitoblar bilan kichik kashfiyotchi"
-                  >
-                    <img
-                      src="assets/photos/activity-table.jpg"
-                      alt="Stol atrofida haftalik materiallar bilan shug‘ullanayotgan bola"
-                      width="640"
-                      height="360"
-                      fetchpriority="high"
-                    />
-                    <span>Haftalik materiallar</span>
-                  </button>
-                  <button
-                    type="button"
-                    class="hero-bento__thumb"
-                    data-lightbox-src="assets/photos/color-sorting.jpg"
-                    data-lightbox-caption="Uydagi oddiy buyumlar bilan mayda motorika va ranglarni saralash"
-                  >
-                    <img
-                      src="assets/photos/color-sorting.jpg"
-                      alt="Rangli shariklarni saralayotgan kichkintoy"
-                      width="480"
-                      height="640"
-                    />
-                    <span>Uydagi oddiy buyumlar</span>
-                  </button>
-                </div>
-
-                <div class="hero-quote-bubble" aria-hidden="true">
-                  <span class="hero-quote-bubble__icon">✨</span>
-                  <div>
-                    <strong>«Aya, bugun nima yasaymiz?»</strong>
-                    <span>Telefon o‘rniga qog‘oz-qalam talashayotgan bolalar</span>
-                  </div>
+                  <span class="hero-frame__quote">«Aya, bugun nima yasaymiz?»</span>
                 </div>
               </div>
             </div>
           </div>
-
-          <!-- Impatient-Scanner Quick Jump Rail -->
-          <nav class="jump-rail" aria-label="Tezkor o‘tish">
-            <a class="jump-chip" href="#qisqacha">⚡ 15 soniyada</a>
-            <a class="jump-chip jump-chip--hot" href="#narxlar">
-              💳 Narxlar <em class="promo-only">−301k</em>
-            </a>
-            <a class="jump-chip" href="#natijalar">🎥 Real natijalar</a>
-            <a class="jump-chip" href="#unit-study">🐝 Unit Study</a>
-            <a class="jump-chip" href="#reja-2027">📅 12 oylik reja</a>
-            <a class="jump-chip" href="#ilova">🏆 Sertifikat sinab ko‘rish</a>
-            <a class="jump-chip" href="#asoschi">👩‍🏫 Go‘zalxon</a>
-            <a class="jump-chip" href="2027/">✦ 2027 Taqdimot ↗</a>
-          </nav>
         </div>
       </section>
 
-      <!-- ======================== 02 · 15-SECOND TL;DR SNAPSHOT ======================== -->
-      <section class="section section--tight" id="qisqacha">
+      <!-- ======================== 02 · 5-TILE CLUB BENTO GRID ======================== -->
+      <section class="section section--sand" id="klub">
         <div class="container">
-          <div class="section-head">
-            <p class="eyebrow">15 SONIYADA KLUB HAQIDA</p>
-            <h2>Bir qarashda «Kashfiyotchim»</h2>
-            <p class="section-sub">Uzun izohlarsiz — klub qanday ishlashini to‘rtta oddiy javobda bilib oling.</p>
+          <div class="section-head section-head--left">
+            <p class="eyebrow">Bir qarashda klub</p>
+            <h2>Bitta klubda butun yillik yechim</h2>
           </div>
 
-          <div class="tldr-grid">
-            <article class="tldr-card">
-              <div class="tldr-card__top">
-                <span class="tldr-card__metric">12 oy</span>
-                <span class="tldr-card__tag">Nima bu?</span>
-              </div>
-              <h3>Tayyor Montessori o‘yinlar klubi</h3>
-              <p>Har oy bitta hayotiy mavzuga (Oy, Suv, Asalari, Non…) qurilgan to‘liq rivojlantirish dasturi.</p>
-            </article>
-
-            <article class="tldr-card">
-              <div class="tldr-card__top">
-                <span class="tldr-card__metric">15 daq</span>
-                <span class="tldr-card__tag">Qancha vaqt?</span>
-              </div>
-              <h3>Kuniga atigi 15–20 daqiqa</h3>
-              <p>Qimmat o‘yinchoq ham, printer ham shart emas — uydagi oddiy buyumlar bilan o‘ynaysiz.</p>
-            </article>
-
-            <article class="tldr-card">
-              <div class="tldr-card__top">
-                <span class="tldr-card__metric">1,5–6</span>
-                <span class="tldr-card__tag">Kimlar uchun?</span>
-              </div>
-              <h3>1,5–6 yoshli bolalar onalariga</h3>
-              <p>Har mashg‘ulot 3 bosqichda (1,5–2,5 · 2,5–4 · 4–6 yosh) — uydagi barcha bolangiz bir stolda.</p>
-            </article>
-
-            <article class="tldr-card">
-              <div class="tldr-card__top">
-                <span class="tldr-card__metric">1 bot</span>
-                <span class="tldr-card__tag">Qayerda?</span>
-              </div>
-              <h3>Hammasi bitta Telegram botda</h3>
-              <p>Haftalik tayyor reja, «Dadam bilan» chellenji, podkastlar, 5 onalik Guruh va @KashfiyotchimBot.</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- ======================== 03 · PAIN → RELIEF CONTRAST ======================== -->
-      <section class="section section--sand" id="muammo">
-        <div class="container">
-          <div class="section-head">
-            <p class="eyebrow">NEGA ODATDA TO‘XTAB QOLAMIZ?</p>
-            <h2>Har kunlik bosh qotirish o‘rniga — sokin, tayyor tizim</h2>
-            <p class="section-sub">
-              O‘zingizni ayblashingiz shart emas. Shunchaki qo‘lingizda har kuni ochib qo‘llaydigan tayyor yo‘riqnoma bo‘lsa bas.
-            </p>
-          </div>
-
-          <div class="contrast-grid">
-            <article class="contrast-card contrast-card--before">
-              <header class="contrast-card__head">
-                <span class="contrast-pill contrast-pill--muted">Hozirgi kun</span>
-                <h3>Yolg‘iz boshlaganda</h3>
-              </header>
-              <ul class="contrast-list">
-                <li>
-                  <span class="contrast-icon contrast-icon--x" aria-hidden="true">✕</span>
-                  <span>«Bugun bolam bilan nima o‘ynasam ekan?» deb yarim soat internet titkilaysiz.</span>
-                </li>
-                <li>
-                  <span class="contrast-icon contrast-icon--x" aria-hidden="true">✕</span>
-                  <span>Yaxshi o‘yin topsangiz ham, uyda kerakli buyum topilmay qoladi.</span>
-                </li>
-                <li>
-                  <span class="contrast-icon contrast-icon--x" aria-hidden="true">✕</span>
-                  <span>Telefon va multfilmni kamaytirgingiz keladi, lekin o‘rniga tayyor mashg‘ulot yo‘q.</span>
-                </li>
-                <li>
-                  <span class="contrast-icon contrast-icon--x" aria-hidden="true">✕</span>
-                  <span>Boshlagan rejangiz 3–4 kunda uzilib qoladi, keyin yana boshidan kirishish qiyinlashadi.</span>
-                </li>
-              </ul>
-            </article>
-
-            <article class="contrast-card contrast-card--after">
-              <header class="contrast-card__head">
-                <span class="contrast-pill contrast-pill--warm">«Kashfiyotchim» bilan</span>
-                <h3>Tayyor tizim va iliq Guruhda</h3>
-              </header>
-              <ul class="contrast-list">
-                <li>
-                  <span class="contrast-icon contrast-icon--ok" aria-hidden="true">✓</span>
-                  <span>Botni ochasiz — farzandingiz yoshiga mos tayyor o‘yin va qisqa ko‘rsatma ko‘zingiz oldida.</span>
-                </li>
-                <li>
-                  <span class="contrast-icon contrast-icon--ok" aria-hidden="true">✓</span>
-                  <span>Hammasi uydagi bor narsalardan: piyola, suv, don, qog‘oz va tabiat buyumlari.</span>
-                </li>
-                <li>
-                  <span class="contrast-icon contrast-icon--ok" aria-hidden="true">✓</span>
-                  <span>Bola qo‘li bilan yasab, ushlab, sinab ko‘radi — ekranga qiziqish o‘z-o‘zidan kamayadi.</span>
-                </li>
-                <li>
-                  <span class="contrast-icon contrast-icon--ok" aria-hidden="true">✓</span>
-                  <span>Bir kun o‘tkazib yuborsangiz ham hech narsa kuymaydi — ertasi kuni xotirjam davom etasiz.</span>
-                </li>
-              </ul>
-            </article>
-          </div>
-
-          <!-- Optional Progressive-Disclosure Science Drawer -->
-          <details class="science-drawer">
-            <summary class="science-drawer__summary">
-              <span>🔬 Ilmiy asos: nega dushanba boshlagan rejamiz payshanbada to‘xtaydi?</span>
-              <span class="science-drawer__chevron" aria-hidden="true"></span>
-            </summary>
-            <div class="science-drawer__body">
-              <div class="science-stat">
-                <strong>35 000</strong>
-                <p>Katta yoshli inson kuniga o‘rtacha shuncha qaror qabul qiladi — kechqurun bolaga yangi o‘yin o‘ylab topishga quvvat qolmasligi yalqovlik emas, <em>qaror charchog‘i</em>.</p>
-              </div>
-              <div class="science-stat">
-                <strong>90%</strong>
-                <p>Bola miyasining asosiy arxitekturasi aynan <strong>0–6 yoshda</strong> shakllanadi — kuniga 15 daqiqa jonli o‘yin yiliga <strong>91+ soat</strong> haqiqiy tajribaga aylanadi.</p>
-              </div>
-              <div class="science-stat">
-                <strong>24% → 95%</strong>
-                <p>Yolg‘iz boshlangan odat ko‘pincha bir haftada uziladi; kichik qo‘llab-quvvatlovchi guruh va tayyor tizimda esa davomiylik keskin oshadi.</p>
-              </div>
-            </div>
-          </details>
-        </div>
-      </section>
-
-      <!-- ======================== 04 · INTERACTIVE ANIMATED «ASALARI» UNIT STUDY LAB ======================== -->
-      <section class="section" id="unit-study">
-        <div class="container">
-          <div class="section-head">
-            <p class="eyebrow">UNIT STUDY METODI · JONLI MISOL</p>
-            <h2>Bitta mavzu — olti xil ko‘nikma bir oyda</h2>
-            <p class="section-sub">
-              Tarqoq o‘yinlar o‘rniga har oy bitta mavzuni har tomondan o‘rganamiz. May oyi <strong>«Asalari»</strong> misolida har bir bo‘limni bosib ko‘ring:
-            </p>
-          </div>
-
-          <div class="bee-lab" id="beeLab" data-active-lens="science">
-            <!-- Left 3 Lenses (Desktop) -->
-            <div class="bee-lab__col bee-lab__col--left">
-              <button type="button" class="lens-card is-active" data-lens="science" aria-pressed="true">
-                <span class="lens-card__badge">01 · Ilm-fan</span>
-                <strong>Tabiat va changlatish</strong>
-                <span>Asalari guldan gulga qanday chang tashiydi?</span>
-              </button>
-              <button type="button" class="lens-card" data-lens="math" aria-pressed="false">
-                <span class="lens-card__badge">02 · Matematika</span>
-                <strong>Oltiburchak va sanash</strong>
-                <span>1 dan 6 gacha uya kataklarini sanash va shakllar</span>
-              </button>
-              <button type="button" class="lens-card" data-lens="lang" aria-pressed="false">
-                <span class="lens-card__badge">03 · Til va kitob</span>
-                <strong>Yangi so‘zlar va hikoya</strong>
-                <span>«Asal», «gul», «vizz» tovushlari va mavzuli ertak</span>
-              </button>
-            </div>
-
-            <!-- Animated Center Stage (Always on Top on Mobile) -->
-            <div class="lab-stage" aria-live="polite">
-              <div class="lab-stage__top">
-                <span class="lab-stage__month">🐝 May 2027 · Asalari</span>
-                <span class="lab-stage__counter" id="labStageCounter">1 / 6</span>
-              </div>
-
-              <div class="lab-canvas" aria-hidden="true">
-                <!-- SCENE 1: SCIENCE -->
-                <svg class="lab-scene is-active" data-scene="science" viewBox="0 0 260 154" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <ellipse cx="130" cy="137" rx="104" ry="11" fill="#F6B62F" fill-opacity="0.14" />
-                  <path d="M52 135 Q48 112 52 94" stroke="#218653" stroke-width="3.2" stroke-linecap="round" />
-                  <path d="M51 119 Q36 112 37 104 Q47 107 51 115 Z" fill="#218653" fill-opacity="0.82" />
-                  <g transform="translate(52 88)">
-                    <circle cx="0" cy="-12" r="7.5" fill="#F47C20" fill-opacity="0.86" />
-                    <circle cx="11" cy="-5" r="7.5" fill="#F47C20" fill-opacity="0.78" />
-                    <circle cx="7" cy="9" r="7.5" fill="#F47C20" fill-opacity="0.86" />
-                    <circle cx="-7" cy="9" r="7.5" fill="#F47C20" fill-opacity="0.78" />
-                    <circle cx="-11" cy="-5" r="7.5" fill="#F47C20" fill-opacity="0.86" />
-                    <circle cx="0" cy="0" r="7.5" fill="#F6B62F" />
-                    <circle cx="0" cy="0" r="3" fill="#FFF8EE" fill-opacity="0.7" />
-                  </g>
-                  <path d="M208 135 Q212 112 208 92" stroke="#218653" stroke-width="3.2" stroke-linecap="round" />
-                  <path d="M209 118 Q224 111 223 103 Q213 106 209 114 Z" fill="#218653" fill-opacity="0.82" />
-                  <g transform="translate(208 86)">
-                    <circle cx="0" cy="-12" r="7.5" fill="#FDE097" stroke="#F6B62F" stroke-width="1.2" />
-                    <circle cx="11" cy="-5" r="7.5" fill="#FDE097" stroke="#F6B62F" stroke-width="1.2" />
-                    <circle cx="7" cy="9" r="7.5" fill="#FDE097" stroke="#F6B62F" stroke-width="1.2" />
-                    <circle cx="-7" cy="9" r="7.5" fill="#FDE097" stroke="#F6B62F" stroke-width="1.2" />
-                    <circle cx="-11" cy="-5" r="7.5" fill="#FDE097" stroke="#F6B62F" stroke-width="1.2" />
-                    <circle cx="0" cy="0" r="7.2" fill="#F47C20" />
-                    <circle cx="0" cy="0" r="2.8" fill="#FFF8EE" fill-opacity="0.7" />
-                  </g>
-                  <path d="M64 74 Q130 10 196 72" stroke="#E69D18" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 6" opacity="0.72" />
-                  <circle class="lab-pollen lab-pollen--1" cx="78" cy="64" r="3.4" fill="#F6B62F" />
-                  <circle class="lab-pollen lab-pollen--2" cx="106" cy="44" r="2.6" fill="#F47C20" />
-                  <circle class="lab-pollen lab-pollen--3" cx="134" cy="37" r="3.8" fill="#F6B62F" />
-                  <circle class="lab-pollen lab-pollen--4" cx="163" cy="47" r="2.7" fill="#F47C20" />
-                  <circle class="lab-pollen lab-pollen--5" cx="187" cy="65" r="3.2" fill="#F6B62F" />
-                  <g class="lab-bee-glide">
-                    <g transform="translate(64 68)">
-                      <ellipse class="lab-wing-l" cx="-3" cy="-9" rx="6.5" ry="4.4" fill="#FFFFFF" fill-opacity="0.92" stroke="#132F61" stroke-opacity="0.18" stroke-width="1" />
-                      <ellipse class="lab-wing-r" cx="4" cy="-9.5" rx="6.5" ry="4.4" fill="#FFFFFF" fill-opacity="0.92" stroke="#132F61" stroke-opacity="0.18" stroke-width="1" />
-                      <ellipse cx="0" cy="0" rx="13" ry="9" fill="#F6B62F" stroke="#132F61" stroke-width="1.6" />
-                      <path d="M-4 -8.2 V8.2 M2.5 -8.5 V8.5" stroke="#132F61" stroke-width="2.6" stroke-linecap="round" />
-                      <circle cx="8" cy="-1.5" r="1.5" fill="#132F61" />
-                      <path d="M10 -7 Q13 -12 16 -10" stroke="#132F61" stroke-width="1.3" stroke-linecap="round" />
-                      <circle cx="-13.5" cy="0" r="1.4" fill="#132F61" />
-                    </g>
-                  </g>
-                </svg>
-
-                <!-- SCENE 2: MATH -->
-                <svg class="lab-scene" data-scene="math" viewBox="0 0 260 154" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <g class="lab-hex lab-hex--1"><polygon points="107,15 127,26.5 127,49.5 107,61 87,49.5 87,26.5" fill="#FEF4DD" stroke="#E5A21E" stroke-width="1.8" stroke-linejoin="round" /></g>
-                  <g class="lab-hex lab-hex--2"><polygon points="153,15 173,26.5 173,49.5 153,61 133,49.5 133,26.5" fill="#FDE9B8" stroke="#E5A21E" stroke-width="1.8" stroke-linejoin="round" /></g>
-                  <g class="lab-hex lab-hex--3"><polygon points="176,54 196,65.5 196,88.5 176,100 156,88.5 156,65.5" fill="#FEF4DD" stroke="#E5A21E" stroke-width="1.8" stroke-linejoin="round" /></g>
-                  <g class="lab-hex lab-hex--4"><polygon points="153,93 173,104.5 173,127.5 153,139 133,127.5 133,104.5" fill="#FDE9B8" stroke="#E5A21E" stroke-width="1.8" stroke-linejoin="round" /></g>
-                  <g class="lab-hex lab-hex--5"><polygon points="107,93 127,104.5 127,127.5 107,139 87,127.5 87,104.5" fill="#FEF4DD" stroke="#E5A21E" stroke-width="1.8" stroke-linejoin="round" /></g>
-                  <g class="lab-hex lab-hex--6"><polygon points="84,54 104,65.5 104,88.5 84,100 64,88.5 64,65.5" fill="#FDE9B8" stroke="#E5A21E" stroke-width="1.8" stroke-linejoin="round" /></g>
-                  <g class="lab-hex-center">
-                    <polygon points="130,51 152.5,64 152.5,90 130,103 107.5,90 107.5,64" fill="#F6B62F" fill-opacity="0.34" stroke="#F47C20" stroke-width="2.4" stroke-linejoin="round" />
-                    <text x="130" y="83" text-anchor="middle" fill="#132F61" font-family="Fraunces, Georgia, serif" font-size="19" font-weight="700">6</text>
-                  </g>
-                  <g class="lab-vtx lab-vtx--1"><circle cx="130" cy="51" r="8.5" fill="#132F61" stroke="#FFF8EE" stroke-width="1.6" /><text x="130" y="54.5" text-anchor="middle" fill="#FFF8EE" font-family="Inter, sans-serif" font-size="9.5" font-weight="700">1</text></g>
-                  <g class="lab-vtx lab-vtx--2"><circle cx="152.5" cy="64" r="8.5" fill="#132F61" stroke="#FFF8EE" stroke-width="1.6" /><text x="152.5" y="67.5" text-anchor="middle" fill="#FFF8EE" font-family="Inter, sans-serif" font-size="9.5" font-weight="700">2</text></g>
-                  <g class="lab-vtx lab-vtx--3"><circle cx="152.5" cy="90" r="8.5" fill="#132F61" stroke="#FFF8EE" stroke-width="1.6" /><text x="152.5" y="93.5" text-anchor="middle" fill="#FFF8EE" font-family="Inter, sans-serif" font-size="9.5" font-weight="700">3</text></g>
-                  <g class="lab-vtx lab-vtx--4"><circle cx="130" cy="103" r="8.5" fill="#132F61" stroke="#FFF8EE" stroke-width="1.6" /><text x="130" y="106.5" text-anchor="middle" fill="#FFF8EE" font-family="Inter, sans-serif" font-size="9.5" font-weight="700">4</text></g>
-                  <g class="lab-vtx lab-vtx--5"><circle cx="107.5" cy="90" r="8.5" fill="#132F61" stroke="#FFF8EE" stroke-width="1.6" /><text x="107.5" y="93.5" text-anchor="middle" fill="#FFF8EE" font-family="Inter, sans-serif" font-size="9.5" font-weight="700">5</text></g>
-                  <g class="lab-vtx lab-vtx--6"><circle cx="107.5" cy="64" r="8.5" fill="#132F61" stroke="#FFF8EE" stroke-width="1.6" /><text x="107.5" y="67.5" text-anchor="middle" fill="#FFF8EE" font-family="Inter, sans-serif" font-size="9.5" font-weight="700">6</text></g>
-                </svg>
-
-                <!-- SCENE 3: LANGUAGE -->
-                <svg class="lab-scene" data-scene="lang" viewBox="0 0 260 154" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <g class="lab-word lab-word--1">
-                    <rect x="26" y="34" width="60" height="25" rx="12.5" fill="#FEF4DD" stroke="#F6B62F" stroke-width="1.4" />
-                    <text x="56" y="50.5" text-anchor="middle" fill="#9B5F00" font-family="Fraunces, Georgia, serif" font-size="12" font-weight="700">Asal</text>
-                  </g>
-                  <g class="lab-word lab-word--2">
-                    <rect x="94" y="14" width="72" height="26" rx="13" fill="#FDEADE" stroke="#F47C20" stroke-width="1.4" />
-                    <text x="130" y="31" text-anchor="middle" fill="#B44A07" font-family="Fraunces, Georgia, serif" font-size="12.5" font-weight="700">«Vizz!»</text>
-                  </g>
-                  <g class="lab-word lab-word--3">
-                    <rect x="176" y="36" width="56" height="25" rx="12.5" fill="#E3F3EA" stroke="#218653" stroke-opacity="0.55" stroke-width="1.4" />
-                    <text x="204" y="52.5" text-anchor="middle" fill="#1C6D43" font-family="Fraunces, Georgia, serif" font-size="12" font-weight="700">Gul</text>
-                  </g>
-                  <ellipse cx="130" cy="138" rx="76" ry="8" fill="#132F61" fill-opacity="0.09" />
-                  <path d="M52 126 Q91 120 130 131 Q169 120 208 126 L212 132 Q170 127 130 137 Q90 127 48 132 Z" fill="#132F61" />
-                  <path d="M127 131 V146 L130 143 L133 146 V131 Z" fill="#F47C20" />
-                  <path d="M56 80 Q93 74 130 85 V130 Q93 119 56 125 Z" fill="#FFFDF8" stroke="#132F61" stroke-opacity="0.2" stroke-width="1.5" stroke-linejoin="round" />
-                  <circle cx="80" cy="96" r="6" fill="#F6B62F" fill-opacity="0.8" />
-                  <path d="M71 109 H114 M71 115 H108" stroke="#132F61" stroke-opacity="0.28" stroke-width="2.2" stroke-linecap="round" />
-                  <path d="M204 80 Q167 74 130 85 V130 Q167 119 204 125 Z" fill="#FFF8EC" stroke="#132F61" stroke-opacity="0.2" stroke-width="1.5" stroke-linejoin="round" />
-                  <path d="M146 95 H190 M146 103 H184 M146 111 H188 M146 118 H172" stroke="#132F61" stroke-opacity="0.24" stroke-width="2.2" stroke-linecap="round" />
-                  <g class="lab-page-turn">
-                    <path d="M130 85 Q164 68 197 77 V122 Q164 114 130 130 Z" fill="#FFFFFF" stroke="#F6B62F" stroke-width="1.6" stroke-linejoin="round" />
-                    <path d="M145 94 H182 M145 102 H176" stroke="#F47C20" stroke-opacity="0.4" stroke-width="2" stroke-linecap="round" />
-                  </g>
-                </svg>
-
-                <!-- SCENE 4: ART -->
-                <svg class="lab-scene" data-scene="art" viewBox="0 0 260 154" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <rect x="34" y="18" width="192" height="118" rx="16" transform="rotate(-1.5 130 77)" fill="#FFFDF8" stroke="#132F61" stroke-opacity="0.1" stroke-width="1.5" />
-                  <g class="lab-splat lab-splat--1"><circle cx="62" cy="52" r="14" fill="#F6B62F" fill-opacity="0.34" /><circle cx="48" cy="40" r="4.5" fill="#F47C20" fill-opacity="0.45" /></g>
-                  <g class="lab-splat lab-splat--2"><circle cx="144" cy="110" r="16" fill="#F47C20" fill-opacity="0.22" /><circle cx="164" cy="119" r="5" fill="#F6B62F" fill-opacity="0.55" /></g>
-                  <g class="lab-splat lab-splat--3"><circle cx="182" cy="44" r="10" fill="#F6B62F" fill-opacity="0.42" /></g>
-                  <g class="lab-fp-bee lab-fp-bee--1">
-                    <ellipse cx="94" cy="86" rx="18" ry="13.5" transform="rotate(-10 94 86)" fill="#F6B62F" />
-                    <ellipse cx="94" cy="86" rx="13" ry="9" transform="rotate(-10 94 86)" stroke="#FFF8EE" stroke-opacity="0.55" stroke-width="1.2" stroke-dasharray="3 2" />
-                    <path d="M88 73.5 L90.5 98.5 M96.5 72.5 L99 97.5" stroke="#132F61" stroke-width="3" stroke-linecap="round" />
-                    <ellipse cx="90" cy="69" rx="6" ry="4" fill="#FFFFFF" fill-opacity="0.9" stroke="#132F61" stroke-opacity="0.2" />
-                    <ellipse cx="98" cy="68" rx="6" ry="4" fill="#FFFFFF" fill-opacity="0.9" stroke="#132F61" stroke-opacity="0.2" />
-                    <circle cx="105" cy="83" r="1.8" fill="#132F61" />
-                  </g>
-                  <g class="lab-fp-bee lab-fp-bee--2">
-                    <ellipse cx="146" cy="56" rx="14.5" ry="11" transform="rotate(8 146 56)" fill="#F47C20" fill-opacity="0.88" />
-                    <path d="M142 46 L140.5 66 M149 46.5 L147.5 66.5" stroke="#132F61" stroke-width="2.5" stroke-linecap="round" />
-                    <ellipse cx="145" cy="42" rx="5" ry="3.4" fill="#FFFFFF" fill-opacity="0.92" stroke="#132F61" stroke-opacity="0.2" />
-                    <circle cx="155" cy="55.5" r="1.5" fill="#132F61" />
-                  </g>
-                  <g class="lab-brush">
-                    <g transform="translate(194 94) rotate(-36)">
-                      <rect x="-5" y="-56" width="10" height="44" rx="5" fill="#C97B36" stroke="#132F61" stroke-width="1.5" />
-                      <rect x="-5.5" y="-14" width="11" height="10" rx="2" fill="#132F61" />
-                      <path d="M-5.5 -4 H5.5 C7 7 5 16 0 21 C-5 16 -7 7 -5.5 -4 Z" fill="#F6B62F" stroke="#132F61" stroke-width="1.4" stroke-linejoin="round" />
-                      <path d="M-2 10 C0 15 2 17 0 20" stroke="#F47C20" stroke-width="2.2" stroke-linecap="round" />
-                    </g>
-                  </g>
-                </svg>
-
-                <!-- SCENE 5: PRACTICAL LIFE -->
-                <svg class="lab-scene" data-scene="life" viewBox="0 0 260 154" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path class="lab-steam lab-steam--1" d="M106 84 Q101 74 107 65" stroke="#132F61" stroke-opacity="0.28" stroke-width="2" stroke-linecap="round" />
-                  <path class="lab-steam lab-steam--2" d="M154 83 Q159 73 153 64" stroke="#132F61" stroke-opacity="0.28" stroke-width="2" stroke-linecap="round" />
-                  <path class="lab-steam lab-steam--3" d="M167 90 Q171 81 166 74" stroke="#132F61" stroke-opacity="0.2" stroke-width="1.8" stroke-linecap="round" />
-                  <g class="lab-dipper">
-                    <g transform="translate(130 34)">
-                      <line x1="12" y1="-8" x2="64" y2="-32" stroke="#C57B35" stroke-width="5.5" stroke-linecap="round" />
-                      <line x1="12" y1="-8" x2="64" y2="-32" stroke="#132F61" stroke-opacity="0.25" stroke-width="1.2" stroke-linecap="round" />
-                      <g transform="rotate(-24)">
-                        <rect x="-13" y="-9" width="26" height="18" rx="9" fill="#E39D3E" stroke="#132F61" stroke-width="1.5" />
-                        <path d="M-7 -8.5 V8.5 M0 -9 V9 M7 -8.5 V8.5" stroke="#A65E18" stroke-width="2" />
-                        <path d="M-11 2 Q0 12 11 2 Q5 10 0 11 Q-5 10 -11 2 Z" fill="#F6B62F" />
-                      </g>
-                    </g>
-                  </g>
-                  <g class="lab-honey-drop">
-                    <path d="M130 47 C130 47 136 55 136 59.5 C136 62.8 133.3 65.5 130 65.5 C126.7 65.5 124 62.8 124 59.5 C124 55 130 47 130 47 Z" fill="#F6B62F" stroke="#F47C20" stroke-width="1.2" />
-                    <circle cx="128.2" cy="59.5" r="1.5" fill="#FFFDF6" fill-opacity="0.85" />
-                  </g>
-                  <ellipse cx="130" cy="136" rx="54" ry="8.5" fill="#FFF8EE" stroke="#132F61" stroke-width="1.6" />
-                  <ellipse cx="130" cy="135" rx="34" ry="4" fill="#132F61" fill-opacity="0.08" />
-                  <path d="M167 99 C183 99 183 121 164 121" stroke="#132F61" stroke-width="4.2" stroke-linecap="round" />
-                  <path d="M167 99 C181 99 181 121 164 121" stroke="#FFFDF8" stroke-width="1.6" stroke-linecap="round" />
-                  <path d="M92 94 H168 L163 122 C160 132 148 136 130 136 C112 136 100 132 97 122 Z" fill="#FFFDF8" stroke="#132F61" stroke-width="1.8" stroke-linejoin="round" />
-                  <ellipse cx="130" cy="94" rx="38" ry="8.5" fill="#F6B62F" fill-opacity="0.52" stroke="#132F61" stroke-width="1.8" />
-                  <ellipse cx="130" cy="94.5" rx="32" ry="5.5" fill="#F47C20" fill-opacity="0.34" />
-                  <ellipse class="lab-tea-ripple" cx="130" cy="94.5" rx="14" ry="3.2" stroke="#FFF8EE" stroke-width="1.8" />
-                </svg>
-
-                <!-- SCENE 6: VALUES -->
-                <svg class="lab-scene" data-scene="values" viewBox="0 0 260 154" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <circle cx="130" cy="77" r="56" fill="#F6B62F" fill-opacity="0.1" />
-                  <circle cx="130" cy="77" r="49" stroke="#E5A21E" stroke-opacity="0.55" stroke-width="1.6" stroke-dasharray="4 6" />
-                  <g class="lab-heart">
-                    <path d="M130 98 C130 98 106 84 106 68.5 C106 60.5 112.2 55 119.5 55 C124.4 55 128.2 57.6 130 61.2 C131.8 57.6 135.6 55 140.5 55 C147.8 55 154 60.5 154 68.5 C154 84 130 98 130 98 Z" fill="#F47C20" stroke="#FFF8EE" stroke-width="2" stroke-linejoin="round" />
-                    <path d="M115 66 C115 62.5 117.5 60.5 120.5 60.5" stroke="#FFF8EE" stroke-opacity="0.72" stroke-width="2.2" stroke-linecap="round" />
-                  </g>
-                  <g class="lab-orbit-bees">
-                    <g transform="translate(130 28)">
-                      <ellipse cx="-2" cy="-5.5" rx="4.2" ry="2.8" fill="#FFFFFF" stroke="#132F61" stroke-opacity="0.2" />
-                      <ellipse cx="3" cy="-5.5" rx="4.2" ry="2.8" fill="#FFFFFF" stroke="#132F61" stroke-opacity="0.2" />
-                      <ellipse cx="0" cy="0" rx="9" ry="6.2" fill="#F6B62F" stroke="#132F61" stroke-width="1.4" />
-                      <path d="M-2.5 -5.8 V5.8 M2.5 -5.8 V5.8" stroke="#132F61" stroke-width="2" stroke-linecap="round" />
-                    </g>
-                    <g transform="translate(172.4 101.5) rotate(120)">
-                      <ellipse cx="-2" cy="-5.5" rx="4.2" ry="2.8" fill="#FFFFFF" stroke="#132F61" stroke-opacity="0.2" />
-                      <ellipse cx="3" cy="-5.5" rx="4.2" ry="2.8" fill="#FFFFFF" stroke="#132F61" stroke-opacity="0.2" />
-                      <ellipse cx="0" cy="0" rx="9" ry="6.2" fill="#F6B62F" stroke="#132F61" stroke-width="1.4" />
-                      <path d="M-2.5 -5.8 V5.8 M2.5 -5.8 V5.8" stroke="#132F61" stroke-width="2" stroke-linecap="round" />
-                    </g>
-                    <g transform="translate(87.6 101.5) rotate(240)">
-                      <ellipse cx="-2" cy="-5.5" rx="4.2" ry="2.8" fill="#FFFFFF" stroke="#132F61" stroke-opacity="0.2" />
-                      <ellipse cx="3" cy="-5.5" rx="4.2" ry="2.8" fill="#FFFFFF" stroke="#132F61" stroke-opacity="0.2" />
-                      <ellipse cx="0" cy="0" rx="9" ry="6.2" fill="#F6B62F" stroke="#132F61" stroke-width="1.4" />
-                      <path d="M-2.5 -5.8 V5.8 M2.5 -5.8 V5.8" stroke="#132F61" stroke-width="2" stroke-linecap="round" />
-                    </g>
-                  </g>
-                </svg>
-              </div>
-
-              <div class="lab-activity-box" id="labActivityBox">
-                <span class="lab-activity-tag" id="labActivityTitle">01 · Ilm-fan · Changlatish</span>
-                <p class="lab-activity-text" id="labActivityText">
-                  «Tajriba: sariq kukun va paxta tayoqcha bilan guldan gulga chang ko‘chirish»
+          <div class="bento-grid">
+            <!-- Tile 1 (7 cols): Ready System + Real Club Photo -->
+            <article class="bento-card bento-card--wide">
+              <div class="bento-card__copy">
+                <span class="bento-kicker">15 daqiqa / kun · 12 oy</span>
+                <h3>Bosh qotirmaysiz — tayyor Montessori o‘yinlar</h3>
+                <p>
+                  Har oy bitta hayotiy mavzu va haftalik tayyor o‘yinlar. Qimmat o‘yinchoq shart emas — suv, idish, don,
+                  qog‘oz va tabiat buyumlari bilan uyda o‘ynaysiz.
                 </p>
               </div>
-
-              <div class="lab-dots" role="group" aria-label="Bo‘limni almashtirish">
-                <button type="button" class="lab-dot is-active" data-lens-dot="science" aria-label="1. Ilm-fan"></button>
-                <button type="button" class="lab-dot" data-lens-dot="math" aria-label="2. Matematika"></button>
-                <button type="button" class="lab-dot" data-lens-dot="lang" aria-label="3. Til va kitob"></button>
-                <button type="button" class="lab-dot" data-lens-dot="art" aria-label="4. Ijod va san’at"></button>
-                <button type="button" class="lab-dot" data-lens-dot="life" aria-label="5. Amaliy hayot"></button>
-                <button type="button" class="lab-dot" data-lens-dot="values" aria-label="6. Qadriyatlar"></button>
-              </div>
-            </div>
-
-            <!-- Right 3 Lenses (Desktop) -->
-            <div class="bee-lab__col bee-lab__col--right">
-              <button type="button" class="lens-card" data-lens="art" aria-pressed="false">
-                <span class="lens-card__badge">04 · Ijod va san’at</span>
-                <strong>Barmoq izidan asalari</strong>
-                <span>Bo‘yoq, qog‘oz va plastilin bilan mayda motorika</span>
-              </button>
-              <button type="button" class="lens-card" data-lens="life" aria-pressed="false">
-                <span class="lens-card__badge">05 · Amaliy hayot</span>
-                <strong>Choyga asal quyish</strong>
-                <span>O‘z qo‘li bilan dasturxon tayyorlash va mustaqillik</span>
-              </button>
-              <button type="button" class="lens-card" data-lens="values" aria-pressed="false">
-                <span class="lens-card__badge">06 · Qadriyatlar</span>
-                <strong>Mehnatsevarlik va hamjihatlik</strong>
-                <span>«Birga ishlagan oila — kuchli oila» sabog‘i</span>
-              </button>
-            </div>
-          </div>
-
-          <!-- Compact Mobile-Only 2x3 Tap Grid directly under Stage -->
-          <div class="bee-mobile-grid" aria-label="Asalari bo‘limlari">
-            <button type="button" class="bee-chip is-active" data-lens="science">01 · Ilm-fan</button>
-            <button type="button" class="bee-chip" data-lens="math">02 · Matematika</button>
-            <button type="button" class="bee-chip" data-lens="lang">03 · Til va kitob</button>
-            <button type="button" class="bee-chip" data-lens="art">04 · Ijod va san’at</button>
-            <button type="button" class="bee-chip" data-lens="life">05 · Amaliy hayot</button>
-            <button type="button" class="bee-chip" data-lens="values">06 · Qadriyatlar</button>
-          </div>
-        </div>
-      </section>
-
-      <!-- ======================== 05 · MULTISENSOR + MULTILEVEL (1,5–6 YOSH) ======================== -->
-      <section class="section section--sand" id="yoshlar">
-        <div class="container">
-          <div class="method-grid">
-            <!-- Multilevel Interactive Age Switcher -->
-            <article class="method-card">
-              <div class="method-card__head">
-                <span class="eyebrow">MULTILEVEL · 1,5–6 YOSH</span>
-                <h3>Har xil yoshdagi bolalar — bitta stolda</h3>
-                <p>Bitta mavzuni 3 yosh darajasiga moslab beramiz. 2–3 bolali onalar alohida tayyorgarlik qilib qiynalmaydi:</p>
-              </div>
-
-              <div class="age-tabs" role="tablist" aria-label="Yosh bosqichini tanlang">
-                <button type="button" class="age-tab is-active" role="tab" aria-selected="true" data-age-tab="toddler">
-                  1,5–2,5 yosh
-                </button>
-                <button type="button" class="age-tab" role="tab" aria-selected="false" data-age-tab="preschool">
-                  2,5–4 yosh
-                </button>
-                <button type="button" class="age-tab" role="tab" aria-selected="false" data-age-tab="older">
-                  4–6 yosh
-                </button>
-              </div>
-
-              <div class="age-stage" id="ageStage" aria-live="polite">
-                <span class="age-stage__badge" id="ageBadge">Ilk kashfiyot · 1,5–2,5 yosh</span>
-                <h4 id="ageTitle">Hissiyot, qo‘l harakati va ilk so‘zlar</h4>
-                <p id="ageDesc">
-                  Sariq-qora shariklarni idishga soladi, barmog‘i bilan asalari izini bosadi va «vizz-vizz» tovushini takrorlaydi. Qisqa, xavfsiz, o‘yin shaklida.
-                </p>
-                <div class="age-stage__focus" id="ageFocus">
-                  <strong>Asosiy natija:</strong> mayda motorika, e’tibor va ilk so‘z boyligi
-                </div>
-              </div>
-            </article>
-
-            <!-- Multisensor Card -->
-            <article class="method-card method-card--warm">
-              <div class="method-card__head">
-                <span class="eyebrow">MULTISENSOR YONDASHUV</span>
-                <h3>Ekran emas — 5 ta sezgi birdan ishlaydi</h3>
-                <p>1,5–6 yoshli bola daftar to‘ldirib emas, dunyoni qo‘li bilan ushlab, hidlab, sinab ko‘rib o‘rganadi:</p>
-              </div>
-
-              <div class="sense-grid">
-                <div class="sense-pill">
-                  <span class="sense-icon sense-icon--sight" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                      <path d="M2.5 12s3.6-6.5 9.5-6.5S21.5 12 21.5 12s-3.6 6.5-9.5 6.5S2.5 12 2.5 12Z" fill="currentColor" fill-opacity="0.12" />
-                      <circle cx="12" cy="12" r="3" />
-                      <circle cx="13" cy="11" r="0.9" fill="currentColor" stroke="none" />
-                    </svg>
-                  </span>
-                  <div>
-                    <strong>Ko‘rish</strong>
-                    <small>Rang va shakllar</small>
-                  </div>
-                </div>
-
-                <div class="sense-pill">
-                  <span class="sense-icon sense-icon--touch" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                      <path d="M18 11V6.5a1.5 1.5 0 0 0-3 0V11" />
-                      <path d="M15 9.5V5a1.5 1.5 0 0 0-3 0v6" />
-                      <path d="M12 10.5V6a1.5 1.5 0 0 0-3 0v7.5" />
-                      <path d="M9 13.5 7.4 12a1.5 1.5 0 0 0-2.1 2.1l3.6 4.7A5 5 0 0 0 12.9 21H14a5 5 0 0 0 5-5v-5a1.5 1.5 0 0 0-3 0" fill="currentColor" fill-opacity="0.12" />
-                    </svg>
-                  </span>
-                  <div>
-                    <strong>Ushlash</strong>
-                    <small>Suv, xamir, don</small>
-                  </div>
-                </div>
-
-                <div class="sense-pill">
-                  <span class="sense-icon sense-icon--hear" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                      <path d="M6.5 10.2a5.5 5.5 0 0 1 11 0c0 3.3-2.2 4.5-3.2 6.3-.6 1-1.3 2.5-2.8 2.5a2.3 2.3 0 0 1-2.3-2.3" />
-                      <path d="M10 10.2a2.2 2.2 0 0 1 4.4 0c0 1.4-1.1 2-1.7 2.9" />
-                      <path d="M19.5 7.5a7.5 7.5 0 0 1 0 9" stroke-opacity="0.6" />
-                    </svg>
-                  </span>
-                  <div>
-                    <strong>Eshitish</strong>
-                    <small>Ertak va tovushlar</small>
-                  </div>
-                </div>
-
-                <div class="sense-pill">
-                  <span class="sense-icon sense-icon--smell" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                      <path d="M12 20c4.5 0 7-3.2 7-8.2C14 11.8 10.5 14 10.5 19" fill="currentColor" fill-opacity="0.12" />
-                      <path d="M12 20c-4 0-6.5-2.8-6.5-7.2 4.2 0 6.5 2 6.5 7.2Z" />
-                      <path d="M8.5 8.5c0-1.4 1.3-2.1 1.3-3.5M12.5 9.5c0-1.6 1.4-2.4 1.4-4M16 8.5c0-1.2 1.1-1.8 1.1-3" />
-                    </svg>
-                  </span>
-                  <div>
-                    <strong>Hid bilish</strong>
-                    <small>Gullar va tabiat</small>
-                  </div>
-                </div>
-
-                <div class="sense-pill">
-                  <span class="sense-icon sense-icon--taste" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                      <path d="M12 3.5c2.7 3.8 5.5 6.8 5.5 10.3a5.5 5.5 0 0 1-11 0C6.5 10.3 9.3 7.3 12 3.5Z" fill="currentColor" fill-opacity="0.14" />
-                      <path d="M9.8 14.2a2.4 2.4 0 0 0 2.4 2.3" />
-                    </svg>
-                  </span>
-                  <div>
-                    <strong>Ta’m bilish</strong>
-                    <small>Asal, meva, oshxona</small>
-                  </div>
-                </div>
-              </div>
-
-              <div class="sense-callout">
-                <div class="sense-callout__head">
-                  <span class="sense-callout__icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                      <path d="M12 3a6 6 0 0 0-3.8 10.6c.7.6 1.3 1.4 1.4 2.4h4.8c.1-1 .7-1.8 1.4-2.4A6 6 0 0 0 12 3Z" fill="currentColor" fill-opacity="0.16" />
-                      <path d="M9.5 19h5M10.5 21.5h3" />
-                    </svg>
-                  </span>
-                  <strong>Nega telefonga qiziqish kamayadi?</strong>
-                </div>
-                <p>Ekran faqat 2D tasvir beradi. Jonli o‘yinda barmoqlar, tasavvur va ona ovozi birlashadi — bola o‘zi qog‘oz-qalam so‘ray boshlaydi.</p>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- ======================== 06 · 2027 12-MONTH EXPLORER + OFFICIAL POSTER ======================== -->
-      <section class="section" id="reja-2027">
-        <div class="container">
-          <div class="section-head">
-            <p class="eyebrow">2027-YIL TO‘LIQ XARITASI</p>
-            <h2>12 oy · 4 fasl · 12 ta hayotiy mavzu</h2>
-            <p class="section-sub">
-              Har bir fasl tabiat ritmiga mos tuzilgan — fevral oyida esa oilalar uchun maxsus <strong>Ramazon (yengil dastur)</strong>.
-            </p>
-          </div>
-
-          <div class="season-bar" role="tablist" aria-label="Fasllar bo‘yicha 2027 mavzulari">
-            <button type="button" class="season-tab is-active" role="tab" aria-selected="true" data-season="qish">❄️ Qish</button>
-            <button type="button" class="season-tab" role="tab" aria-selected="false" data-season="bahor">🌱 Bahor</button>
-            <button type="button" class="season-tab" role="tab" aria-selected="false" data-season="yoz">☀️ Yoz</button>
-            <button type="button" class="season-tab" role="tab" aria-selected="false" data-season="kuz">🍂 Kuz</button>
-            <button type="button" class="season-tab" role="tab" aria-selected="false" data-season="all">Barcha 12 oy</button>
-          </div>
-
-          <p class="season-theme" id="seasonTheme">
-            <strong>Qish · Osmon va tabiat sirlari:</strong> sokin qish oqshomlarida osmon, Ramazon nuri va muz tajribalari.
-          </p>
-
-          <div class="months-grid" id="monthsGrid">
-            <!-- Qish -->
-            <article class="month-card" data-month-season="qish">
-              <span class="month-card__num">Yanvar · Qish</span>
-              <h4>🌙 Oy</h4>
-              <p>Tungi osmon, oy fazalari, chiroq va soya o‘yinlari, sokin uyqu oldi ertaklari.</p>
-            </article>
-            <article class="month-card month-card--accent" data-month-season="qish">
-              <span class="month-card__num">Fevral · Qish</span>
-              <h4>🕌 Ramazon (yengil dastur)</h4>
-              <p>Oilaviy mehr, shukronalik, saxovat va onani charchatmaydigan yengil kunlik mashg‘ulotlar.</p>
-            </article>
-            <article class="month-card" data-month-season="qish">
-              <span class="month-card__num">Dekabr · Qish</span>
-              <h4>❄️ Muz</h4>
-              <p>Muzlatish va eritish tajribalari, qor parchalari, issiq-sovuq sezgilari va yil yakuni.</p>
-            </article>
-
-            <!-- Bahor -->
-            <article class="month-card" data-month-season="bahor" hidden>
-              <span class="month-card__num">Mart · Bahor</span>
-              <h4>💧 Suv</h4>
-              <p>Cho‘kadi–suzadi tajribalari, suv quyish ko‘nikmasi, yomg‘ir va tabiatni asrash.</p>
-            </article>
-            <article class="month-card" data-month-season="bahor" hidden>
-              <span class="month-card__num">Aprel · Bahor</span>
-              <h4>🌱 Urug‘</h4>
-              <p>Uyda urug‘ ekib kuzatish, sabr qilish, o‘simlik qismlari va bahor sayrlari.</p>
-            </article>
-            <article class="month-card" data-month-season="bahor" hidden>
-              <span class="month-card__num">May · Bahor</span>
-              <h4>🐝 Asalari</h4>
-              <p>Changlatish, oltiburchak geometriya, barmoq san’ati, asal va hamjihatlik sabog‘i.</p>
-            </article>
-
-            <!-- Yoz -->
-            <article class="month-card" data-month-season="yoz" hidden>
-              <span class="month-card__num">Iyun · Yoz</span>
-              <h4>🐦 Qushlar</h4>
-              <p>Qush ovozlari, uya yasash, patlar bilan tajriba va jonivorlarga rahm-shafqat.</p>
-            </article>
-            <article class="month-card" data-month-season="yoz" hidden>
-              <span class="month-card__num">Iyul · Yoz</span>
-              <h4>☀️ Quyosh</h4>
-              <p>Soya o‘lchash, issiqlik va yorug‘lik, ranglar spektri hamda yozgi harakatli o‘yinlar.</p>
-            </article>
-            <article class="month-card" data-month-season="yoz" hidden>
-              <span class="month-card__num">Avgust · Yoz</span>
-              <h4>🌉 Ko‘priklar</h4>
-              <p>Qog‘oz va kubiklardan muhandislik, muvozanat, muammo yechish va kichik ixtirolar.</p>
-            </article>
-
-            <!-- Kuz -->
-            <article class="month-card" data-month-season="kuz" hidden>
-              <span class="month-card__num">Sentabr · Kuz</span>
-              <h4>🥖 Non</h4>
-              <p>Bug‘doydan nongacha yo‘l, xamir qorish (eng zo‘r sensorika!), mehnatga hurmat.</p>
-            </article>
-            <article class="month-card" data-month-season="kuz" hidden>
-              <span class="month-card__num">Oktabr · Kuz</span>
-              <h4>🌳 Daraxt</h4>
-              <p>Kuzgi barglar gerbariysi, ildiz–tana–shox, daraxt qobig‘i va kuzgi ijod.</p>
-            </article>
-            <article class="month-card" data-month-season="kuz" hidden>
-              <span class="month-card__num">Noyabr · Kuz</span>
-              <h4>🏡 Uy</h4>
-              <p>O‘z burchagini tartibga keltirish, oila a’zolari, mehmondo‘stlik va mustaqillik.</p>
-            </article>
-          </div>
-
-          <!-- 8 Developmental Domains + Poster Zoom Trigger -->
-          <div class="domains-box">
-            <div class="domains-box__head">
-              <strong>Yil davomida rivojlanadigan 8 ta asosiy yo‘nalish:</strong>
               <button
                 type="button"
-                class="poster-trigger"
-                id="openPosterBtn"
+                class="bento-thumb"
+                data-lightbox-src="assets/photos/activity-table.jpg"
+                data-lightbox-caption="Haftalik tayyor tarqatmalar va bolalar kitoblari"
+                aria-label="Haftalik materiallar rasmini kattalashtirish"
               >
-                <span aria-hidden="true">🗺️</span>
-                <span>Rasmiy 2027 afishani kattalashtirish</span>
+                <img src="assets/photos/activity-table.jpg" alt="Stol atrofida mashg‘ulot bajarayotgan bolajon" loading="lazy" />
               </button>
-            </div>
-            <div class="domains-pills">
-              <span>📚 Kitobxonlik va til</span>
-              <span>🔢 Matematika va mantiq</span>
-              <span>🔬 Ilm-fan va tajriba</span>
-              <span>🎨 Ijodkorlik va san’at</span>
-              <span>💛 Hissiy va ijtimoiy ko‘nikma</span>
-              <span>🌱 Axloqiy qadriyatlar</span>
-              <span>🧺 Amaliy hayot va mustaqillik</span>
-              <span>🏃 Jismoniy faollik</span>
-            </div>
+            </article>
+
+            <!-- Tile 2 (5 cols): Multilevel 1.5–6 -->
+            <article class="bento-card bento-card--five">
+              <div class="bento-stages" aria-label="Uchta yosh bosqichi">
+                <span>1,5–2,5 yosh</span>
+                <span>2,5–4 yosh</span>
+                <span>4–6 yosh</span>
+              </div>
+              <h3>Har xil yoshdagi bolalar — bir stolda</h3>
+              <p>
+                Har bir o‘yin 3 yosh darajasiga moslab beriladi. Bitta a’zolik uydagi barcha 1,5–6 yoshli farzandlaringizga
+                yetadi.
+              </p>
+            </article>
+
+            <!-- Tile 3 (4 cols): 5 Senses Bespoke SVGs -->
+            <article class="bento-card bento-card--four">
+              <div class="senses-row" aria-label="5 ta sezgi: ko‘rish, ushlash, eshitish, hid bilish, ta’m bilish">
+                <span class="s-dot s-dot--sight" title="Ko‘rish">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M2.5 12s3.6-6.5 9.5-6.5S21.5 12 21.5 12s-3.6 6.5-9.5 6.5S2.5 12 2.5 12Z" fill="currentColor" fill-opacity="0.12" />
+                    <circle cx="12" cy="12" r="3" />
+                  </svg>
+                </span>
+                <span class="s-dot s-dot--touch" title="Ushlash">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 11V6.5a1.5 1.5 0 0 0-3 0V11m0-1.5V5a1.5 1.5 0 0 0-3 0v6m0-.5V6a1.5 1.5 0 0 0-3 0v7.5L7.4 12a1.5 1.5 0 0 0-2.1 2.1l3.6 4.7A5 5 0 0 0 12.9 21H14a5 5 0 0 0 5-5v-5a1.5 1.5 0 0 0-3 0" fill="currentColor" fill-opacity="0.12" />
+                  </svg>
+                </span>
+                <span class="s-dot s-dot--hear" title="Eshitish">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M6.5 10.2a5.5 5.5 0 0 1 11 0c0 3.3-2.2 4.5-3.2 6.3-.6 1-1.3 2.5-2.8 2.5a2.3 2.3 0 0 1-2.3-2.3" />
+                    <path d="M10 10.2a2.2 2.2 0 0 1 4.4 0c0 1.4-1.1 2-1.7 2.9" />
+                  </svg>
+                </span>
+                <span class="s-dot s-dot--smell" title="Hid bilish">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 20c4.5 0 7-3.2 7-8.2C14 11.8 10.5 14 10.5 19M12 20c-4 0-6.5-2.8-6.5-7.2 4.2 0 6.5 2 6.5 7.2Z" fill="currentColor" fill-opacity="0.12" />
+                    <path d="M9 8.5c0-1.3 1.2-2 1.2-3.3M14 9c0-1.4 1.2-2.1 1.2-3.5" />
+                  </svg>
+                </span>
+                <span class="s-dot s-dot--taste" title="Ta’m bilish">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 3.5c2.7 3.8 5.5 6.8 5.5 10.3a5.5 5.5 0 0 1-11 0C6.5 10.3 9.3 7.3 12 3.5Z" fill="currentColor" fill-opacity="0.14" />
+                    <path d="M9.8 14.2a2.4 2.4 0 0 0 2.4 2.3" />
+                  </svg>
+                </span>
+              </div>
+              <h3>5 sezgi — ekransiz o‘rganish</h3>
+              <p>
+                Ko‘rish, ushlash, eshitish, hid va ta’m bilish jonli ishlaganda telefonga qiziqish o‘z-o‘zidan kamayadi.
+              </p>
+            </article>
+
+            <!-- Tile 4 (4 cols): Family & Mother Support -->
+            <article class="bento-card bento-card--four">
+              <div class="bento-tags">
+                <span>Dadam bilan</span>
+                <span>Xotiralar kitobi</span>
+                <span>Podkastlar</span>
+              </div>
+              <h3>Oilaviy an’analar va ona dami</h3>
+              <p>
+                Kechki 10 daqiqa «Dadam bilan» mutolaa, yil oxirida «Oilaviy xotiralar kitobi» hamda onalar uchun podkast
+                va audiokitoblar.
+              </p>
+            </article>
+
+            <!-- Tile 5 (4 cols, selective dark accent): @KashfiyotchimBot & Rewards -->
+            <article class="bento-card bento-card--four bento-card--dark">
+              <div class="bento-dark-top">
+                <span class="bento-dark-badge">Nolga tushmaydi</span>
+                <div class="mini-dots" aria-hidden="true">
+                  <span class="is-on"></span><span class="is-on"></span><span class="is-on"></span><span class="is-on"></span><span class="is-on"></span><span></span><span></span>
+                </div>
+              </div>
+              <h3>@KashfiyotchimBot va 5 onalik Guruh</h3>
+              <p>
+                Kunlik 3 qisqa hikoya, bosimsiz «Mening yo‘lim», reytingsiz 5 onalik Guruh, jonli sertifikatlar, Yillik
+                maxsus sertifikat va real bonus sovg‘alar.
+              </p>
+            </article>
           </div>
         </div>
       </section>
 
-      <!-- ======================== 07 · 3D OPEN-BOOK MEMORY ALBUM + DADAM BILAN + ONALAR ======================== -->
-      <section class="section section--sand" id="oila">
+      <!-- ======================== 03 · 2027 12-MONTH ROADMAP + UNIT STUDY STRIP ======================== -->
+      <section class="section" id="dastur">
         <div class="container">
-          <div class="section-head">
-            <p class="eyebrow">FAQAT MASHG‘ULOT EMAS · OILAVIY AN’ANA</p>
-            <h2>Bola o‘sadi, ona dam oladi, oila yaqinlashadi</h2>
-          </div>
-
-          <div class="family-grid">
-            <!-- 3D Open-Book Interactive Memory Album -->
-            <div class="book-showcase">
-              <div class="book-showcase__head">
-                <div>
-                  <span class="eyebrow">YIL OXIRIDA QO‘LDA QOLADIGAN MEROS</span>
-                  <h3>«Oilaviy xotiralar kitobi»</h3>
-                </div>
-                <div class="book-flip-tabs" role="tablist" aria-label="Kitob sahifalari">
-                  <button type="button" class="book-tab is-active" data-book-spread="1" role="tab" aria-selected="true">
-                    1-sahifa
-                  </button>
-                  <button type="button" class="book-tab" data-book-spread="2" role="tab" aria-selected="false">
-                    2-sahifa
-                  </button>
-                </div>
-              </div>
-
-              <div class="memory-book" id="memoryBook">
-                <div class="memory-book__cover">
-                  <div class="memory-book__spread" id="bookSpread1">
-                    <div class="book-page book-page--left">
-                      <span class="book-page__meta">Bahor 2027 · 4-oy</span>
-                      <button
-                        type="button"
-                        class="polaroid polaroid--tilt-l"
-                        data-lightbox-src="assets/photos/activity-table.jpg"
-                        data-lightbox-caption="«Oilaviy xotiralar kitobi» — haftalik mashg‘ulotlarimiz"
-                      >
-                        <span class="washi washi--gold" aria-hidden="true"></span>
-                        <img src="assets/photos/activity-table.jpg" alt="Stol atrofida kitob va materiallar bilan mashg‘ulot" loading="lazy" />
-                        <span class="polaroid__cap">«Bugun o‘zi kitob tanladi»</span>
-                      </button>
-                      <p class="book-note">
-                        Yil davomida qilgan kashfiyotlaringiz, kulgili iboralar va ilk yutuqlar bitta iliq kitobda jamlanadi.
-                      </p>
-                    </div>
-                    <div class="book-page book-page--right">
-                      <span class="book-page__meta">Kuz 2027 · Ijod</span>
-                      <button
-                        type="button"
-                        class="polaroid polaroid--tilt-r"
-                        data-lightbox-src="assets/photos/clay-hedgehog.jpg"
-                        data-lightbox-caption="Plastilin va cho‘pchalar bilan yasalgan birinchi tipratikan"
-                      >
-                        <span class="washi washi--peach" aria-hidden="true"></span>
-                        <img src="assets/photos/clay-hedgehog.jpg" alt="Plastilindan tipratikan yasayotgan bola" loading="lazy" />
-                        <span class="polaroid__cap">«Oyi, qarang, o‘zim yasadim!»</span>
-                      </button>
-                      <p class="book-note">
-                        Yillar o‘tib farzandingiz bilan tabassum bilan varaqlaydigan eng qadrli oilaviy meros.
-                      </p>
-                    </div>
-                  </div>
-
-                  <div class="memory-book__spread" id="bookSpread2" hidden>
-                    <div class="book-page book-page--left">
-                      <span class="book-page__meta">Amaliy hayot · Oshxona</span>
-                      <button
-                        type="button"
-                        class="polaroid polaroid--tilt-l"
-                        data-lightbox-src="assets/photos/still-cooking.jpg"
-                        data-lightbox-caption="Opa-uka oshxonada onasiga yordam bermoqda"
-                      >
-                        <span class="washi washi--sage" aria-hidden="true"></span>
-                        <img src="assets/photos/still-cooking.jpg" alt="Opa va uka oshxonada birga yordam bermoqda" loading="lazy" />
-                        <span class="polaroid__cap">«Opa-uka oyisiga yordamchi»</span>
-                      </button>
-                      <p class="book-note">
-                        Oddiy oshxona yumushlari — mustaqillik, hamjihatlik va eng shirin xotiralar maktabi.
-                      </p>
-                    </div>
-                    <div class="book-page book-page--right">
-                      <span class="book-page__meta">Oila quvonchi</span>
-                      <button
-                        type="button"
-                        class="polaroid polaroid--tilt-r"
-                        data-lightbox-src="assets/photos/still-room.jpg"
-                        data-lightbox-caption="Aka-uka o‘z qo‘llari bilan xonani bezatdi"
-                      >
-                        <span class="washi washi--gold" aria-hidden="true"></span>
-                        <img
-                          class="img-crop-bars"
-                          src="assets/photos/still-room.jpg"
-                          alt="Ikki aka-uka bezatilgan xonada"
-                          loading="lazy"
-                        />
-                        <span class="polaroid__cap">«Xonani birga bezatdik!»</span>
-                      </button>
-                      <p class="book-note">
-                        Har oyning oxirida atigi 5 daqiqa — 2 ta rasm va 1 ta xotira satri bilan kitob to‘lib boradi.
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </div>
+          <div class="section-head section-head--row">
+            <div>
+              <p class="eyebrow">2027-yil dasturi</p>
+              <h2>4 fasl, 12 ta hayotiy mavzu</h2>
+              <p class="section-sub">
+                Har oy tabiat ritmiga mos tuzilgan — Fevralda oilalar uchun maxsus <strong>Ramazon (yengil dastur)</strong>.
+              </p>
             </div>
-
-            <!-- Right Column: Dadam bilan + Onalar podkastlari -->
-            <div class="family-stack">
-              <article class="tradition-card tradition-card--gold">
-                <span class="tradition-card__tag">👨‍👧‍👦 Ota va bola yaqinligi</span>
-                <h3>«Dadam bilan» kitobxonlik chellenji</h3>
-                <p>
-                  Har oylik mavzuga mos kitoblarni dadalar kechki 10 daqiqa farzandlari bilan birga o‘qiydi.
-                </p>
-                <ul class="tradition-list">
-                  <li><span>✦</span><span>Bolada kitobga mehr va otasi bilan iliq an’ana shakllanadi</span></li>
-                  <li><span>✦</span><span>Onajon esa shu 10–15 daqiqada bemalol issiq choyini ichib nafas rostlaydi</span></li>
-                </ul>
-              </article>
-
-              <article class="tradition-card">
-                <span class="tradition-card__tag">🎧 Ona uchun ham qo‘llab-quvvatlash</span>
-                <h3>Onalar podkastlari va audiokitoblar</h3>
-                <p>
-                  Ovqat pishirayotganda yoki sayrda quloqchin taqib tinglaydigan qisqa pedagogik podkastlar, foydali
-                  audiokitoblar va o‘zingizga vaqt ajratish chellenjlari.
-                </p>
-                <div class="tradition-mini-photos">
-                  <button
-                    type="button"
-                    data-lightbox-src="assets/photos/mother-notes.jpg"
-                    data-lightbox-caption="Klub a’zosi onaning kitobdan yozib olgan konspekti"
-                  >
-                    <img src="assets/photos/mother-notes.jpg" alt="Onaning kitob konspekti" loading="lazy" />
-                  </button>
-                  <button
-                    type="button"
-                    data-lightbox-src="assets/photos/parenting-books.jpg"
-                    data-lightbox-caption="Klubda o‘qiladigan foydali tarbiya kitoblari"
-                  >
-                    <img src="assets/photos/parenting-books.jpg" alt="Tarbiya kitoblari javoni" loading="lazy" />
-                  </button>
-                  <span>«Klubda bola bilan birga men ham o‘sdim — bir oyda 2 ta kitob tugatdim!»</span>
-                </div>
-              </article>
+            <div class="section-head__actions">
+              <button type="button" class="btn btn--ghost btn--sm" id="openPosterBtn">
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="16" height="16" aria-hidden="true">
+                  <path d="M12.5 3.5H16.5V7.5M7.5 16.5H3.5V12.5M16.5 3.5L11.5 8.5M3.5 16.5L8.5 11.5" />
+                </svg>
+                <span>Rasmiy afisha</span>
+              </button>
+              <a class="btn btn--ghost btn--sm" href="2027/">18 slaydni ko‘rish ↗</a>
             </div>
           </div>
-        </div>
-      </section>
 
-      <!-- ======================== 08 · COSMIC SHOWCASE: @KASHFIYOTCHIMBOT + LIVE CERTIFICATE STUDIO ======================== -->
-      <section class="section section--cosmic" id="ilova">
-        <div class="cosmic-stars" aria-hidden="true"></div>
-        <div class="container">
-          <!-- Part A: Realistic iPhone 15 Pro + 3 App Pillars -->
-          <div class="section-head section-head--light">
-            <p class="eyebrow eyebrow--gold">@KASHFIYOTCHIMBOT MINI ILOVASI</p>
-            <h2>Tashlamay davom etishga yordam beradigan qulay bot</h2>
-            <p class="section-sub">
-              Telegram ichida ishlaydi — alohida ilova o‘rnatish shart emas. Bosimsiz, taqqoslashsiz va onaning ritmiga mos.
+          <!-- All 12 Months Visible at Once in 4 Season Columns -->
+          <div class="seasons-grid">
+            <article class="season-col">
+              <header class="season-col__head">
+                <strong>Qish</strong>
+                <span>Osmon va tabiat</span>
+              </header>
+              <ol class="month-list">
+                <li><span class="m-idx">Yan</span><div><strong>Oy</strong><small>Oy fazalari, chiroq va soya</small></div></li>
+                <li class="is-highlight"><span class="m-idx">Fev</span><div><strong>Ramazon <em>yengil</em></strong><small>Mehr, shukronalik va saxovat</small></div></li>
+                <li><span class="m-idx">Dek</span><div><strong>Muz</strong><small>Eritish tajribalari va yil yakuni</small></div></li>
+              </ol>
+            </article>
+
+            <article class="season-col">
+              <header class="season-col__head">
+                <strong>Bahor</strong>
+                <span>Hayot uyg‘onishi</span>
+              </header>
+              <ol class="month-list">
+                <li><span class="m-idx">Mar</span><div><strong>Suv</strong><small>Cho‘kadi–suzadi, suv quyish</small></div></li>
+                <li><span class="m-idx">Apr</span><div><strong>Urug‘</strong><small>Uyda ekib kuzatish va sabr</small></div></li>
+                <li class="is-highlight"><span class="m-idx">May</span><div><strong>Asalari</strong><small>Changlatish, 6 burchak, asal</small></div></li>
+              </ol>
+            </article>
+
+            <article class="season-col">
+              <header class="season-col__head">
+                <strong>Yoz</strong>
+                <span>Harakat va ixtiro</span>
+              </header>
+              <ol class="month-list">
+                <li><span class="m-idx">Iyn</span><div><strong>Qushlar</strong><small>Ovozlar, uya yasash, rahm</small></div></li>
+                <li><span class="m-idx">Iyl</span><div><strong>Quyosh</strong><small>Soya o‘lchash, ranglar spektri</small></div></li>
+                <li><span class="m-idx">Avg</span><div><strong>Ko‘priklar</strong><small>Muvozanat va ilk muhandislik</small></div></li>
+              </ol>
+            </article>
+
+            <article class="season-col">
+              <header class="season-col__head">
+                <strong>Kuz</strong>
+                <span>Tabiat va hayot</span>
+              </header>
+              <ol class="month-list">
+                <li><span class="m-idx">Sen</span><div><strong>Non</strong><small>Xamir qorish, mehnatga hurmat</small></div></li>
+                <li><span class="m-idx">Okt</span><div><strong>Daraxt</strong><small>Kuzgi barglar gerbariysi</small></div></li>
+                <li><span class="m-idx">Noy</span><div><strong>Uy</strong><small>O‘z burchagi va mustaqillik</small></div></li>
+              </ol>
+            </article>
+          </div>
+
+          <!-- Compact Interactive Unit Study Strip (May · Asalari) -->
+          <div class="unit-strip" aria-live="polite">
+            <div class="unit-strip__top">
+              <strong>Unit Study qanday ishlaydi?</strong>
+              <span>May — «Asalari» misolida 1 mavzu = 6 ko‘nikma:</span>
+            </div>
+            <div class="unit-pills" role="tablist" aria-label="Asalari mavzusi yo‘nalishlari">
+              <button type="button" class="unit-pill is-active" role="tab" aria-selected="true" data-unit-lens="science">01 · Ilm-fan</button>
+              <button type="button" class="unit-pill" role="tab" aria-selected="false" data-unit-lens="math">02 · Matematika</button>
+              <button type="button" class="unit-pill" role="tab" aria-selected="false" data-unit-lens="lang">03 · Til va kitob</button>
+              <button type="button" class="unit-pill" role="tab" aria-selected="false" data-unit-lens="art">04 · Ijod</button>
+              <button type="button" class="unit-pill" role="tab" aria-selected="false" data-unit-lens="life">05 · Amaliy hayot</button>
+              <button type="button" class="unit-pill" role="tab" aria-selected="false" data-unit-lens="values">06 · Qadriyat</button>
+            </div>
+            <p class="unit-strip__readout" id="unitReadout">
+              <strong>Changlatish tajribasi:</strong> sariq kukun va paxta tayoqcha bilan guldan gulga chang ko‘chirish orqali tabiat qonunini qo‘l bilan tushunadi.
             </p>
           </div>
-
-          <div class="app-showcase">
-            <div class="app-features" role="tablist" aria-label="Ilova imkoniyatlari">
-              <button type="button" class="app-feat is-active" role="tab" aria-selected="true" data-phone-tab="path">
-                <span class="app-feat__num">1</span>
-                <div>
-                  <h3>«Mening yo‘lim» va kunlik 3 hikoya</h3>
-                  <p>
-                    Har bir kichik qadamingiz saqlanadi — dam olsangiz ham <strong>hech qachon nolga tushmaydi</strong>.
-                    Har kuni 1 daqiqada ko‘riladigan 3 ta tayyor hikoya.
-                  </p>
-                </div>
-              </button>
-
-              <button type="button" class="app-feat" role="tab" aria-selected="false" data-phone-tab="cert">
-                <span class="app-feat__num">2</span>
-                <div>
-                  <h3>10 qadamli Sertifikat yo‘li va bonuslar</h3>
-                  <p>
-                    Yumshoq qadamlar bilan sertifikatlarga yetasiz, yig‘ilgan bonuslaringizni esa bolalar kitoblari va
-                    haqiqiy sovg‘alarga (masalan, o‘yin uychasiga!) almashtirasiz.
-                  </p>
-                </div>
-              </button>
-
-              <button type="button" class="app-feat" role="tab" aria-selected="false" data-phone-tab="group">
-                <span class="app-feat__num">3</span>
-                <div>
-                  <h3>5 onalik iliq «Guruh»</h3>
-                  <p>
-                    Shovqinli katta chatlar yo‘q. Siz o‘zingizga yaqin 4 nafar ona bilan 5 kishilik kichik Guruhda
-                    bo‘lasiz — reyting va taqqoslashsiz, faqat samimiy dalda.
-                  </p>
-                </div>
-              </button>
-            </div>
-
-            <!-- Realistic iPhone 15 Pro (268×575) -->
-            <div class="phone-wrap">
-              <div class="iphone15" aria-label="Kashfiyotchim Telegram Mini Ilovasi ko‘rinishi">
-                <div class="iphone15__screen">
-                  <div class="iphone15__status">
-                    <span>09:41</span>
-                    <div class="iphone15__island" aria-hidden="true"></div>
-                    <div class="iphone15__signals" aria-hidden="true">
-                      <span></span><span></span><span></span>
-                    </div>
-                  </div>
-
-                  <div class="iphone15__app-head">
-                    <img src="assets/icons/logo.svg" alt="" width="20" height="20" />
-                    <strong>@KashfiyotchimBot</strong>
-                    <span class="iphone15__pill">2027</span>
-                  </div>
-
-                  <!-- Screen 1: Mening yo'lim -->
-                  <div class="phone-panel is-active" data-phone-panel="path">
-                    <div class="mini-metric-card">
-                      <div>
-                        <small>Mening yo‘lim</small>
-                        <strong>42 faol kun</strong>
-                      </div>
-                      <span class="mini-badge-sage">Nolga tushmaydi</span>
-                    </div>
-
-                    <div class="mini-thought">
-                      <small>Farzandim uchun · Bugungi fikr</small>
-                      <p>«Bugun 15 daqiqa telefonni chetga qo‘yib, faqat ko‘ziga qarab o‘ynayman.»</p>
-                    </div>
-
-                    <div class="mini-stories">
-                      <div class="mini-stories__head">
-                        <strong>Bugungi hikoyalar</strong>
-                        <span>3 ta · 1 daq</span>
-                      </div>
-                      <div class="mini-story-row">
-                        <span class="mini-story-dot">1</span>
-                        <div>
-                          <strong>Bugungi o‘yin g‘oyasi</strong>
-                          <span>Asalari changlatish tajribasi</span>
-                        </div>
-                      </div>
-                      <div class="mini-story-row">
-                        <span class="mini-story-dot">2</span>
-                        <div>
-                          <strong>1 daqiqalik maslahat</strong>
-                          <span>Tantrumda qanday tinchlantirish?</span>
-                        </div>
-                      </div>
-                      <div class="mini-story-row">
-                        <span class="mini-story-dot">3</span>
-                        <div>
-                          <strong>Ona uchun iliq so‘z</strong>
-                          <span>Mukammal emas, mehrli bo‘ling</span>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-
-                  <!-- Screen 2: Sertifikat -->
-                  <div class="phone-panel" data-phone-panel="cert">
-                    <div class="mini-metric-card">
-                      <div>
-                        <small>Sertifikat yo‘li</small>
-                        <strong>7 / 10 qadam</strong>
-                      </div>
-                      <span class="mini-badge-gold">340 bonus</span>
-                    </div>
-
-                    <div class="mini-duo-steps" aria-hidden="true">
-                      <span class="is-done"></span><span class="is-done"></span><span class="is-done"></span>
-                      <span class="is-done"></span><span class="is-done"></span><span class="is-done"></span>
-                      <span class="is-done"></span><span class="is-now"></span><span></span><span></span>
-                    </div>
-
-                    <div class="mini-path-list">
-                      <div class="mini-path-node is-done">
-                        <span>✓</span>
-                        <div><strong>1-oy · Oy mavzusi</strong><small>Yakunlandi · +50 bonus</small></div>
-                      </div>
-                      <div class="mini-path-node is-current">
-                        <span>★</span>
-                        <div><strong>May · Asalari oyi</strong><small>Jarayonda · Sertifikat yaqin</small></div>
-                      </div>
-                      <div class="mini-path-node">
-                        <span>🏆</span>
-                        <div><strong>Yillik maxsus sertifikat</strong><small>Dekabr 2027 · Go‘zalxon imzosi</small></div>
-                      </div>
-                    </div>
-                  </div>
-
-                  <!-- Screen 3: Guruh -->
-                  <div class="phone-panel" data-phone-panel="group">
-                    <div class="mini-metric-card">
-                      <div>
-                        <small>Mening Guruhim</small>
-                        <strong>5 nafar ona</strong>
-                      </div>
-                      <span class="mini-badge-sage">Reytingsiz</span>
-                    </div>
-
-                    <div class="mini-group-circle">
-                      <div class="mini-member is-me"><span>Siz</span><small>Bugun ✓</small></div>
-                      <div class="mini-member"><span>M</span><small>Madina</small></div>
-                      <div class="mini-member"><span>Z</span><small>Zilola</small></div>
-                      <div class="mini-member"><span>H</span><small>Honisa</small></div>
-                      <div class="mini-member"><span>N</span><small>Nilufar</small></div>
-                    </div>
-
-                    <div class="mini-thought">
-                      <small>Guruhdagi iliq muhit</small>
-                      <p>«Barakalla! Bugun 10 daqiqa bo‘lsa ham birga o‘ynaganingiz — katta yutuq 💛»</p>
-                    </div>
-                  </div>
-
-                  <!-- Phone Bottom Dock -->
-                  <div class="iphone15__dock" role="tablist" aria-label="Telefon ekranlari">
-                    <button type="button" class="dock-btn is-active" data-phone-tab="path">Yo‘lim</button>
-                    <button type="button" class="dock-btn" data-phone-tab="cert">Sertifikat</button>
-                    <button type="button" class="dock-btn" data-phone-tab="group">Guruh</button>
-                  </div>
-                  <div class="iphone15__home" aria-hidden="true"></div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <hr class="cosmic-divider" />
-
-          <!-- Part B: Live 5-Template Certificate Studio (Endowment Effect) -->
-          <div class="cert-studio" id="sertifikat">
-            <div class="cert-studio__controls">
-              <p class="eyebrow eyebrow--gold">JONLI SERTIFIKAT STUDIYASI · 5 TA SHABLON</p>
-              <h3>Farzandingiz ismini yozing — sertifikatini hozir ko‘ring</h3>
-              <p class="cert-studio__sub">
-                Har bir muhim bosqichda 5 ta nafis dizaynda sertifikat olasiz. Yil yakunida esa faol ishtirokchilarni
-                <strong>«Yillik maxsus sertifikat»</strong> kutadi.
-              </p>
-
-              <label class="cert-input-wrap" for="certNameInput">
-                <span>Farzandingiz (yoki o‘zingizning) ismingiz</span>
-                <input
-                  type="text"
-                  id="certNameInput"
-                  maxlength="28"
-                  placeholder="Masalan: Madina va Mustafo"
-                  autocomplete="off"
-                />
-              </label>
-
-              <div class="cert-skins" role="tablist" aria-label="Sertifikat dizaynini tanlang">
-                <button type="button" class="skin-pill is-active" data-skin="annual" role="tab" aria-selected="true">
-                  ✦ Yillik
-                </button>
-                <button type="button" class="skin-pill" data-skin="classic" role="tab" aria-selected="false">
-                  Klassik
-                </button>
-                <button type="button" class="skin-pill" data-skin="dawn" role="tab" aria-selected="false">
-                  Tong
-                </button>
-                <button type="button" class="skin-pill" data-skin="cosmos" role="tab" aria-selected="false">
-                  Kosmos
-                </button>
-                <button type="button" class="skin-pill" data-skin="sun" role="tab" aria-selected="false">
-                  Quyosh
-                </button>
-              </div>
-            </div>
-
-            <div class="cert-studio__stage">
-              <div class="kk-cert kk-cert--annual" id="liveCert" aria-live="polite">
-                <div class="kk-cert__frame">
-                  <div class="kk-cert__top">
-                    <div class="kk-cert__brand">
-                      <img src="assets/icons/logo.svg" alt="" width="24" height="24" />
-                      <span>KASHFIYOTCHIM KLUBI</span>
-                    </div>
-                    <span class="kk-cert__tag" id="certBadge">YILLIK MAXSUS SERTIFIKAT</span>
-                  </div>
-
-                  <div class="kk-cert__body">
-                    <p class="kk-cert__pre">Ushbu sertifikat hurmat bilan topshiriladi</p>
-                    <h4 class="kk-cert__name" id="certHolderName">Madina va Mustafo</h4>
-                    <p class="kk-cert__reason" id="certReason">
-                      «Kashfiyotchim 2027» 12 oylik Unit Study dasturida oz-oz, muntazamlik va mehr bilan ishtirok etgani uchun
-                    </p>
-                  </div>
-
-                  <div class="kk-cert__dots" aria-hidden="true">
-                    <span></span><span></span><span></span><span></span><span></span><span></span>
-                    <span></span><span></span><span></span><span></span><span></span><span></span>
-                  </div>
-
-                  <div class="kk-cert__foot">
-                    <div>
-                      <small>Klub asoschisi</small>
-                      <strong>Go‘zalxon Xamidova</strong>
-                    </div>
-                    <div class="kk-cert__seal" aria-hidden="true">★</div>
-                    <div class="kk-cert__date">
-                      <small>Sana</small>
-                      <strong id="certDate">Dekabr, 2027</strong>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
         </div>
       </section>
 
-      <!-- ======================== 09 · REAL VIDEO PROOF + 18 SCANNABLE VOICES + PHOTO MOSAIC ======================== -->
+      <!-- ======================== 04 · REAL PROOF: 3 VIDEOS + 3 TOP VOICES (+14 EXPAND) ======================== -->
       <section class="section section--sand" id="natijalar">
         <div class="container">
           <div class="section-head">
-            <p class="eyebrow">REAL NATIJALAR · A’ZOLAR RUXSATI BILAN</p>
+            <p class="eyebrow">Real natijalar · A’zolar ruxsati bilan</p>
             <h2>«Klubga to‘langan pul o‘zini 100 barobar oqladi»</h2>
             <p class="section-sub">
-              Stock rasmlar yo‘q — barchasi «Kashfiyotchim Natijalari» guruhidagi haqiqiy videolar, onalar fikrlari va uylardan olingan lavhalar.
+              Stock tasvirlar yo‘q — 1,5–6 yoshli bolalar onalari guruhda bo‘lishgan haqiqiy videolar va fikrlar.
             </p>
           </div>
 
-          <!-- 3 Real Video Proof Cards -->
           <div class="video-grid" id="videoGrid"></div>
 
-          <!-- Filterable 18 Mother Testimonials -->
           <div class="reviews-block" id="fikrlar">
             <div class="reviews-head">
-              <h3>Onalar o‘z so‘zlari bilan (18 ta haqiqiy fikr)</h3>
+              <h3>Onalar o‘z so‘zlari bilan</h3>
               <div class="filter-tabs" id="testimonialFilters" role="tablist" aria-label="Fikrlarni saralash"></div>
             </div>
-            <div class="reviews-grid" id="testimonialsGrid" aria-live="polite"></div>
+            <div class="reviews-grid" id="testimonialsGrid" data-expanded="false" aria-live="polite"></div>
             <div class="reviews-more-wrap" id="reviewsMoreWrap">
-              <button type="button" class="btn btn--ghost" id="showMoreReviews">
-                Yana 12 ta onaning fikrini ko‘rish
+              <button type="button" class="btn btn--ghost btn--sm" id="showMoreReviews">
+                Yana 14 ta onaning fikrini ko‘rish
               </button>
             </div>
           </div>
-
-          <!-- 9-Photo Real Club Mosaic -->
-          <div class="mosaic-block">
-            <div class="mosaic-head">
-              <div>
-                <p class="eyebrow">KLUBDAN JONLI LAVHALAR</p>
-                <h3>Har bir uyda — o‘z kashfiyoti va sovg‘alari</h3>
-              </div>
-              <span class="mosaic-hint">Kattalashtirish uchun rasmni bosing</span>
-            </div>
-            <div class="photo-mosaic" id="photoMosaic"></div>
-          </div>
         </div>
       </section>
 
-      <!-- ======================== 10 · FOUNDER AUTHORITY (GO‘ZALXON XAMIDOVA) ======================== -->
-      <section class="section" id="asoschi">
+      <!-- ======================== 05 · ONE-VIEWPORT DYNAMIC 2-DAY DISCOUNT PRICING ======================== -->
+      <section class="section" id="narxlar">
         <div class="container">
-          <article class="founder-card">
-            <div class="founder-card__visual">
-              <div class="founder-emblem">
-                <img src="assets/photos/club-emblem.jpg" alt="Kashfiyotchim klubi ramzi — Go‘zalxon Xamidova" loading="lazy" />
-              </div>
-              <blockquote class="founder-motto">
-                <span>Pedagogik shior</span>
-                «Oz-oz, muntazamlik va mehr bilan»
-              </blockquote>
-            </div>
+          <div class="section-head section-head--pricing">
+            <p class="eyebrow open-only">Qabul: 12-dekabr — 10-yanvar</p>
+            <p class="eyebrow closed-only">Keyingi qabulga oldindan yozilish</p>
 
-            <div class="founder-card__body">
-              <p class="eyebrow">KLUB ASOSCHISI</p>
-              <h2>Go‘zalxon Xamidova <span class="founder-handle">(GuzalMoon)</span></h2>
-              <p class="founder-role">Montessori pedagogi, kitob muallifi va ikki farzandning onasi</p>
-
-              <p class="founder-story">
-                <strong>Polsha va Estoniyada bolalar bilan bevosita ishlagan real amaliy tajribam</strong> menga bitta oddiy
-                haqiqatni ko‘rsatdi: bola rivoji qimmat o‘yinchoqqa emas, onaning xotirjam e’tiboriga bog‘liq.
-                «Kashfiyotchim»ni ham o‘zim kabi band, lekin farzandiga mehrli muhit yaratishni istagan onalar uchun tuzdim —
-                murakkab nazariyalarsiz, uyda har kuni qo‘llash oson bo‘lsin deb.
-              </p>
-
-              <ul class="founder-creds">
-                <li>Polsha va Estoniyada bolalar bilan real amaliy tajriba</li>
-                <li>Estoniyadagi Tallinn universiteti magistri</li>
-                <li>Xalqaro AMI Montessori sertifikatiga ega pedagog</li>
-                <li>«Kichik kashfiyotchi» kitobi muallifi (Asaxiy Books)</li>
-                <li>«Kashfiyotchim» klubi asoschisi · Ikki farzandning onasi</li>
-                <li>«Zehn poydevori» va «Nutqi Ravonim» ta’lim dasturlari muallifi</li>
-              </ul>
-
-              <div class="founder-actions">
-                <a class="btn btn--ghost btn--sm" href="https://t.me/GuzalMoonblog" target="_blank" rel="noopener noreferrer">
-                  @GuzalMoonblog kanalini ochish ↗
-                </a>
-                <a class="btn btn--ghost btn--sm" href="2027/">
-                  2027-yil taqdimotini ko‘rish ↗
-                </a>
-              </div>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <!-- ======================== 11 · DYNAMIC 2-DAY DISCOUNT PRICING + VALUE CALCULATOR ======================== -->
-      <section class="section section--pricing" id="narxlar">
-        <div class="container">
-          <div class="section-head">
-            <p class="eyebrow promo-only">48 SOATLIK MAXSUS NARX · QABUL: 12-DEKABR — 10-YANVAR</p>
-            <p class="eyebrow regular-only">QABUL OCHIQ: 12-DEKABR — 10-YANVAR</p>
-            <p class="eyebrow closed-only">KEYINGI QABULGA OLDINDAN YOZILISH</p>
-
-            <h2 class="promo-only">Dastlabki 2 kunda eng qulay narxda qo‘shiling</h2>
-            <h2 class="regular-only">O‘zingizga mos tarifni tanlang</h2>
+            <h2 class="open-only">O‘zingizga mos tarifni tanlang</h2>
             <h2 class="closed-only">Keyingi qabulga navbatga yoziling</h2>
 
-            <p class="section-sub promo-only">
-              48 soatdan so‘ng narxlar avtomatik <strong>1 500 000 so‘m</strong> va <strong>449 000 so‘m</strong>ga qaytadi.
-              Bitta a’zolik — uydagi barcha 1,5–6 yoshli farzandlaringiz uchun.
-            </p>
-            <p class="section-sub regular-only">
-              2027-yilgi qabul 10-yanvargacha ochiq. Bitta a’zolik — uydagi barcha 1,5–6 yoshli farzandlaringiz uchun.
-            </p>
-            <p class="section-sub closed-only">
-              Joriy qabul yopildi. Administratorga yozib qo‘ysangiz, keyingi qabul ochilishi bilan xabar beramiz.
-            </p>
-          </div>
-
-          <!-- Live 4-Tile Countdown Banner (Active 48h Only) -->
-          <div class="pricing-banner promo-only" role="timer" aria-label="48 soatlik chegirma tugashigacha qolgan vaqt">
-            <div class="pricing-banner__label">
+            <div class="status-pill status-pill--promo promo-only" role="timer" aria-label="48 soatlik chegirma muddati">
               <span class="live-dot" aria-hidden="true"></span>
-              <span>48 soatlik chegirma tugashiga qoldi:</span>
+              <span>48 soatlik chegirma tugashiga:</span>
+              <strong data-countdown data-countdown-text="clock">00:00:00:00</strong>
             </div>
-            <div class="cd-grid" data-countdown>
-              <div class="cd-tile"><span data-countdown-unit="days">00</span><small>Kun</small></div>
-              <span class="cd-sep" aria-hidden="true">:</span>
-              <div class="cd-tile"><span data-countdown-unit="hours">00</span><small>Soat</small></div>
-              <span class="cd-sep" aria-hidden="true">:</span>
-              <div class="cd-tile"><span data-countdown-unit="minutes">00</span><small>Daqiqa</small></div>
-              <span class="cd-sep" aria-hidden="true">:</span>
-              <div class="cd-tile"><span data-countdown-unit="seconds">00</span><small>Soniya</small></div>
+            <div class="status-pill regular-only">
+              12-dekabr — 10-yanvar qabul ochiq · Asosiy tariflar
+            </div>
+            <div class="status-pill closed-only">
+              Joriy qabul yakunlandi · Keyingi mavsumga birinchi bo‘lib kiring
             </div>
           </div>
 
-          <div class="pricing-banner pricing-banner--regular regular-only">
-            <span>✨ 12-dekabr — 10-yanvar qabul ochiq · A’zolik tasdiqlangach barcha materiallar darhol ochiladi</span>
-          </div>
-
-          <!-- 2 Pricing Cards (1-Year Elevated Hero Card + Crisp White 3-Month Card) -->
           <div class="pricing-grid">
-            <!-- Secondary: 3-Month Card -->
+            <!-- Secondary: 3-Month Plan -->
             <article class="plan-card plan-card--secondary">
               <div class="plan-card__top">
-                <span class="plan-pill">1 fasl · 3 oy</span>
-                <span class="save-badge promo-only" data-price-slot="quarterly.save">−50 000 so‘m</span>
+                <span class="plan-tag">1 fasl · 3 oy</span>
+                <span class="save-tag promo-only" data-price-slot="quarterly.save">−50 000 so‘m</span>
               </div>
 
-              <h3 class="plan-card__name">Fasl paketi</h3>
-              <p class="plan-card__desc">Klub formatini 1 fasl davomida sinab ko‘rish uchun qulay boshlanish.</p>
+              <h3 class="plan-card__title">Fasl paketi</h3>
 
-              <div class="plan-price-box">
-                <div class="plan-price-old-row promo-only">
+              <div class="price-box">
+                <div class="price-old promo-only">
                   <del data-price-slot="quarterly.original">449 000 so‘m</del>
                   <span>48 soatlik narx</span>
                 </div>
-                <div class="plan-price-now">
+                <div class="price-now">
                   <strong data-price-slot="quarterly.amount">449 000</strong>
                   <span>so‘m</span>
                 </div>
-                <p class="plan-price-sub" data-price-slot="quarterly.perMonth">Oyiga ~149 700 so‘m</p>
+                <p class="price-anchor">
+                  <span data-price-slot="quarterly.perMonth">Oyiga ~149 700 so‘m</span> ·
+                  <span data-price-slot="quarterly.perDayShort">~5 000 so‘m/kun</span>
+                </p>
               </div>
 
-              <ul class="plan-checklist">
-                <li><span class="p-check" aria-hidden="true">✓</span><span>1 fasl (3 oylik) Unit Study dasturi va tayyor mashg‘ulotlar</span></li>
-                <li><span class="p-check" aria-hidden="true">✓</span><span>1,5–6 yosh uchun 3 bosqichli ko‘rsatmalar</span></li>
-                <li><span class="p-check" aria-hidden="true">✓</span><span>Shu fasldagi kitobxonlik chellenji, podkastlar va audiokitoblar</span></li>
-                <li><span class="p-check" aria-hidden="true">✓</span><span>@KashfiyotchimBot: «Mening yo‘lim», kunlik 3 hikoya, 5 onalik Guruh</span></li>
-                <li><span class="p-check" aria-hidden="true">✓</span><span>Sertifikat studiyasi va faollik bonuslari</span></li>
+              <ul class="plan-list">
+                <li>
+                  <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 10.5 3.5 3.5 7.5-8" /></svg>
+                  <span>1 fasl (3 oylik) tayyor Unit Study dasturi (1,5–6 yosh)</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 10.5 3.5 3.5 7.5-8" /></svg>
+                  <span>Shu fasldagi kitobxonlik chellenji va onalar podkastlari</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 10.5 3.5 3.5 7.5-8" /></svg>
+                  <span>@KashfiyotchimBot, «Mening yo‘lim» va 5 onalik iliq Guruh</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 10.5 3.5 3.5 7.5-8" /></svg>
+                  <span>Oylik jonli sertifikatlar va faollik bonuslari</span>
+                </li>
               </ul>
 
               <a
                 class="btn btn--outline-navy btn--full"
-                href="https://t.me/guzalmoonummuMustafo"
+                href="https://t.me/guzalmoonummuMustafo?text=Assalomu%20alaykum!%20Kashfiyotchim%20Klubi%203%20oylik%20%C2%ABFasl%20paketi%C2%BBga%20(449%20000%20so%E2%80%98m)%20yozilmoqchiman."
                 target="_blank"
                 rel="noopener noreferrer"
                 data-tg-cta="quarterly"
-                data-label-active="399 000 so‘mga qo‘shilish →"
-                data-label-expired="3 oylik paketni tanlash (449 000 so‘m) →"
+                data-label-active="399 000 so‘mga boshlash →"
+                data-label-expired="449 000 so‘mga boshlash →"
                 data-label-closed="Keyingi qabulga yozilish →"
               >
-                <span data-cta-label>3 oylik paketni tanlash →</span>
+                <span data-cta-label>449 000 so‘mga boshlash →</span>
               </a>
             </article>
 
-            <!-- Hero: 1-Year Card (First on Mobile via order: -1) -->
+            <!-- Hero: 1-Year Plan (First on Mobile via order: -1) -->
             <article class="plan-card plan-card--hero">
-              <div class="plan-ribbon">ENG FOYDALI · 87% ONALAR TANLOVI</div>
-
               <div class="plan-card__top">
-                <span class="plan-pill plan-pill--gold">To‘liq 12 oy · 2027</span>
-                <span class="save-badge save-badge--hero promo-only" data-price-slot="yearly.save">−301 000 so‘m</span>
-                <span class="save-badge save-badge--hero regular-only">
-                  3 oylikdan <span data-price-slot="yearly.vsQuarterlySave">296 000 so‘m</span> foydaliroq
+                <span class="plan-tag plan-tag--gold">Eng foydali · 87% tanlovi</span>
+                <span class="save-tag save-tag--hero promo-only" data-price-slot="yearly.save">−301 000 so‘m</span>
+                <span class="save-tag save-tag--hero regular-only">
+                  3 oylikdan <span data-price-slot="yearly.vsQuarterlySave">296 000 so‘m</span> foydali
                 </span>
               </div>
 
-              <h3 class="plan-card__name">Kashfiyotchim 2027</h3>
-              <p class="plan-card__desc">Bir yil davomida «bugun nima qilsam?» deb bosh qotirmaydigan to‘liq tizim.</p>
+              <h3 class="plan-card__title">Kashfiyotchim 2027 · 1 yil</h3>
 
-              <div class="plan-price-box plan-price-box--hero">
-                <div class="plan-price-old-row promo-only">
+              <div class="price-box price-box--hero">
+                <div class="price-old promo-only">
                   <del data-price-slot="yearly.original">1 500 000 so‘m</del>
-                  <span>2 kunlik maxsus narx</span>
+                  <span>48 soatlik maxsus narx</span>
                 </div>
-                <div class="plan-price-now plan-price-now--hero">
+                <div class="price-now price-now--hero">
                   <strong data-price-slot="yearly.amount">1 500 000</strong>
                   <span>so‘m</span>
                 </div>
-                <p class="plan-price-sub plan-price-sub--hero">
-                  <span data-price-slot="yearly.perMonth">Oyiga 125 000 so‘m</span> ·
-                  <strong data-price-slot="yearly.perDay">Kuniga ~4 100 so‘m</strong>
+                <p class="price-anchor price-anchor--hero">
+                  <strong data-price-slot="yearly.perDay">Kuniga ~4 100 so‘m</strong> · bitta shirinlik narxidan arzon
                 </p>
-                <div class="plan-live-chip promo-only">
-                  <span class="live-dot" aria-hidden="true"></span>
-                  <span>Chegirma tugashiga: <strong data-countdown data-countdown-text="clock">00:00:00:00</strong></span>
-                </div>
               </div>
 
-              <ul class="plan-checklist plan-checklist--hero">
-                <li><span class="p-check p-check--gold" aria-hidden="true">✓</span><span><strong>12 oylik to‘liq Unit Study dasturi</strong> (4 fasl · 12 hayotiy mavzu)</span></li>
-                <li><span class="p-check p-check--gold" aria-hidden="true">✓</span><span>1,5–6 yosh uchun 3 bosqich — uydagi barcha bolalaringizga yetadi</span></li>
-                <li><span class="p-check p-check--gold" aria-hidden="true">✓</span><span>«Dadam bilan» kitobxonlik chellenji va <strong>«Oilaviy xotiralar kitobi»</strong></span></li>
-                <li><span class="p-check p-check--gold" aria-hidden="true">✓</span><span>Onalar podkastlari va audiokitoblar kutubxonasi</span></li>
-                <li><span class="p-check p-check--gold" aria-hidden="true">✓</span><span>@KashfiyotchimBot: «Mening yo‘lim», kunlik 3 hikoya, 5 onalik Guruh</span></li>
-                <li><span class="p-check p-check--gold" aria-hidden="true">✓</span><span>5 shablonli Sertifikat studiyasi, real sovg‘ali bonuslar va <strong>«Yillik maxsus sertifikat»</strong></span></li>
+              <ul class="plan-list plan-list--hero">
+                <li>
+                  <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 10.5 3.5 3.5 7.5-8" /></svg>
+                  <span><strong>12 oylik to‘liq Unit Study</strong> (4 fasl · 3 yosh bosqichi)</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 10.5 3.5 3.5 7.5-8" /></svg>
+                  <span>«Dadam bilan» kitobxonlik chellenji va <strong>«Oilaviy xotiralar kitobi»</strong></span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 10.5 3.5 3.5 7.5-8" /></svg>
+                  <span>Onalar podkastlari, audiokitoblar va 5 onalik iliq Guruh</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 10.5 3.5 3.5 7.5-8" /></svg>
+                  <span>@KashfiyotchimBot, real bonus sovg‘alar va <strong>«Yillik maxsus sertifikat»</strong></span>
+                </li>
               </ul>
 
               <a
-                class="btn btn--primary btn--lg btn--full btn--sheen"
-                href="https://t.me/guzalmoonummuMustafo"
+                class="btn btn--primary btn--lg btn--full"
+                href="https://t.me/guzalmoonummuMustafo?text=Assalomu%20alaykum!%20Kashfiyotchim%20Klubi%201%20yillik%20%C2%ABKashfiyotchim%202027%C2%BB%20paketiga%20(1%20500%20000%20so%E2%80%98m)%20yozilmoqchiman."
                 target="_blank"
                 rel="noopener noreferrer"
                 data-tg-cta="yearly"
                 data-label-active="1 199 000 so‘mga qo‘shilish →"
-                data-label-expired="1 yillik a’zolikka qo‘shilish (1 500 000 so‘m) →"
-                data-label-closed="Keyingi qabulga oldindan yozilish →"
+                data-label-expired="1 500 000 so‘mga qo‘shilish →"
+                data-label-closed="Keyingi qabulga yozilish →"
               >
-                <span data-cta-label>1 yillik a’zolikka qo‘shilish →</span>
+                <span data-cta-label>1 500 000 so‘mga qo‘shilish →</span>
               </a>
             </article>
           </div>
 
-          <!-- 3-Step Frictionless Join Strip -->
-          <ol class="join-steps" aria-label="Qo‘shilish bosqichlari">
-            <li>
-              <span class="step-num">1</span>
-              <div><strong>Tugmani bosing</strong><span>Telegramda @guzalmoonummuMustafo ochiladi</span></div>
-            </li>
-            <li>
-              <span class="step-num">2</span>
-              <div><strong>Tarifni tasdiqlang</strong><span>To‘lov 2 daqiqa, barcha savollarga jonli javob</span></div>
-            </li>
-            <li>
-              <span class="step-num">3</span>
-              <div><strong>Darhol kirish</strong><span>@KashfiyotchimBot va yopiq guruhga qo‘shilasiz</span></div>
-            </li>
-          </ol>
-
-          <!-- Interactive Daily-Cost / Value Reframer Calculator -->
-          <div class="value-calc" id="qiymatKalkulyatori" data-value-calc>
-            <div class="value-calc__head">
-              <div>
-                <p class="eyebrow">QIYMAT TAQQOSLASH</p>
-                <h3>Farzandingiz rivoji kuniga qanchaga tushadi?</h3>
-              </div>
-              <div class="value-calc__toggle" role="tablist" aria-label="Taqqoslash uchun paket">
-                <button type="button" role="tab" aria-selected="true" class="is-active" data-calc-plan="yearly">
-                  1 yillik <span class="promo-only">· −301k</span>
-                </button>
-                <button type="button" role="tab" aria-selected="false" data-calc-plan="quarterly">
-                  3 oylik
-                </button>
-              </div>
-            </div>
-
-            <div class="value-calc__body">
-              <div class="value-calc__callout">
-                <strong class="value-calc__daily" data-calc-slot="dailyText">Kuniga ~4 100 so‘m</strong>
-                <p>
-                  <strong data-calc-slot="monthlyText">Oyiga 125 000 so‘m</strong> ·
-                  <span data-calc-slot="reframeNote">1 ta kichik shirinlik narxidan ham arzon — lekin farzandingiz uchun 365 kunlik rivojlanish!</span>
-                </p>
-                <div class="value-calc__summary">
-                  <span class="value-calc__ratio" data-calc-slot="ratioBadge">4,8 baravar arzon</span>
-                  <span>Xususiy to‘garakka qaraganda yiliga <strong data-calc-slot="annualSaveText">5 700 000 so‘m</strong> tejaladi.</span>
-                </div>
-              </div>
-
-              <div class="value-calc__bars" aria-label="Oylik xarajatlar solishtirmasi">
-                <div class="value-calc__row value-calc__row--club">
-                  <div class="value-calc__row-head">
-                    <span>Kashfiyotchim Klubi (<em data-calc-slot="planLabel">1 yillik</em> · barcha bolalar uchun)</span>
-                    <strong data-calc-slot="clubBarValue">125 000 so‘m/oy</strong>
-                  </div>
-                  <div class="value-calc__track">
-                    <div class="value-calc__bar-fill" data-calc-bar="club" style="width: 21%"></div>
-                  </div>
-                </div>
-
-                <div class="value-calc__row">
-                  <div class="value-calc__row-head">
-                    <span>1–2 ta o‘yinchoq (ko‘pincha 2 kunda zeriktiradi)</span>
-                    <strong>~250 000 so‘m/oy</strong>
-                  </div>
-                  <div class="value-calc__track">
-                    <div class="value-calc__bar-fill value-calc__bar-fill--muted" data-calc-bar="toys" style="width: 42%"></div>
-                  </div>
-                </div>
-
-                <div class="value-calc__row">
-                  <div class="value-calc__row-head">
-                    <span>Xususiy to‘garak (1 bola uchun, yo‘lkira va vaqtdan tashqari)</span>
-                    <strong>~600 000 so‘m/oy</strong>
-                  </div>
-                  <div class="value-calc__track">
-                    <div class="value-calc__bar-fill value-calc__bar-fill--muted" data-calc-bar="tutor" style="width: 100%"></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+          <p class="pricing-footnote">
+            Bitta a’zolik uydagi barcha 1,5–6 yoshli bolalarga · Telegramda (@guzalmoonummuMustafo) 2 daqiqada ulanish · Darhol kirish
+            <span class="promo-only"> · 48 soatdan so‘ng narxlar avtomatik 1 500 000 va 449 000 so‘mga qaytadi.</span>
+          </p>
         </div>
       </section>
 
-      <!-- ======================== 12 · 8 OBJECTION-CRUSHING FAQS ======================== -->
+      <!-- ======================== 06 · FOUNDER + 5 SHARP FAQS SPLIT ======================== -->
       <section class="section section--sand" id="savollar">
         <div class="container">
-          <div class="faq-layout">
-            <div class="faq-intro">
-              <p class="eyebrow">KO‘P BERILADIGAN SAVOLLAR</p>
-              <h2>Qo‘shilishdan oldin eng muhim 8 savol</h2>
-              <p>Boshqa savolingiz bo‘lsa, administratorga yozing — har bir murojaatga samimiy va tez javob beramiz.</p>
-              <a
-                class="btn btn--ghost"
-                href="https://t.me/guzalmoonummuMustafo"
-                target="_blank"
-                rel="noopener noreferrer"
-                data-tg-cta="question"
-              >
-                Telegramda savol berish →
-              </a>
-            </div>
+          <div class="split-trust">
+            <!-- Left (5 cols): Founder Card -->
+            <article class="founder-card" id="asoschi">
+              <div class="founder-top">
+                <img src="assets/photos/club-emblem.jpg" alt="Kashfiyotchim klubi — Go‘zalxon Xamidova" width="68" height="68" loading="lazy" />
+                <div>
+                  <p class="eyebrow">Klub asoschisi</p>
+                  <h3>Go‘zalxon Xamidova</h3>
+                  <span class="founder-sub">GuzalMoon · Montessori pedagogi · 2 farzand onasi</span>
+                </div>
+              </div>
 
-            <div class="faq-list" id="faqList">
-              <details class="faq-item" open>
-                <summary>Farzandim 1,5 yoshda yoki uyda har xil yoshdagi 2–3 ta bolam bor — to‘g‘ri keladimi?</summary>
-                <p>
-                  Ha, dastur aynan 1,5 yoshdan 6 yoshgacha bo‘lgan bolalar uchun tuzilgan va har bir mashg‘ulot
-                  1,5–2,5, 2,5–4 hamda 4–6 yosh bosqichlariga bo‘lingan. Bitta a’zolik bilan uydagi barcha kichik
-                  farzandlaringiz bitta mavzuni o‘z darajasida birga o‘ynay oladi.
-                </p>
-              </details>
+              <p class="founder-bio">
+                <strong>Polsha va Estoniyada bolalar bilan real amaliy tajriba</strong> orttirgan xalqaro Montessori
+                pedagogi. Maqsadi — har bir ona ortiqcha bosimsiz, oson va mehrli qadamlar bilan farzandiga jonli muhit
+                yarata olishi.
+              </p>
 
-              <details class="faq-item">
-                <summary>Ishlayman yoki uy ishlari ko‘p, har kuni soatlab shug‘ullanishga vaqtim yo‘q. Ulguramanmi?</summary>
-                <p>
-                  Albatta — mashg‘ulotlar band onalar uchun kuniga atigi 15–20 daqiqa davom etadigan qilib tayyorlangan.
-                  Podkast va audiokitoblarni esa uy yumushlari orasida yoki yo‘lda quloqchin orqali bemalol tinglaysiz.
-                </p>
-              </details>
+              <ul class="founder-list">
+                <li>Estoniyadagi Tallinn universiteti magistri</li>
+                <li>Xalqaro AMI Montessori sertifikatiga ega pedagog</li>
+                <li>«Kichik kashfiyotchi» kitobi muallifi (Asaxiy Books)</li>
+                <li>«Zehn poydevori» va «Nutqi Ravonim» dasturlari muallifi</li>
+              </ul>
 
-              <details class="faq-item">
-                <summary>Qimmat Montessori o‘yinchoqlari yoki printer sotib olishim kerakmi?</summary>
-                <p>
-                  Yo‘q, qimmat o‘yinchoq ham, printer ham shart emas. Mashg‘ulotlarning deyarli barchasi uydagi oddiy
-                  buyumlar — suv, idish, don, qog‘oz va tabiat materiallari bilan o‘ynaladi.
-                </p>
-              </details>
+              <blockquote class="founder-quote">«Oz-oz, muntazamlik va mehr bilan»</blockquote>
 
-              <details class="faq-item">
-                <summary>Oldin ham ko‘p kurs boshlab, bir haftada tashlab qo‘yganman. Bu safar ham shunday bo‘lmaydimi?</summary>
-                <p>
-                  Klub aynan tashlab qo‘ymasligingiz uchun qurilgan: kunlik 1 daqiqalik 3 ta hikoya ortiqcha yuklamaydi,
-                  5 onalik iliq Guruh esa ilhom berib turadi. Qolaversa, «Mening yo‘lim» hech qachon nolga tushmaydi —
-                  o‘z ritmingizda xotirjam davom etasiz.
-                </p>
-              </details>
+              <div class="founder-links">
+                <a href="https://t.me/GuzalMoonblog" target="_blank" rel="noopener noreferrer">@GuzalMoonblog ↗</a>
+                <a
+                  href="https://t.me/guzalmoonummuMustafo?text=Assalomu%20alaykum!%20Kashfiyotchim%20Klubi%202027%20haqida%20savolim%20bor%20edi."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-tg-cta="question"
+                >
+                  Savol berish →
+                </a>
+              </div>
+            </article>
 
-              <details class="faq-item">
-                <summary>«Kashfiyotchim 2027» a’zoligiga aniq nimalar kiradi?</summary>
-                <p>
-                  12 oylik Unit Study dasturi (1,5–6 yosh uchun 3 bosqich), «Dadam bilan» kitobxonlik chellenji,
-                  «Oilaviy xotiralar kitobi», onalar podkastlari va audiokitoblar kiradi. Shuningdek, @KashfiyotchimBot
-                  ichidagi «Mening yo‘lim», 5 onalik Guruh, 5 shablonli sertifikat studiyasi va real sovg‘alarga
-                  almashtiriladigan bonuslardan foydalanasiz.
-                </p>
-              </details>
+            <!-- Right (7 cols): 5 High-Signal FAQs -->
+            <div class="faq-col">
+              <p class="eyebrow">Ko‘p so‘raladigan savollar</p>
+              <h2>Qo‘shilishdan oldin eng muhim 5 savol</h2>
 
-              <details class="faq-item">
-                <summary>2 kunlik chegirma bilan keyingi narx o‘rtasida dasturda farq bormi?</summary>
-                <p>
-                  Dastur va imkoniyatlar mutlaqo bir xil, farq faqat narxda. Dastlabki 48 soatda yillik a’zolik
-                  1 199 000 so‘m (301 000 so‘m tejaysiz), 3 oylik paket 399 000 so‘m; 2 kundan keyin narxlar avtomatik
-                  1 500 000 so‘m va 449 000 so‘mga qaytadi.
-                </p>
-              </details>
+              <div class="faq-list" id="faqList">
+                <details class="faq-item">
+                  <summary>Vaqtim juda kam, har kuni ulgura olmasam-chi?</summary>
+                  <p>
+                    O‘yinlar kuniga atigi 15 daqiqa oladi va qat’iy bosim yo‘q. «Mening yo‘lim» hech qachon nolga
+                    tushmaydi — bir kun yoki bir hafta qoldirsangiz ham, xotirjam davom etasiz.
+                  </p>
+                </details>
 
-              <details class="faq-item">
-                <summary>To‘lov qilish va klubga qo‘shilish qanday kechadi?</summary>
-                <p>
-                  Tarifni tanlab tugmani bosasiz — Telegramda administrator bilan suhbat ochiladi. To‘lovdan so‘ng
-                  darhol @KashfiyotchimBot va yopiq guruhga kirish havolasini olasiz (atigi 2 daqiqa).
-                </p>
-              </details>
+                <details class="faq-item">
+                  <summary>O‘yinlar uchun qimmat o‘yinchoqlar sotib olishim kerakmi?</summary>
+                  <p>
+                    Yo‘q, barcha o‘yinlar uyda bor oddiy narsalar — idishlar, don, suv, qog‘oz va tabiat buyumlari bilan
+                    bajariladi. Ortiqcha xarajat talab qilinmaydi.
+                  </p>
+                </details>
 
-              <details class="faq-item">
-                <summary>Bolam kasal bo‘lib qolsa yoki bir necha kun qatnasha olmasak nima bo‘ladi?</summary>
-                <p>
-                  Hech qanday jarima, ball kuyishi yoki ortda qolib ketish yo‘q — barcha materiallar sizda saqlanib
-                  qoladi. Qachon o‘zingizni yaxshi his qilsangiz, «Mening yo‘lim» orqali qolgan joyingizdan xotirjam
-                  davom etaverasiz.
-                </p>
-              </details>
+                <details class="faq-item">
+                  <summary>Uyda har xil yoshdagi 2–3 bolam bor — bitta a’zolik yetadimi?</summary>
+                  <p>
+                    Ha, har bir oyning mashg‘ulotlari 1,5–2,5, 2,5–4 va 4–6 yosh bosqichlariga bo‘lingan. Bitta a’zolik
+                    bilan uydagi barcha kichik farzandlaringiz bitta mavzuni birga o‘ynaydi.
+                  </p>
+                </details>
+
+                <details class="faq-item">
+                  <summary>2 kunlik chegirma va oddiy narx o‘rtasida dasturda farq bormi?</summary>
+                  <p>
+                    Dastur va imkoniyatlar mutlaqo bir xil, farq faqat narxda. Dastlabki 48 soatda yillik tarif 1 199 000
+                    so‘m, 3 oylik 399 000 so‘m; 2 kundan keyin avtomatik 1 500 000 va 449 000 so‘mga qaytadi.
+                  </p>
+                </details>
+
+                <details class="faq-item">
+                  <summary>To‘lovdan keyin klubga qanday kiraman?</summary>
+                  <p>
+                    Tarif tugmasini bosib administratorga (@guzalmoonummuMustafo) yozasiz. To‘lov tasdiqlangach, darhol
+                    @KashfiyotchimBot va 5 onalik Guruhga kirish havolasini olasiz.
+                  </p>
+                </details>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- ======================== 13 · FINAL PEAK-END EMOTIONAL CTA ======================== -->
+      <!-- ======================== 07 · COMPACT CLOSING ACCENT ======================== -->
       <section class="section section--closing" id="closingCta">
         <div class="container">
           <div class="closing-card">
-            <div class="closing-card__glow" aria-hidden="true"></div>
-            <p class="eyebrow eyebrow--gold">QABUL: 12-DEKABR — 10-YANVAR</p>
-            <h2>1,5–6 yosh — qayta kelmaydigan eng iliq yillar.</h2>
-            <p class="closing-card__text">
-              Farzandingiz bilan mukammal emas, lekin har kuni 15 daqiqa mehrli va tayyor o‘yinlarga to‘la 2027-yilni
-              boshlang. Bugun bitta kichik qadam qo‘ying — qolgan yo‘lda biz yoningizdamiz.
-            </p>
+            <p class="eyebrow eyebrow--gold">Qabul: 12-dekabr — 10-yanvar</p>
+            <h2>2027-yilni ekran emas, iliq xotiralar bilan to‘ldiring.</h2>
+            <p>Oz-oz, muntazamlik va mehr bilan bugundan boshlang.</p>
             <div class="closing-card__actions">
               <a
-                class="btn btn--primary btn--lg btn--sheen"
-                href="https://t.me/guzalmoonummuMustafo"
+                class="btn btn--primary btn--lg"
+                href="https://t.me/guzalmoonummuMustafo?text=Assalomu%20alaykum!%20Kashfiyotchim%20Klubi%201%20yillik%20%C2%ABKashfiyotchim%202027%C2%BB%20paketiga%20(1%20500%20000%20so%E2%80%98m)%20yozilmoqchiman."
                 target="_blank"
                 rel="noopener noreferrer"
                 data-tg-cta="yearly"
-                data-label-active="Maxsus narxda qo‘shilish — 1 199 000 so‘m →"
-                data-label-expired="«Kashfiyotchim 2027»ga qo‘shilish →"
-                data-label-closed="Keyingi qabulga yozilib qo‘yish →"
+                data-label-active="48 soatlik narxda qo‘shilish — 1 199 000 so‘m →"
+                data-label-expired="Kashfiyotchim 2027 ga qo‘shilish →"
+                data-label-closed="Keyingi qabulga yozilish →"
               >
-                <span data-cta-label>«Kashfiyotchim 2027»ga qo‘shilish →</span>
+                <span data-cta-label>Kashfiyotchim 2027 ga qo‘shilish →</span>
               </a>
-              <a class="btn btn--dark-ghost btn--lg" href="2027/">
-                2027-yil taqdimotini ochish ↗
-              </a>
+              <a class="btn btn--dark-ghost btn--lg" href="2027/">To‘liq taqdimot (18 slayd) ↗</a>
             </div>
-            <p class="closing-card__note">
-              @KashfiyotchimBot orqali Telegram ichida · Kuniga 15 daqiqa · «Oz-oz, muntazamlik va mehr bilan»
-            </p>
           </div>
         </div>
       </section>
     </main>
 
-    <!-- ======================== FOOTER ======================== -->
-    <footer class="site-footer">
+    <!-- ======================== MINIMAL FOOTER ======================== -->
+    <footer class="site-footer" id="siteFooter">
       <div class="container site-footer__inner">
         <a class="brand" href="#hero">
-          <img src="assets/icons/logo.svg" alt="" width="30" height="30" />
+          <img src="assets/icons/logo.svg" alt="" width="28" height="28" />
           <span>Kashfiyotchim</span>
         </a>
         <p>© 2026–2027 Kashfiyotchim Klubi · Go‘zalxon Xamidova (GuzalMoon)</p>
-        <nav class="site-footer__links" aria-label="Foydali havolalar">
+        <nav class="site-footer__links" aria-label="Havolalar">
           <a href="2027/">2027 Taqdimot</a>
           <a href="https://t.me/GuzalMoonblog" target="_blank" rel="noopener noreferrer">Kanal</a>
-          <a href="https://t.me/guzalmoonummuMustafo" target="_blank" rel="noopener noreferrer">Administrator</a>
+          <a
+            href="https://t.me/guzalmoonummuMustafo?text=Assalomu%20alaykum!%20Kashfiyotchim%20Klubi%202027%20haqida%20savolim%20bor%20edi."
+            target="_blank"
+            rel="noopener noreferrer"
+            data-tg-cta="question"
+          >
+            Administrator
+          </a>
         </nav>
       </div>
     </footer>
 
-    <!-- ======================== SMART MOBILE THUMB-ZONE STICKY BAR ======================== -->
-    <div class="sticky-bar" id="stickyBar" data-hidden="true" aria-label="Tezkor qo‘shilish paneli">
+    <!-- ======================== MINIMAL MOBILE STICKY BAR (ZERO EMOJI) ======================== -->
+    <div class="sticky-bar" id="stickyBar" data-hidden="true" aria-label="Tezkor tariflar paneli">
       <div class="sticky-bar__capsule">
         <div class="sticky-bar__info">
           <strong data-price-slot="yearly.price">1 500 000 so‘m</strong>
           <span class="sticky-bar__sub promo-only">
-            ⏳ <b data-countdown data-countdown-text="clock">00:00:00:00</b> qoldi
+            <span class="live-dot" aria-hidden="true"></span>
+            <b data-countdown data-countdown-text="clock">00:00:00:00</b>
           </span>
-          <span class="sticky-bar__sub regular-only">1,5–6 yosh · 12 oylik 2027</span>
+          <span class="sticky-bar__sub regular-only">Kuniga ~4 100 so‘m · 12 oy</span>
           <span class="sticky-bar__sub closed-only">Keyingi qabulga navbat</span>
         </div>
         <a class="btn btn--primary btn--sm" href="#narxlar">
-          <span class="promo-only">Chegirmani olish ↓</span>
-          <span class="regular-only">Tarif tanlash ↓</span>
-          <span class="closed-only">Navbatga yozilish ↓</span>
+          <span class="open-only">Tariflar</span>
+          <span class="closed-only">Yozilish</span>
         </a>
       </div>
     </div>
@@ -1893,10 +787,9 @@
       </div>
     </div>
 
-    <!-- Screen-reader live region for pricing state changes -->
     <div id="promoLiveAnnouncer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
 
-    <script src="testimonials.js?v=1"></script>
-    <script src="app.js?v=1"></script>
+    <script src="testimonials.js?v=3"></script>
+    <script src="app.js?v=3"></script>
   </body>
 </html>
