@@ -101,7 +101,7 @@
 > 4. **Jazosiz iz** — 1 kun qolib ketsa ham ertasi kuni xotirjam davom eting.
 >
 > **[BAXMAL O‘TISH — qisqa pauza]**
-> Endi o‘zingizga halol savol bering: buni 365 kun davomida 1,5–6 yoshli farzandingiz uchun *o‘zingiz izlab, tartibga solib, yolg‘iz* olib borish osonmi — yoki Polsha va Estoniyadagi Montessori tajribam, Unit Study va hamfikr onalar guruhi jamlangan tayyor tizimda birga yurishmi? Keling, **«Kashfiyotchim Klubi 2027»**ni ko‘rsatib beraman!
+> Endi o‘zingizga halol savol bering: buni 365 kun davomida 1,5–6 yoshli farzandingiz uchun *o‘zingiz izlab, tartibga solib, yolg‘iz* olib borish osonmi — yoki Polsha va Estoniyadagi amaliy tajribam, Unit Study va hamfikr onalar guruhi jamlangan tayyor tizimda birga yurishmi? Keling, **«Kashfiyotchim Klubi 2027»**ni ko‘rsatib beraman!
 
 ---
 
@@ -199,7 +199,7 @@
 
 > Endi eng ko‘p kutilgan savol: «Go‘zalxon, shuncha tayyor tizim qancha turadi?»
 >
-> Avval oddiy hayotiy hisob-kitob qilaylik: bitta bolani rivojlantiruvchi markazga bersangiz, oyiga **800 ming – 1,2 mln so‘m** (yiliga 10–14 mln so‘m + yo‘l va asab). Tasodifiy o‘yinchoqlarga ham oyiga 250 ming ketadi — 2 kunda burchakda qoladi. Mening orzuim — Montessori va Unit Study tarbiyasi har bir ona uchun hamyonbop bo‘lishi edi.
+> Avval oddiy hayotiy hisob-kitob qilaylik: bitta bolani rivojlantiruvchi markazga bersangiz, oyiga **800 ming – 1,2 mln so‘m** (yiliga 10–14 mln so‘m + yo‘l va asab). Tasodifiy o‘yinchoqlarga ham oyiga 250 ming ketadi — 2 kunda burchakda qoladi. Mening orzuim — sifatli erta rivojlanish va Unit Study tarbiyasi har bir ona uchun hamyonbop bo‘lishi edi.
 >
 > - **3 oylik «Fasl paketi»:** Asl narxi ~~449 000 so‘m~~. Faqat **48 soat ichida** — **399 000 so‘m** *(−50 000 so‘m)*.
 > - **1 yillik «Kashfiyotchim 2027» (ENG FOYDALI):** Asl narxi ~~1 500 000 so‘m~~. Faqat mana shu **48 soat ichida** **301 000 so‘m tejab** — **1 199 000 so‘m**!
